@@ -12,17 +12,89 @@
       "Asociación Trabajadores del Estado (ATE)",
       "Junta Interna de ATE en IOSFA"
     ],
-    "motivo": "Vigilias en todas las dependencias convocadas por ATE para el lunes 30 de noviembre de 2026, fecha de vencimiento de los contratos del personal de la obra social de las Fuerzas Armadas y de Seguridad. La medida busca garantizar el ingreso de los trabajadores a sus espacios laborales y rechaza los despidos, el cierre de 31 farmacias, delegaciones y centros médicos propios de IOSFA y la reestructuración dispuesta por el DNU 1286/2026 y la Disposición 709/2026. El gremio ratificó el estado de alerta y movilización permanente. El 26 de noviembre el Juzgado Federal N.º 2 de Azul hizo lugar a una cautelar por seis meses que suspendió despidos y cierres para el personal con estabilidad, mientras continúa la incertidumbre de los trabajadores contratados.",
+    "motivo": "Vigilias en todas las dependencias convocadas por ATE para el lunes 30 de noviembre de 2026, fecha de vencimiento de los contratos del personal de la obra social de las Fuerzas Armadas y de Seguridad. La medida busca garantizar el ingreso de los trabajadores a sus espacios laborales y rechaza los despidos, el cierre de 31 farmacias propias, además de delegaciones y centros médicos de IOSFA, y la reestructuración dispuesta por el DNU 1286/2026 y la Disposición 709/2026. El gremio ratificó el estado de alerta y movilización permanente. El 26 de noviembre el Juzgado Federal N.º 2 de Azul hizo lugar a una cautelar por seis meses que suspendió despidos y cierres para el personal de planta permanente y dotación inicial, mientras continúa la incertidumbre de los trabajadores contratados.",
     "status": "convocada",
     "lat": -34.6037,
     "lng": -58.3816,
     "fuentes": [
+      "https://ate.org.ar/261120-osfa-marcha",
       "https://www.infobrisas.com/noticias/2026/11/23/115677-nueva-marcha-y-vigilias-ante-el-vencimiento-de-contratos-de-iosfa",
       "https://www.0223.com.ar/nota/2026-11-26-11-24-0-la-justicia-le-dio-lugar-a-una-cautelar-de-ate-y-freno-despidos-en-iosfa-por-seis-meses",
       "https://www.lanueva.com/nota/2026-11-26-12-52-0-la-justicia-freno-los-despidos-en-iosfa-y-ordeno-restituir-a-los-empleados"
     ],
     "createdAt": "2026-11-30T01:37:35.000Z",
-    "updatedAt": "2026-11-30T01:42:22Z"
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "ar-2026-11-30-marcha-iosfa-punta-alta",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "18:00",
+    "fecha": "2026-11-30",
+    "lugar": "Arco del Centenario, Plaza General Belgrano, intersección de Murature y Rivadavia, Punta Alta, Buenos Aires, Argentina",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Trabajadores y trabajadoras de IOSFA"
+    ],
+    "motivo": "Tercera marcha en defensa de la salud y de las fuentes de trabajo convocada para hoy lunes 30 de noviembre de 2026 a las 18:00 en Punta Alta. Los trabajadores de IOSFA reclaman garantías de continuidad laboral en la fecha de vencimiento de los contratos y rechazan los despidos y el cierre de farmacias y dependencias. La cautelar impulsada por ATE suspendió por seis meses los despidos del personal de planta permanente y dotación inicial, pero dejó afuera a los trabajadores contratados.",
+    "status": "convocada",
+    "lat": -38.8936,
+    "lng": -62.0883,
+    "fuentes": [
+      "https://www.puntanoticias.com.ar/node/25732",
+      "https://mega975.com.ar/trabajadores-de-iosfa-siguen-marchando/"
+    ],
+    "createdAt": "2026-11-30T11:03:33.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "ar-2026-11-30-movilizacion-justicia-micaela-garcia",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-11-30",
+    "lugar": "Puerta del Tribunal de Juicio y Apelaciones, calle Monte Caseros 239, Gualeguay, Entre Ríos, Argentina",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Familiares, amigos y allegados de Micaela García"
+    ],
+    "motivo": "Movilización convocada para hoy lunes 30 de noviembre de 2026 en la puerta del Tribunal de Juicio y Apelaciones de Gualeguay, donde se conoce el veredicto del segundo juicio contra Néstor Pavón por el femicidio de Micaela García. Familiares, amigos y allegados reclaman justicia y el fin de los femicidios en Argentina. La audiencia judicial comenzó a las 08:00; la convocatoria no informa una hora puntual de concentración.",
+    "status": "convocada",
+    "lat": -33.1422,
+    "lng": -58.5256,
+    "fuentes": [
+      "https://www.lanacion.com.ar/seguridad/manana-habra-veredicto-en-el-segundo-juicio-por-el-femicidio-de-micaela-garcia-nid29112026/",
+      "https://www.r2820.com/noticias/2026/11/29/122628-feminicidio-de-micaela-garcia-este-lunes-se-conocera-el-veredicto-del-juicio-a-nestor-pavon",
+      "https://lagacetaonline.com.ar/judiciales/sentencia-contra-nestor-pavon-por-el-femicidio-de-micaela-garcia-se-conocera-este-lunes/"
+    ],
+    "createdAt": "2026-11-30T11:03:33.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "ar-2026-11-30-marcha-justicia-tiago-estrella",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "09:00",
+    "fecha": "2026-11-30",
+    "lugar": "Plaza 25 de Mayo, San Juan, con marcha hacia las puertas de Tribunales, San Juan, Argentina",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Familiares y amigos de Tiago Eduardo Leonel Estrella"
+    ],
+    "motivo": "Marcha convocada para hoy lunes 30 de noviembre de 2026 a las 09:00 desde la Plaza 25 de Mayo hacia las puertas de Tribunales en San Juan, para exigir justicia por la muerte de Tiago Eduardo Leonel Estrella y visibilizar el reclamo de su familia. La convocatoria circuló en redes sociales e invitó a familiares, amigos y a la comunidad sanjuanina a acompañar la jornada.",
+    "status": "convocada",
+    "lat": -31.5237,
+    "lng": -68.5196,
+    "fuentes": [
+      "https://diariopopularsj.com.ar/convocan-a-una-marcha-para-exigir-justicia-por-tiago-estrella/",
+      "https://www.instagram.com/p/DgOY1GJFqEY/",
+      "https://www.facebook.com/DiarioPopularSJ/posts/1215803420795480"
+    ],
+    "createdAt": "2026-11-30T11:03:33.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
   },
   {
     "id": "intl-2026-11-30-bonifacio-day-manila",
@@ -31,45 +103,25 @@
     "bandera": "🇵🇭",
     "hora": "09:00",
     "fecha": "2026-11-30",
-    "lugar": "Liwasang Bonifacio, Manila, con marcha hacia Mendiola, Filipinas",
+    "lugar": "Liwasang Bonifacio, Manila, con marcha hacia Mendiola, Filipinas; también hay acciones en Cebu y otras regiones del país",
     "tipoAccion": "movilizacion",
     "organizaciones": [
       "Bagong Alyansang Makabayan (BAYAN)",
-      "Kilusang Mayo Uno (KMU)"
+      "Kilusang Mayo Uno (KMU)",
+      "Nagkaisa! Labor Coalition"
     ],
-    "motivo": "Movilizaciones por el Día de Bonifacio en Manila, con concentración en Liwasang Bonifacio a las 9:00 y marcha hacia Mendiola a las 11:00 bajo consignas contra el gobierno de Marcos Jr., la corrupción, la represión y la influencia de EE. UU.; también se reportan acciones en otras regiones del país.",
+    "motivo": "Movilizaciones por el Día de Bonifacio en Manila el lunes 30 de noviembre de 2026. La concentración principal comenzó cerca de las 9:25 en Liwasang Bonifacio y creció hasta unas 800 personas hacia las 10:00, antes de marchar hacia Mendiola bajo consignas de ‘BBM out’, contra la corrupción, la represión, las dinastías políticas y la influencia de EE. UU.; los manifestantes quemaron efigies de Marcos Jr. y Trump. Un contingente de unas 4.000 personas se concentró además frente a la Ramon Magsaysay High School en España Boulevard antes de dirigirse a Mendiola. La policía desplegó 7.900 efectivos y reforzó los accesos a Malacañang, y se reportaron acciones similares en Cebu y otras regiones.",
     "status": "en_curso",
     "lat": 14.598,
     "lng": 120.983,
     "fuentes": [
       "https://ph.usembassy.gov/demonstration-alert-november-30-bonifacio-day-demonstrations/",
       "https://www.abs-cbn.com/news/nation/2026/11/30/police-tighten-security-around-malaca-ang-ahead-of-bonifacio-day-protests-0750",
-      "https://www.philstar.com/nation/2026/11/29/2573395/roads-closed-bonifacio-day",
+      "https://philnews.ph/2026/11/30/bonifacio-day-protesters-march-in-manila-demand-higher-wages-end-to-dynasties",
       "https://newspapers.ph/2026/11/8000-cops-deployed-as-bonifacio-day-protests-target-marcos-trump/"
     ],
     "createdAt": "2026-11-30T01:35:05.000Z",
-    "updatedAt": "2026-11-30T01:42:22Z"
-  },
-  {
-    "id": "intl-2026-11-30-blocage-fac-villeneuve-dascq",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "05:45",
-    "fecha": "2026-11-30",
-    "lugar": "Universidad de Lille, Villeneuve-d'Ascq, Francia",
-    "tipoAccion": "bloqueo",
-    "organizaciones": [],
-    "motivo": "Bloqueo de la facultad convocado en Villeneuve-d'Ascq el 30 de noviembre de 2026.",
-    "status": "convocada",
-    "lat": 50.6292,
-    "lng": 3.0573,
-    "fuentes": [
-      "https://radarmanif.fr/journee/30-novembre-2026",
-      "https://lille.demosphere.net/rv/22445"
-    ],
-    "createdAt": "2026-11-30T01:35:05.000Z",
-    "updatedAt": "2026-11-30T01:42:22Z"
+    "updatedAt": "2026-11-30T11:20:42Z"
   },
   {
     "id": "intl-2026-11-30-piquet-greve-paris",
@@ -81,8 +133,8 @@
     "lugar": "París, Francia",
     "tipoAccion": "huelga",
     "organizaciones": [],
-    "motivo": "Piquete de huelga festivo convocado en París el 30 de noviembre de 2026.",
-    "status": "convocada",
+    "motivo": "Piquete de huelga festivo convocado en París el lunes 30 de noviembre de 2026, en una jornada con tres citas nacionales recogidas por RadarManif antes de la nueva jornada intersindical del 1 de diciembre.",
+    "status": "en_curso",
     "lat": 48.8566,
     "lng": 2.3522,
     "fuentes": [
@@ -90,7 +142,7 @@
       "https://paris-luttes.info/piquet-de-greve-festif-21469"
     ],
     "createdAt": "2026-11-30T01:35:05.000Z",
-    "updatedAt": "2026-11-30T01:42:22Z"
+    "updatedAt": "2026-11-30T11:20:42Z"
   },
   {
     "id": "intl-2026-11-30-mouvement-paix-ales",
@@ -104,16 +156,15 @@
     "organizaciones": [
       "Mouvement de la Paix"
     ],
-    "motivo": "Movilización del Mouvement de la Paix en Alès por el Tratado sobre la Prohibición de las Armas Nucleares, el 30 de noviembre de 2026.",
+    "motivo": "Movilización del Mouvement de la Paix en Alès por el Tratado sobre la Prohibición de las Armas Nucleares, el lunes 30 de noviembre de 2026 a las 12:00.",
     "status": "convocada",
     "lat": 44.1249,
     "lng": 4.0808,
     "fuentes": [
-      "https://radarmanif.fr/journee/30-novembre-2026",
-      "https://gard.demosphere.net/rv/27044"
+      "https://radarmanif.fr/journee/30-novembre-2026"
     ],
     "createdAt": "2026-11-30T01:35:05.000Z",
-    "updatedAt": "2026-11-30T01:42:22Z"
+    "updatedAt": "2026-11-30T11:20:42Z"
   },
   {
     "id": "intl-2026-11-30-cercle-silence-strasbourg",
@@ -125,15 +176,159 @@
     "lugar": "Estrasburgo, Francia",
     "tipoAccion": "concentracion",
     "organizaciones": [],
-    "motivo": "Círculo de silencio en protesta contra las políticas migratorias, convocado en Estrasburgo el 30 de noviembre de 2026.",
+    "motivo": "Círculo de silencio en protesta contra las políticas migratorias, convocado en Estrasburgo el lunes 30 de noviembre de 2026 a las 18:00.",
     "status": "convocada",
     "lat": 48.5734,
     "lng": 7.7521,
     "fuentes": [
-      "https://radarmanif.fr/journee/30-novembre-2026",
-      "https://strasbourg.demosphere.net/rv/39058"
+      "https://radarmanif.fr/journee/30-novembre-2026"
     ],
     "createdAt": "2026-11-30T01:35:05.000Z",
-    "updatedAt": "2026-11-30T01:42:22Z"
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "intl-2026-11-30-teamsters-amazon-chicago",
+    "seccion": "protestas_int",
+    "pais": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "hora": "09:00",
+    "fecha": "2026-11-30",
+    "lugar": "Instalación de Amazon en Goose Island, 1237 W. Division Street, Chicago, Illinois, Estados Unidos",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "International Brotherhood of Teamsters"
+    ],
+    "motivo": "Mitin de cientos de repartidores Teamsters de Amazon el Cyber Monday 30 de noviembre de 2026, desde las 9:00 (hora local), junto a funcionarios electos y aliados, para exigir al Concejo Municipal de Chicago la aprobación de la Delivery Protection Act y el fin del modelo de contratistas externos de entrega.",
+    "status": "convocada",
+    "lat": 41.9066,
+    "lng": -87.664,
+    "fuentes": [
+      "https://uniglobalunion.org/news/map26/",
+      "https://www.prnewswire.com/news-releases/amazon-teamsters-rally-on-cyber-monday-to-demand-passage-of-chicago-delivery-protection-act-302949919.html",
+      "https://www.latintimes.com/amazon-workers-make-amazon-pay-protests-601977"
+    ],
+    "createdAt": "2026-11-30T11:00:58.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "intl-2026-11-30-teamsters-amazon-los-angeles",
+    "seccion": "protestas_int",
+    "pais": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "hora": "09:00",
+    "fecha": "2026-11-30",
+    "lugar": "Centro de entrega DLX5 de Amazon, 4841 West San Fernando Road, Los Ángeles, California, Estados Unidos",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "International Brotherhood of Teamsters"
+    ],
+    "motivo": "Mitin y conferencia de prensa de los Teamsters en el centro DLX5 de Amazon el Cyber Monday 30 de noviembre de 2026, desde las 9:00 (hora local del Pacífico), en el marco de la campaña global Make Amazon Pay. Los trabajadores reclaman salarios justos, condiciones de seguridad, reconocimiento sindical y respeto en el trabajo.",
+    "status": "convocada",
+    "lat": 34.2668,
+    "lng": -118.221,
+    "fuentes": [
+      "https://uniglobalunion.org/news/map26/",
+      "https://www.latintimes.com/amazon-workers-make-amazon-pay-protests-601977",
+      "https://spectrumlocalnews.com/us/snplus/business/2026/11/27/union-activists-protest-amazon-over-thanksgiving-weekend"
+    ],
+    "createdAt": "2026-11-30T11:00:58.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "intl-2026-11-30-unison-leeds-theatre-assistants",
+    "seccion": "protestas_int",
+    "pais": "Reino Unido",
+    "bandera": "🇬🇧",
+    "hora": "",
+    "fecha": "2026-11-30",
+    "lugar": "Leeds Teaching Hospitals NHS Trust, Leeds, Inglaterra, Reino Unido",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "UNISON"
+    ],
+    "motivo": "Huelga de asistentes de quirófano de UNISON en el Leeds Teaching Hospitals NHS Trust el lunes 30 de noviembre de 2026, dentro de una disputa salarial prolongada; el calendario sindical registra la jornada como única huelga activa del día en el Reino Unido.",
+    "status": "en_curso",
+    "lat": 53.8008,
+    "lng": -1.5491,
+    "fuentes": [
+      "https://www.strikecalendar.co.uk/union/unison"
+    ],
+    "createdAt": "2026-11-30T11:00:58.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "intl-2026-11-30-sri-lanka-public-sector-sick-leave",
+    "seccion": "protestas_int",
+    "pais": "Sri Lanka",
+    "bandera": "🇱🇰",
+    "hora": "",
+    "fecha": "2026-11-30",
+    "lugar": "Escuelas, hospitales y oficinas públicas de todo Sri Lanka, con concentración de referencia en Colombo",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Ceylon Teachers’ Union",
+      "Sri Lanka Teachers’ Service Union",
+      "Development Officers’ Trade Union Federation",
+      "Frente de sindicatos del sector público"
+    ],
+    "motivo": "Campaña de bajas médicas de un día lanzada hoy 30 de noviembre de 2026 por más de 70 sindicatos del sector público, incluidos maestros, directores, enfermeros, empleados de salud, conductores, oficiales de Samurdhi y técnicos, que exigen una asignación provisional de 25.000 rupias y medidas correctivas en el presupuesto 2027. GMOA y otras grandes centrales anunciaron que no participarán y en su lugar iniciaron una ‘Semana de Protesta Negra’ hasta el 5 de diciembre; trenes, autobuses y escuelas funcionan con normalidad según las autoridades.",
+    "status": "en_curso",
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "fuentes": [
+      "https://www.newswire.lk/2026/11/30/over-70-public-sector-trade-unions-launch-sick-leave-campaign-today/",
+      "https://english.newsfirst.lk/2026/11/30/opposition-aligned-trade-unions-launch-strike-over-rs-25-000-allowance",
+      "https://english.newsfirst.lk/2026/11/30/no-support-for-strikes-from-major-trade-unions"
+    ],
+    "createdAt": "2026-11-30T11:00:58.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "intl-2026-11-30-bolivia-paro-transportistas",
+    "seccion": "protestas_int",
+    "pais": "Bolivia",
+    "bandera": "🇧🇴",
+    "hora": "00:00",
+    "fecha": "2026-11-30",
+    "lugar": "Paro nacional indefinido de transportistas en las nueve regiones de Bolivia, con marchas en las capitales departamentales y concentración de referencia en La Paz",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Confederación Sindical de Choferes de Bolivia",
+      "Transporte Libre de Bolivia",
+      "Federación Departamental de Choferes Primero de Mayo de La Paz"
+    ],
+    "motivo": "Paro general indefinido del transporte sindicalizado y libre desde las 00:00 del lunes 30 de noviembre de 2026 contra el Decreto Supremo 5716 y el comunicado de la ANH que elevó el diésel a 20,57 bolivianos por litro. La medida comprende transporte urbano, interprovincial, interdepartamental, internacional y pesado, con marchas convocadas en las capitales; en Santa Cruz los transportistas convocaron a marchar en lugar de paralizar y en La Paz se anunció la suspensión de viajes interdepartamentales. El gobierno convocó a diálogo para las 14:00 del mismo día.",
+    "status": "en_curso",
+    "lat": -16.4897,
+    "lng": -68.1193,
+    "fuentes": [
+      "https://larazon.bo/economia-y-empresa/2026/11/29/transporte-libre-y-federado-de-la-paz-ratifican-paro-indefinido-desde-este-lunes",
+      "https://www.reduno.com.bo/noticias/transportistas-de-santa-cruz-convocan-a-marcha-este-lunes-contra-el-alza-del-diesel-2026112995246",
+      "https://www.infobae.com/america/agencias/2026/11/29/transportistas-van-a-una-huelga-indefinida-contra-el-alza-del-precio-del-diesel-en-bolivia"
+    ],
+    "createdAt": "2026-11-30T11:00:58.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
+  },
+  {
+    "id": "intl-2026-11-30-msu-aizawl-mpsc",
+    "seccion": "protestas_int",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "",
+    "fecha": "2026-11-30",
+    "lugar": "Aizawl, Mizoram, India",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Mizo Students Union (MSU)"
+    ],
+    "motivo": "Mitin pacífico convocado en Aizawl el lunes 30 de noviembre de 2026 por la Mizo Students Union para pedir la renuncia del presidente de la Mizoram Public Service Commission, R Lalramnghaka, en el marco de una protesta en curso por presuntas irregularidades en los procesos de selección de la comisión.",
+    "status": "convocada",
+    "lat": 23.7307,
+    "lng": 92.7173,
+    "fuentes": [
+      "https://werindia.com/news/national/nenow/Mizoram-MSU-announces-November-30-rally-demanding-resignation-of-MPSC-chairman-87269283"
+    ],
+    "createdAt": "2026-11-30T11:00:58.000Z",
+    "updatedAt": "2026-11-30T11:20:42Z"
   }
 ]
