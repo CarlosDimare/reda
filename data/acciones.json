@@ -1,43 +1,45 @@
 [
   {
-    "id": "ar-2026-12-01-marcha-mujeres-afganas-buenos-aires",
+    "id": "ar-2026-12-02-paro-bancario-santander",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "16:30",
-    "fecha": "2026-12-01",
-    "lugar": "Obelisco de Buenos Aires, Avenida 9 de Julio, y Plaza de Mayo, Ciudad Autónoma de Buenos Aires, Argentina",
-    "tipoAccion": "movilizacion",
+    "hora": "",
+    "fecha": "2026-12-02",
+    "lugar": "Sucursales del Banco Santander de todo el país, Argentina; en Rosario, movilización frente a la sucursal de Oroño 759",
+    "tipoAccion": "huelga",
     "organizaciones": [
-      "Convocatoria ciudadana surgida en redes sociales"
+      "Asociación Bancaria (La Bancaria)",
+      "La Bancaria seccional Rosario"
     ],
-    "motivo": "Marcha mundial por las mujeres y niñas afganas convocada para el martes 1 de diciembre de 2026. En Buenos Aires la concentración está prevista desde las 16:30 en el Obelisco, con otra convocatoria en Plaza de Mayo a partir de las 17:00, para denunciar las restricciones impuestas por el régimen talibán y exigir el respeto de los derechos de las mujeres y niñas de Afganistán. La convocatoria propone vestir de blanco con un distintivo violeta.",
-    "status": "convocada",
+    "motivo": "Segunda jornada del paro nacional en el Banco Santander, este miércoles 2 de diciembre de 2026, durante las últimas tres horas de atención al público. La Asociación Bancaria reclama por despidos encubiertos, cierre de sucursales, incumplimiento del Convenio Colectivo de Trabajo 18/75, tercerización de servicios, incorrecto encuadramiento convencional y persecución sindical. La primera jornada se realizó el martes 1 de diciembre con fuerte adhesión.",
+    "status": "en_curso",
     "lat": -34.6037,
     "lng": -58.3816,
     "fuentes": [
-      "https://www.cadena3.com/noticia/sociedad/marcha-global-por-los-derechos-de-las-mujeres-en-afganistan-la-lucha-por-la-libertad-sigue_618062",
-      "https://radio3cadenapatagonia.com.ar/convocan-a-una-marcha-mundial-por-los-derechos-de-las-mujeres-en-afganistan/",
-      "https://sudacas.com.ar/marcha-mundial-mujeres-afganas-1-diciembre-plaza-de-mayo/",
-      "https://infotecrealico.com.ar/contenido/91004/argentina-se-suma-a-la-marcha-mundial-por-las-mujeres-de-afganistan"
+      "https://www.elobservador.com/argentina/economia/paro-nacional-bancos-vivo-empieza-hoy-la-segunda-jornada-protesta-cuales-son-las-sucursales-afectadas-n6065863",
+      "https://algoencomun.com.ar/conflicto-en-el-banco-santander-la-bancaria-rosario-se-suma-al-paro-nacional-del-1-y-2-de-diciembre-y-moviliza-contra-el-ajuste/",
+      "https://rtn.com.ar/el-banco-santander-tendra-dos-dias-de-paro/",
+      "https://www.baenegocios.com/economia/sorpresivo-paro-bancario-en-diciembre-cuando-sera-y-como-funcionara-la-atencion-al-publico/",
+      "https://www.conclusion.com.ar/gremiales/la-bancaria-lleva-adelante-un-paro-en-todo-el-pais-por-el-conflicto-con-el-banco-de-santander/12/2026/"
     ],
     "createdAt": "2026-12-01T00:14:37.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "updatedAt": "2026-12-02T14:22:37Z"
   },
   {
-    "id": "ar-2026-12-01-paro-ate-anac-aeropuertos",
+    "id": "ar-2026-12-02-paro-ate-anac-aeropuertos",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "10:00",
-    "fecha": "2026-12-01",
-    "lugar": "Aeropuerto Internacional General Martín Miguel de Güemes, Salta, y aeropuertos de todo el país, Argentina",
+    "hora": "",
+    "fecha": "2026-12-02",
+    "lugar": "Aeropuertos de todo el país, Argentina; el plan de lucha se inició en el Aeropuerto Internacional General Martín Miguel de Güemes, Salta",
     "tipoAccion": "huelga",
     "organizaciones": [
       "Asociación Trabajadores del Estado (ATE)",
       "Coordinación Nacional ATE-ANAC"
     ],
-    "motivo": "Plan de lucha de ATE-ANAC que comenzó el martes 1 de diciembre de 2026 a las 10:00 en el aeropuerto de Salta y se extiende hasta el 31 de diciembre, con asambleas y acciones simultáneas en otras terminales del país. Incluye paro a la japonesa, retención de tareas y paro total de actividades en reclamo de una recomposición salarial, la convocatoria a paritarias sectoriales y mayor financiamiento para la Administración Nacional de Aviación Civil (ANAC) tras diez meses de congelamiento salarial.",
+    "motivo": "Continúa este miércoles 2 de diciembre el plan de lucha de ATE-ANAC iniciado el martes en el aeropuerto de Salta y que se extiende hasta el 31 de diciembre, con asambleas y acciones simultáneas en terminales de todo el país. Incluye paro a la japonesa, retención de tareas y posibles ceses totales de actividades en reclamo de una recomposición salarial, la convocatoria a paritarias sectoriales y mayor financiamiento para la Administración Nacional de Aviación Civil (ANAC). Si no hay respuestas, las medidas se profundizarán desde el 15 de diciembre.",
     "status": "en_curso",
     "lat": -24.856,
     "lng": -65.4862,
@@ -45,380 +47,182 @@
       "https://www.perfil.com/politica/paro-en-los-aeropuertos-ate-anac-inicia-un-plan-de-lucha-en-diciembre-y-advierte-por-demoras-en-los-vuelos-ahEWZ1P4IIa8",
       "https://ate.org.ar/261125-anac-paro/",
       "https://www.a24.com/actualidad/paro-aeropuertos-ate-anac-anuncio-medidas-fuerza-todo-diciembre-y-podria-afectar-los-vuelos-n1619096",
-      "https://www.agencianova.com/gremiales/2026/11/23/175652/no-voy-en-tren-tampoco-en-avion-anuncian-medidas-de-fuerza-en-aeropuertos-durante-todo-diciembre/",
-      "https://www.minutouno.com/politica/paro-nacional-parcial-afectara-el-transporte-publico-pasajeros-que-hora-y-donde-n6351038",
-      "https://latinmediaok.com/nota/trabajadores-de-anac-inician-un-paro-escalonado-en-aeropuertos-desde-salta-este-martes-a-las-10",
-      "https://www.surenio.com.ar/ante-la-falta-de-respuesta-ate-anuncio-medidas-de-fuerza-en-los-aeropuertos-del-pais/",
-      "https://www.minutofueguino.com.ar/nacionales/alerta-para-los-pasajeros-habr-protestas-rotativas-en-los-aeropuertos-del-pas.htm"
+      "https://www.primeraedicion.com.ar/nota/101165590/llegan-las-fiestas-de-fin-de-ano-y-una-medida-de-fuerza-podria-complicar-los-vuelos-en-todo-el-pais/",
+      "https://freemedia.com.ar/ate-protestas-aeropuertos-diciembre-demoras-vuelos/",
+      "https://www.infobae.com/economia/2026/12/01/anunciaron-un-nuevo-paro-a-la-japonesa-en-los-aeropuertos-del-pais-y-podria-haber-demoras-en-los-vuelos/"
     ],
     "createdAt": "2026-12-01T00:14:37.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "updatedAt": "2026-12-02T14:22:37Z"
   },
   {
-    "id": "ar-2026-12-01-paro-bancario-santander",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-01",
-    "lugar": "Sucursales del Banco Santander de todo el país, Argentina; en Rosario, movilización frente a la sucursal de Oroño 759",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Asociación Bancaria (La Bancaria)",
-      "La Bancaria seccional Rosario"
-    ],
-    "motivo": "Paro nacional en el Banco Santander los días martes 1 y miércoles 2 de diciembre de 2026, durante las últimas tres horas de atención al público, en reclamo por despidos encubiertos, cierre de sucursales, incumplimiento del Convenio Colectivo de Trabajo 18/75, tercerización de servicios y persecución sindical. La Asociación Bancaria lleva adelante este martes la primera jornada de protesta y en Rosario habrá una movilización frente a la sucursal de Oroño 759 desde las 11:00.",
-    "status": "en_curso",
-    "lat": -34.6037,
-    "lng": -58.3816,
-    "fuentes": [
-      "https://algoencomun.com.ar/conflicto-en-el-banco-santander-la-bancaria-rosario-se-suma-al-paro-nacional-del-1-y-2-de-diciembre-y-moviliza-contra-el-ajuste/",
-      "https://www.elobservador.com/argentina/economia/paro-bancario-confirmado-que-sucursales-cerraran-y-va-que-pasara-los-pagos-diciembre-2026-n6065065",
-      "https://rtn.com.ar/el-banco-santander-tendra-dos-dias-de-paro/",
-      "https://www.baenegocios.com/economia/sorpresivo-paro-bancario-en-diciembre-cuando-sera-y-como-funcionara-la-atencion-al-publico/",
-      "https://www.conclusion.com.ar/gremiales/la-bancaria-lleva-adelante-un-paro-en-todo-el-pais-por-el-conflicto-con-el-banco-de-santander/12/2026/"
-    ],
-    "createdAt": "2026-12-01T00:14:37.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "ar-2026-12-01-movilizacion-betti-chana-moni",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "12:00",
-    "fecha": "2026-12-01",
-    "lugar": "Tribunales de Comodoro Py, barrio de Retiro, Ciudad Autónoma de Buenos Aires, Argentina",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Organizaciones de derechos humanos y feministas convocantes"
-    ],
-    "motivo": "Movilización convocada para el martes 1 de diciembre de 2026 a las 12:00 frente a los Tribunales de Comodoro Py para exigir la libertad inmediata de Betti, Chana y Moni, detenidas desde el 18 de noviembre en el marco de la búsqueda y extradición del militante social y refugiado italiano Leonardo Bertulazzi. Las organizaciones denuncian persecución política y condiciones de detención que ponen en riesgo la salud integral de las detenidas, y reclaman el apartamiento de la jueza María Servini y la renuncia de la ministra de Seguridad Alejandra Monteoliva.",
-    "status": "convocada",
-    "lat": -34.5875,
-    "lng": -58.3735,
-    "fuentes": [
-      "https://argentina.indymedia.org/2026/11/30/movilizacion-para-exigir-la-liberacion-de-betti-chana-y-moni/",
-      "https://redeco.com.ar/nacional/ddhh/78451-movilizacion-para-exigir-la-liberacion-de-betti-chana-y-moni"
-    ],
-    "createdAt": "2026-12-01T00:14:37.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "ar-2026-12-01-panazo-cipan-congreso",
+    "id": "ar-2026-12-02-paro-aceiteros-reforma-laboral",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "hora": "10:00",
-    "fecha": "2026-12-01",
-    "lugar": "Plaza de los Dos Congresos, Ciudad Autónoma de Buenos Aires, Argentina",
+    "fecha": "2026-12-02",
+    "lugar": "Avenida de Mayo y Salta, Ciudad Autónoma de Buenos Aires, y plantas aceiteras de todo el país, Argentina",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Federación de Trabajadores del Complejo Industrial Oleaginoso, Desmotadores de Algodón y Afines de la República Argentina",
+      "Frente de Sindicatos Unidos (FreSU)"
+    ],
+    "motivo": "Huelga nacional desde la medianoche y movilización hacia el Parlamento, con concentración prevista a las 10:00 de este miércoles 2 de diciembre de 2026 en la intersección de Avenida de Mayo y Salta, en rechazo al proyecto de Reforma Laboral que se debate en el Congreso. El gremio sostiene que la reforma no contiene ningún punto que favorezca a los trabajadores y que afecta la producción, el empleo y el poder adquisitivo.",
+    "status": "en_curso",
+    "lat": -34.6087,
+    "lng": -58.3842,
+    "fuentes": [
+      "https://www.degremiales.com/Aceiteros-paran-contra-la-Reforma-Laboral-y-desafian-a-la-CIARA-Podrian-generar-mas-empleo-si-reducen-la-jornada-4465"
+    ],
+    "createdAt": "2026-12-02T14:04:18.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
+  },
+  {
+    "id": "ar-2026-12-02-marcha-salud-bonaerense-la-plata",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "10:00",
+    "fecha": "2026-12-02",
+    "lugar": "Ministerio de Salud de la Provincia de Buenos Aires, La Plata, Buenos Aires, Argentina",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Centro de Industriales Panaderos (CIPAN)",
-      "Federación de Panaderos de Merlo"
+      "Trabajadores de la salud de la provincia de Buenos Aires",
+      "Asociación Trabajadores del Estado (ATE)"
     ],
-    "motivo": "Tercer Panazo convocado para el martes 1 de diciembre de 2026 a las 10:00 frente al Congreso para visibilizar la crisis del sector panadero, la caída del consumo, las deudas y los cierres de locales. CIPAN reclama medidas de la Secretaría de Trabajo y del Gobierno nacional para preservar las fuentes de trabajo y sostiene que cerraron unas 4.000 panaderías y se perdieron más de 27.000 puestos de trabajo en el país.",
+    "motivo": "Movilización al Ministerio de Salud bonaerense convocada para este miércoles 2 de diciembre de 2026 a las 10:00 en La Plata, bajo la consigna 'En defensa de la salud pública bonaerense: sin derechos laborales no hay derecho a la salud'. Exigen el pase a planta permanente de todos los becarios y trabajadores precarizados, una recomposición salarial inmediata, un bono de fin de año y un presupuesto de emergencia en salud.",
+    "status": "en_curso",
+    "lat": -34.9187,
+    "lng": -57.9536,
+    "fuentes": [
+      "https://www.diagonales.com/provincia/trabajadores-bonaerenses-marchan-al-ministerio-de-salud-de-la-pba-para-reclamar-aumentos-y-pases-a-planta_a6b0edaed59d8ba7b5a1ab43b"
+    ],
+    "createdAt": "2026-12-02T14:04:18.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
+  },
+  {
+    "id": "ar-2026-12-02-marcha-cta-tribunales-dnu-70-23",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-02",
+    "lugar": "Tribunales de la Nación, centro porteño, Ciudad Autónoma de Buenos Aires, Argentina",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Central de Trabajadores de la Argentina (CTA)",
+      "CTA Autónoma",
+      "Centro de Ex Combatientes Islas Malvinas (CECIM) La Plata",
+      "organizaciones sociales, políticas, territoriales y de derechos humanos"
+    ],
+    "motivo": "Movilización a los Tribunales del centro porteño realizada este miércoles 2 de diciembre de 2026 en rechazo al fallo de la Corte Suprema que revocó la sentencia de la Sala III de la Cámara Federal de La Plata que cuestionaba la constitucionalidad del artículo 154 del DNU 70/2023 y dejó nuevamente vigente la derogación de la Ley de Tierras Rurales. Las CTA reclamaron la derogación del DNU y anunciaron una próxima movilización al Congreso para pedir la nulidad de la norma.",
+    "status": "finalizado",
+    "lat": -34.6013,
+    "lng": -58.3859,
+    "fuentes": [
+      "https://www.degremiales.com/Las-CTA-marcharon-a-Tribunales-contra-el-fallo-de-la-Corte-y-reclamaron-la-derogacion-del-DNU-70-23-5398"
+    ],
+    "createdAt": "2026-12-02T14:04:18.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
+  },
+  {
+    "id": "ar-2026-12-02-marcha-ciencia-cnea-inti-unsam",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-02",
+    "lugar": "Polo Tecnológico Migueletes, San Martín, Buenos Aires, Argentina; caravana hacia el Centro Atómico Constituyentes",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Trabajadores de la Comisión Nacional de Energía Atómica (CNEA)",
+      "Asamblea Multisectorial del INTI",
+      "SIDIUNSAM",
+      "ATE CONICET UNSAM",
+      "Cátedra Heras",
+      "Autogestión Pedagógica",
+      "EH UNSAM"
+    ],
+    "motivo": "Marcha de antorchas, caravana y movilización realizada este miércoles 2 de diciembre de 2026 en defensa de la ciencia, la tecnología y la producción nacional contra los despidos, los bajos salarios y el vaciamiento de organismos estratégicos. Denuncian 170 despidos de personal contratado en la CNEA, salarios de licenciados y doctores por debajo de la línea de pobreza, y el riesgo de nuevos despidos en el INTI. La caravana se dirigió además al Centro Atómico Constituyentes.",
+    "status": "finalizado",
+    "lat": -34.569,
+    "lng": -58.535,
+    "fuentes": [
+      "https://www.degremiales.com/Ciencia-y-tecnologia-trabajadores-de-CNEA-INTI-y-UNSAM-marcharon-contra-los-bajos-salarios-y-el-ajuste-5291",
+      "https://www.degremiales.com/ATE-protesto-en-la-CNEA-y-analiza-convocar-a-un-paro-nacional-por-los-despidos-en-el-organismo-5027"
+    ],
+    "createdAt": "2026-12-02T14:04:18.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
+  },
+  {
+    "id": "ar-2026-12-02-marcha-jubilados-congreso",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "15:00",
+    "fecha": "2026-12-02",
+    "lugar": "Plaza de los Dos Congresos, frente al Congreso de la Nación, Ciudad Autónoma de Buenos Aires, Argentina",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Jubilados autoconvocados",
+      "Zapateros Unidos",
+      "Confederación Argentina de Trabajadores del Transporte (CATT)",
+      "Unión General de Asociaciones de Trabajadores del Transporte (UGATT)"
+    ],
+    "motivo": "Marcha semanal de jubilados y pensionados frente al Congreso, este miércoles 2 de diciembre de 2026 desde las 15:00, contra el ajuste, el recorte de haberes y la falta de medicamentos. Se suman los fabricantes de calzado con un 'Zapatazo por nuestros jubilados' y entrega solidaria de zapatos, mientras que los gremios del transporte CATT y UGATT participan a partir de las 17:00 para exigir respuestas urgentes a las demandas del sector y el cese de la represión.",
     "status": "convocada",
     "lat": -34.6077,
     "lng": -58.3848,
     "fuentes": [
-      "https://adnhd.com/el-sector-panadero-convoca-a-un-nuevo-panazo-frente-al-congreso-por-la-crisis-y-las-deudas/",
-      "https://infomiba.com.ar/nota/59887/hoy-lo-que-mas-tenemos-los-panaderos-son-deudas-convocan-a-un-nuevo-panazo-frente-al-congreso/",
-      "https://www.c5n.com/economia/panazo-el-congreso-cerraron-4000-panaderias-y-se-perdieron-27000-puestos-trabajo-n255666"
+      "https://elcactus.com.ar/2026/12/zapatazo-en-el-congreso-fabricantes-de-calzado-se-movilizan-junto-a-los-jubilados/",
+      "https://monitorgremial.com.ar/gremios-del-transporte-salen-a-la-calle-con-los-jubilados-deben-ser-atendidos-de-manera-urgente/"
     ],
-    "createdAt": "2026-12-01T16:28:57.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "createdAt": "2026-12-02T14:04:18.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
   },
   {
-    "id": "ar-2026-12-01-marcha-mujeres-afganas-salta",
+    "id": "ar-2026-12-02-marcha-jubilados-pami-catamarca",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "17:00",
-    "fecha": "2026-12-01",
-    "lugar": "Plaza 9 de Julio, Salta, Argentina",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Organizaciones convocantes de la Marcha Mundial por las Mujeres de Afganistán"
-    ],
-    "motivo": "La concentración se realizará hoy, martes 1 de diciembre de 2026, a las 17:00 en la plaza 9 de Julio de Salta como parte de la Marcha Mundial por las Mujeres y Niñas Afganas. Los convocantes piden vestir ropa blanca y denuncian que las autoridades talibanes de Balj ordenaron borrar los nombres de las mujeres de registros públicos y reemplazarlos por “Bibi”, además de las restricciones a la educación, el trabajo y la participación pública.",
-    "status": "convocada",
-    "lat": -24.7879,
-    "lng": -65.4077,
-    "fuentes": [
-      "https://www.eltribuno.com/salta/2026-12-1-9-55-0-salta-se-suma-a-la-marcha-mundial-por-las-mujeres-afganas"
-    ],
-    "createdAt": "2026-12-01T16:28:57.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "ar-2026-12-01-marcha-mujeres-afganas-jujuy",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "18:00",
-    "fecha": "2026-12-01",
-    "lugar": "Plaza Belgrano, San Salvador de Jujuy, Jujuy, Argentina",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Organizaciones convocantes de la Marcha Mundial por las Mujeres de Afganistán"
-    ],
-    "motivo": "Movilización prevista para el martes 1 de diciembre de 2026 a las 18:00 en Plaza Belgrano, en el marco de la Marcha Mundial por las Mujeres de Afganistán. Se convoca a asistir con ropa blanca bajo la consigna “Mi identidad no se borra, Afganistán no estás sola” en respuesta a las nuevas restricciones denunciadas en Balj, donde las autoridades talibanes habrían ordenado eliminar los nombres de las mujeres de los registros públicos y reemplazarlos por “Bibi”.",
-    "status": "convocada",
-    "lat": -24.1949,
-    "lng": -65.3029,
-    "fuentes": [
-      "https://www.somosjujuy.com.ar/jujuy/convocan-marchar-mujeres-afganistan-jujuy-motivos-movilizacion-mundial-n128004"
-    ],
-    "createdAt": "2026-12-01T16:28:57.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "ar-2026-12-01-protesta-despidos-coca-cola-tucuman",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-01",
-    "lugar": "Planta de Coca-Cola sobre la Ruta Nacional 38, San Miguel de Tucumán, Tucumán, Argentina",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Trabajadores tercerizados de Coca-Cola",
-      "Delegados gremiales del sector camionero y del personal tercerizado"
-    ],
-    "motivo": "Trabajadores tercerizados de las áreas de reparto y producción protestaron este martes 1 de diciembre de 2026 frente a la planta de Coca-Cola sobre la Ruta Nacional 38 en Tucumán tras denunciar desvinculaciones y restricciones para ingresar. Las cifras denunciadas van de 75 a unos 80 trabajadores, con 76 familias del área de reparto según el delegado camionero Mario Gómez. Según el delegado José Nieva, les impidieron el ingreso, les dijeron que debían reclamar a la empresa tercerizada y la entrada fue rodeada por policías. Esperaban representantes de la Secretaría de Trabajo; Salta Refrescos confirmó que concluyó contratos con transportistas y que cada prestadora responde por su personal.",
-    "status": "en_curso",
-    "lat": -26.8353,
-    "lng": -65.2634,
-    "fuentes": [
-      "https://www.lv12.com.ar/planta/tercerizados-planta-coca-cola-tucuman-hay-un-despido-masivo-75-personas-n207407",
-      "https://www.pagina12.com.ar/2026/12/01/denuncian-76-despidos-en-una-planta-de-coca-cola-en-tucuman/",
-      "https://www.elonce.com/sociedad/denuncian-unos-80-despidos-de-trabajadores-tercerizados-de-coca-cola-en-tucuman.htm",
-      "https://www.contextotucuman.com/nota/429916/tension-en-coca-cola-tucuman-denuncian-despidos-masivos-que-afectarian-a-casi-80-empleados.html"
-    ],
-    "createdAt": "2026-12-01T16:28:57.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "ar-2026-12-01-marcha-justicia-denise-aguero-resistencia",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-01",
-    "lugar": "Escuela de Educación Secundaria N.º 31 José Gervasio Artigas, barrio Santa Inés, Resistencia, Chaco, Argentina",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Estudiantes y familias de la Escuela de Educación Secundaria N.º 31 José Gervasio Artigas"
-    ],
-    "motivo": "Estudiantes y familias se concentraron este martes 1 de diciembre de 2026 por la mañana frente a la Escuela de Educación Secundaria N.º 31 José Gervasio Artigas de Resistencia para pedir justicia por la muerte de Denise Agüero, adolescente de 16 años hallada sin vida el viernes anterior. Los manifestantes cuestionaron la actuación de los directivos, denunciaron que la joven sufrió bullying sin respuestas, golpearon el portón del establecimiento y reclamaron explicaciones a docentes al finalizar la jornada, mientras policías custodiaban el acceso.",
-    "status": "finalizado",
-    "lat": -27.4514,
-    "lng": -58.9866,
-    "fuentes": [
-      "https://adnhd.com/marcha-y-reclamos-en-la-escuela-de-denise-aguero-en-resistencia/",
-      "https://www.datachaco.com/655299-caso-denisse-aguero-denuncian-meses-de-bullying-amenazas-de-muerte-y-falta-de-respuestas-de-una-escuela",
-      "https://www.alertaurbana.com.ar/104323-hicieron-un-experimento-con-mi-hija-la-mama-de-denisse-denuncio-que-la-escuela-no-la-protegio-del-acoso"
-    ],
-    "createdAt": "2026-12-01T16:28:57.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-huelga-nacional-francia",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "14:00",
-    "fecha": "2026-12-01",
-    "lugar": "Plaza de Italia, Bastilla y Plaza de la République, París; cerca de 150 manifestaciones en toda Francia",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "CGT",
-      "Force Ouvrière (FO)",
-      "CFDT",
-      "UNSA",
-      "FSU",
-      "Solidaires",
-      "CFE-CGC",
-      "FA-FP"
-    ],
-    "motivo": "Jornada nacional de huelga y manifestaciones del martes 1 de diciembre de 2026 convocada por CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC y FA-FP, con llamado también a trabajadores privados, jubilados y estudiantes. En París la marcha partió poco después de las 14:00 desde la plaza de Italia, pasó por Bastilla y se dirigió a la plaza de la République por el puente de Austerlitz y el boulevard Richard-Lenoir, con cierre de estaciones de metro y desvíos de autobuses. Los sindicatos reclaman el descongelamiento y la revalorización del punto de índice, aumentos salariales, indexación y más financiamiento de los servicios públicos, en rechazo a las medidas del gobierno y al aumento del SMIC del 1,6% vigente desde el mismo día.",
-    "status": "en_curso",
-    "lat": 48.8676,
-    "lng": 2.3634,
-    "fuentes": [
-      "https://www.sortiraparis.com/es/noticias/en-paris/articles/359706-manifestacion-del-1-de-diciembre-en-paris-cual-es-el-recorrido",
-      "https://www.sortiraparis.com/en/news/in-paris/articles/359385-protest-and-strike-in-paris-on-december-1-demonstrations-schools-transport-what-to-expect",
-      "https://www.parisalacarte.com/paris-protests/",
-      "https://www.thelocal.fr/20261127/what-to-expect-from-frances-december-1st-strike",
-      "https://www.cgtetat.fr/societe-959/mobilisations/article/1er-decembre-retrouvez-les-mobilisations-pres-de-chez-vous"
-    ],
-    "createdAt": "2026-12-01T00:12:51.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-marcha-docentes-venezuela",
-    "seccion": "protestas_int",
-    "pais": "Venezuela",
-    "bandera": "🇻🇪",
     "hora": "09:00",
-    "fecha": "2026-12-01",
-    "lugar": "Plaza Caracas hacia la sede de la Asamblea Nacional, Caracas, y concentraciones en todos los estados de Venezuela",
+    "fecha": "2026-12-02",
+    "lugar": "Plaza 25 de Mayo y PAMI, San Fernando del Valle de Catamarca, Catamarca, Argentina",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Federación Venezolana de Maestros (FVM)",
-      "Sector universitario, salud, jubilados y empleados públicos"
+      "Jubilados Autoconvocados de Catamarca"
     ],
-    "motivo": "Movilización nacional convocada por la Federación Venezolana de Maestros (FVM) para el martes 1 de diciembre de 2026 a las 9:00, con concentraciones en todos los estados. En el Distrito Capital la marcha partió de la Plaza Caracas hacia la sede de la Asamblea Nacional. Docentes, universitarios, trabajadores de la salud, jubilados y empleados públicos exigen ajustes salariales, un aguinaldo digno —rechazan el pago fraccionado de 75 dólares y piden al menos 500 dólares— y el cese de las suspensiones administrativas que afectan a más de 6.000 trabajadores de la educación.",
+    "motivo": "XCIX Marcha de Jubilados Autoconvocados de Catamarca, convocada para este miércoles 2 de diciembre de 2026 a las 09:00 en la Plaza 25 de Mayo, con movilización al PAMI bajo la consigna '¡Vamos al PAMI!'. Exigen el fin de la intervención del PAMI y la ANSES, la restitución de los medicamentos gratuitos, un aumento de emergencia para jubilaciones y pensiones, y rechazan el ajuste, la reforma laboral y el RIGI.",
     "status": "en_curso",
-    "lat": 10.5006,
-    "lng": -66.9214,
+    "lat": -28.4696,
+    "lng": -65.7795,
     "fuentes": [
-      "https://elpitazo.net/regiones/reclamo-de-salarios-y-aguinaldos-dignos-trabajadores-publicos-vuelven-a-las-calles-este-1dic/",
-      "https://lapatilla.com/2026/11/30/federacion-venezolana-maestros-marcha-1dic-asamblea-nacional-suspensiones",
-      "https://efectococuyo.com/la-humanidad/maestros-convocan-nueva-marcha-nacional-este-martes-para-exigir-salarios-y-aguinaldos-dignos",
-      "https://www.diariorepublica.com/nacionales/maestros-convocan-a-marcha-nacional-este-1-de-diciembre-por-aguinaldos-dignos"
+      "https://inforama.com.ar/actualidad/2026/12/01/jubilados-autoconvocados-de-catamarca-marcharan-al-pami-este-miercoles/"
     ],
-    "createdAt": "2026-12-01T00:12:51.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "createdAt": "2026-12-02T14:04:18.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
   },
   {
-    "id": "intl-2026-12-01-marcha-mujeres-afganas-cdmx",
-    "seccion": "protestas_int",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "hora": "19:00",
-    "fecha": "2026-12-01",
-    "lugar": "Ángel de la Independencia, Paseo de la Reforma, hasta el Zócalo, Ciudad de México, México",
-    "tipoAccion": "movilizacion",
+    "id": "ar-2026-12-02-corte-autopista-la-plata",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-02",
+    "lugar": "Subida de la Autopista Buenos Aires–La Plata, a la altura de Diagonal 74, La Plata, Buenos Aires, Argentina",
+    "tipoAccion": "corte",
     "organizaciones": [
-      "Colectivos y organizaciones convocantes de la Marcha Mundial por las Mujeres de Afganistán"
+      "Organizaciones sociales y sindicales"
     ],
-    "motivo": "Marcha Mundial por las Mujeres de Afganistán convocada en la Ciudad de México para el martes 1 de diciembre de 2026 a las 19:00, desde el Ángel de la Independencia hasta el Zócalo. Colectivos y ciudadanía exigen el respeto a los derechos de las mujeres y niñas afganas bajo el régimen talibán y denuncian las restricciones a la educación, el trabajo y la participación pública. Se convoca a vestir de blanco y portar un distintivo morado.",
-    "status": "convocada",
-    "lat": 19.427,
-    "lng": -99.1677,
+    "motivo": "Corte realizado en la mañana de este miércoles 2 de diciembre de 2026 en la subida de la Autopista Buenos Aires–La Plata, a la altura de Diagonal 74, en rechazo a las políticas de ajuste del Gobierno nacional, el recorte de jubilaciones, la pérdida del poder adquisitivo y el desfinanciamiento de programas sociales. La medida generó demoras en el acceso a La Plata y se mantuvo bajo supervisión de las fuerzas de seguridad, sin incidentes.",
+    "status": "finalizado",
+    "lat": -34.92,
+    "lng": -57.96,
     "fuentes": [
-      "https://www.excelsior.com.mx/ciudad-de-mexico/llego-diciembre-y-con-marchas-y-manifestaciones-cdmx",
-      "https://www.record.com.mx/historia/marcha-mundial-por-las-mujeres-de-afganistan-en-cdmx-fecha-horario-ruta-y-motivo-de-la-movilizacion-2026113018361495709",
-      "https://www.eluniversal.com.mx/tendencias/convocan-a-marcha-mundial-por-las-mujeres-afganas-este-1-de-diciembre-por-que-se-manifiestan-ante-regimen-taliban/"
+      "https://www.degremiales.com/Protesta-en-La-Plata-corte-en-la-subida-de-la-Autopista-por-los-ajustes-del-Gobierno-y-el-recorte-a-las-jubilaciones-4010"
     ],
-    "createdAt": "2026-12-01T00:12:51.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-marcha-mujeres-afganas-bogota",
-    "seccion": "protestas_int",
-    "pais": "Colombia",
-    "bandera": "🇨🇴",
-    "hora": "16:30",
-    "fecha": "2026-12-01",
-    "lugar": "Plaza de Bolívar, La Candelaria, Bogotá, Colombia",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Colectivos ciudadanos y organizaciones sociales convocantes"
-    ],
-    "motivo": "Marcha Mundial por las Mujeres de Afganistán convocada en Bogotá para el martes 1 de diciembre de 2026 a las 16:30, con punto de encuentro en la Plaza de Bolívar, en La Candelaria. La movilización exige respeto a los derechos de las mujeres y niñas afganas y forma parte de una jornada internacional con concentraciones en México, Perú y otros países. La Secretaría de Gobierno distrital acompañará la jornada con gestores de Diálogo Social.",
-    "status": "convocada",
-    "lat": 4.5981,
-    "lng": -74.076,
-    "fuentes": [
-      "https://www.alerta.com.co/actualidad-nacional/manifestaciones-en-bogota-del-1-al-6-de-diciembre-del-2026-programacion-de-eventos-255716",
-      "https://www.minuto60.com/mundo/marcha-las-mujeres-afganistan-mundial-bogota-1-diciembre-lugar/19949"
-    ],
-    "createdAt": "2026-12-01T00:12:51.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-citu-marcha-parlamento-delhi",
-    "seccion": "protestas_int",
-    "pais": "India",
-    "bandera": "🇮🇳",
-    "hora": "10:00",
-    "fecha": "2026-12-01",
-    "lugar": "Ramlila Maidan hasta el puente Maharaja Ranjit Singh, Nueva Delhi, India",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Centre of Indian Trade Unions (CITU)"
-    ],
-    "motivo": "Cerca de 100.000 trabajadores de todo el país, incluidas más de 50.000 mujeres, marcharon el martes 1 de diciembre de 2026 desde Ramlila Maidan hacia el Parlamento bajo la convocatoria 'Sansad Chalo' del Centre of Indian Trade Unions (CITU). La policía les prohibió inicialmente salir del recinto, pero tras negociaciones el contingente avanzó hasta el puente Maharaja Ranjit Singh, donde inició un sit-in en la calzada que continuaba al cierre de esta edición. Exigen un salario mínimo mensual de 42.000 rupias, una pensión universal de 21.000 rupias, la derogación de los cuatro códigos laborales, la restauración de MGNREGA, el reconocimiento de las trabajadoras ASHA, Anganwadi y de comidas escolares, y el retiro del proceso especial de revisión electoral.",
-    "status": "en_curso",
-    "lat": 28.6426,
-    "lng": 77.241,
-    "fuentes": [
-      "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece",
-      "https://www.thehindu.com/news/national/workers-from-across-the-country-reach-ramlila-maidan-for-march-to-parliament/article71761946.ece"
-    ],
-    "createdAt": "2026-12-01T00:12:51.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-mineros-peru-parlamento",
-    "seccion": "protestas_int",
-    "pais": "Perú",
-    "bandera": "🇵🇪",
-    "hora": "14:00",
-    "fecha": "2026-12-01",
-    "lugar": "Parque Universitario, frente al Parlamento, Lima, Perú",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Mineros informales o irregulares del Perú"
-    ],
-    "motivo": "Concentración de cientos de mineros informales o irregulares frente al Parlamento de Perú, en Lima, convocada para el martes 1 de diciembre de 2026 a las 14:00 en el Parque Universitario. Reclaman que se amplíe por un año más el proceso de regularización de sus actividades, mientras el Congreso aborda la demanda en una sesión extraordinaria de la Comisión de Energía y Minas.",
-    "status": "en_curso",
-    "lat": -12.0569,
-    "lng": -77.0353,
-    "fuentes": [
-      "https://www.swissinfo.ch/spa/martes,-1-de-diciembre-de-2026/92464727",
-      "https://www.infobae.com/america/agencias/2026/12/01/martes-1-de-diciembre-de-2026-0800-gmt"
-    ],
-    "createdAt": "2026-12-01T00:12:51.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-marcha-mujeres-afganas-cochabamba",
-    "seccion": "protestas_int",
-    "pais": "Bolivia",
-    "bandera": "🇧🇴",
-    "hora": "19:30",
-    "fecha": "2026-12-01",
-    "lugar": "Plaza de las Banderas, Cochabamba, Bolivia",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Colectivos ciudadanos convocantes"
-    ],
-    "motivo": "Concentración en Cochabamba como parte de la Marcha Mundial por las Mujeres de Afganistán, convocada para el martes 1 de diciembre de 2026 a las 19:30 en la plaza de las Banderas. La convocatoria invita a llevar un pañuelo blanco en solidaridad con las mujeres y niñas afganas y a visibilizar las restricciones que enfrentan para acceder a la educación, trabajar y participar en la vida pública.",
-    "status": "convocada",
-    "lat": -17.3935,
-    "lng": -66.1568,
-    "fuentes": [
-      "https://femmedia.com.bo/cochabamba-se-suma-a-una-movilizacion-mundial-en-defensa-de-las-mujeres-y-ninas-afganas/"
-    ],
-    "createdAt": "2026-12-01T00:12:51.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-marcha-mujeres-afganas-morelia",
-    "seccion": "protestas_int",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "hora": "19:00",
-    "fecha": "2026-12-01",
-    "lugar": "Avenida Francisco I. Madero Poniente, frente a la Catedral y Palacio de Gobierno, Morelia, Michoacán, México",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Colectivos y ciudadanos convocantes",
-      "Deudores Alimentarios Michoacán"
-    ],
-    "motivo": "Concentración en Morelia como parte de la Marcha Mundial por las Mujeres de Afganistán, convocada para el martes 1 de diciembre de 2026 a las 19:00 sobre la avenida Francisco I. Madero Poniente, frente a la Catedral y Palacio de Gobierno. La invitación es vestir de blanco y manifestarse pacíficamente en defensa de los derechos humanos de las mujeres y niñas afganas.",
-    "status": "convocada",
-    "lat": 19.7027,
-    "lng": -101.194,
-    "fuentes": [
-      "https://mimorelia.com/morelia/vestidas-blanco-convocan-marchar-morelia-los-derechos-las-mujeres-afganas-n5598490"
-    ],
-    "createdAt": "2026-12-01T00:12:51.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "createdAt": "2026-12-02T14:04:18.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
   },
   {
     "id": "intl-2026-12-01-paro-transportistas-bolivia",
@@ -426,161 +230,24 @@
     "pais": "Bolivia",
     "bandera": "🇧🇴",
     "hora": "",
-    "fecha": "2026-12-01",
-    "lugar": "La Paz, El Alto y carreteras de acceso a Potosí, Oruro y Santa Cruz, Bolivia",
+    "fecha": "2026-12-02",
+    "lugar": "Santa Cruz, Cochabamba, Potosí y Beni; carreteras de Bolivia (La Paz y El Alto con servicio suspendido)",
     "tipoAccion": "huelga",
     "organizaciones": [
       "Confederación Sindical de Choferes de Bolivia",
       "Federaciones departamentales de transportistas"
     ],
-    "motivo": "Segundo día del paro nacional indefinido de choferes y transportistas de carga contra el nuevo esquema de cálculo del precio del diésel, que elevó el litro a 20,57 bolivianos tras la eliminación del subsidio. La medida mantiene sin colectivos a La Paz y El Alto, suspende viajes interdepartamentales y bloquea rutas hacia Argentina, Chile y Perú. La Confederación ratificó la continuidad del paro tras no asistir al diálogo con el gobierno y condicionó las negociaciones a la presencia de todas las federaciones; el gobierno desplegó policías y militares y detuvo a 61 personas en operativos de desbloqueo.",
+    "motivo": "Tercer día del paro nacional indefinido de choferes y transportistas de carga contra el Decreto Supremo 5716, que establece el ajuste periódico del precio del diésel. La Administradora Boliviana de Carreteras reportó seis puntos de bloqueo en cuatro departamentos hasta las 07:00 de este miércoles 2 de diciembre: tres en Santa Cruz (San Julián, Cuatro Cañadas y Villa Paraíso), uno en Cochabamba (Ivirgarzama), uno en Potosí (Llallagua) y uno en Beni (puente Yucumo). El diálogo con el Gobierno volvió a fracasar y los transportistas mantienen la exigencia de abrogar el decreto, pese a que el litro de diésel bajó de 20,57 a 18,86 bolivianos.",
     "status": "en_curso",
     "lat": -16.4897,
     "lng": -68.1193,
     "fuentes": [
-      "https://www.infobae.com/america/america-latina/2026/12/01/bolivia-choferes-no-asisten-al-dialogo-con-el-gobierno-y-mantienen-la-medida-de-presion-por-las-tarifas-del-diesel",
-      "https://enernews.com/nota/374075/transportistas-paralizan-bolivia-contra-el-precio-del-diesel-el-gobierno-despliega-al-ejercito-y-no-retrocede",
-      "https://femmedia.com.bo/cochabamba-se-suma-a-una-movilizacion-mundial-en-defensa-de-las-mujeres-y-ninas-afganas/"
+      "https://correodelsur.com/seguridad/20261202/tercer-dia-de-paro-abc-registra-seis-puntos-de-bloqueo-en-cuatro-departamentos.html",
+      "https://www.reduno.com.bo/noticias/paro-de-transporte-estas-son-las-carreteras-bloqueadas-y-los-tramos-con-restricciones-202612285043",
+      "https://unitel.bo/noticias/economia/bolivia-se-encamina-a-un-tercer-dia-de-paro-de-transporte-tras-tres-convocatorias-fallidas-al-dialogo-GG25231052"
     ],
     "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-planton-hartazgo-costa-rica",
-    "seccion": "protestas_int",
-    "pais": "Costa Rica",
-    "bandera": "🇨🇷",
-    "hora": "10:00",
-    "fecha": "2026-12-01",
-    "lugar": "Parque Nacional, San José, Costa Rica",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Que Suene el Pueblo",
-      "64 organizaciones sociales, partidos, sindicatos y colectivos"
-    ],
-    "motivo": "Segundo Plantón del Hartazgo convocado para el martes 1 de diciembre de 2026, de 10:00 a 20:00, en el Parque Nacional de San José. Participan 64 organizaciones sociales y exigen la investigación del asesinato del periodista Camilo Rodríguez, el ingreso de la relatora de la ONU Francesca Albanese, el cumplimiento de resoluciones de la Sala Constitucional, más recursos para la Caja y las listas de espera, y la reversión de recortes al FEES y al Poder Judicial en el presupuesto 2027.",
-    "status": "en_curso",
-    "lat": 9.9354,
-    "lng": -84.0803,
-    "fuentes": [
-      "https://prensamercosur.org/2026/11/29/64-organizaciones-sociales-confirman-asistencia-al-planton-del-1-de-diciembre/",
-      "https://www.diarioextra.com/noticia/64-organizaciones-sociales-confirman-asistencia-al-planton-del-1-de-diciembre/"
-    ],
-    "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-marcha-imss-cdmx",
-    "seccion": "protestas_int",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "hora": "15:00",
-    "fecha": "2026-12-01",
-    "lugar": "Centro Médico Nacional Siglo XXI, Avenida Cuauhtémoc 330, hasta las oficinas centrales del IMSS en Paseo de la Reforma 476, Ciudad de México",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Trabajadores activos y jubilados del Instituto Mexicano del Seguro Social",
-      "Sindicato Nacional de Trabajadores del Seguro Social (SNTSS)"
-    ],
-    "motivo": "Marcha convocada para el martes 1 de diciembre de 2026 a las 15:00 desde el Centro Médico Nacional Siglo XXI hacia las oficinas centrales del IMSS, con unos 500 participantes según la Agenda de Movilizaciones Sociales de la Secretaría de Seguridad Ciudadana. Exigen la renuncia del secretario general del CEN del SNTSS, un aumento salarial directo del 10% al tabulador, respeto a los derechos laborales, abasto oportuno de medicamentos e insumos, jubilaciones dignas, revalorización de los contratos colectivos y el fin de la precarización, intimidaciones y acoso sindical.",
-    "status": "convocada",
-    "lat": 19.4039,
-    "lng": -99.1474,
-    "fuentes": [
-      "https://www.excelsior.com.mx/ciudad-de-mexico/llego-diciembre-y-con-marchas-y-manifestaciones-cdmx",
-      "https://www.nmas.com.mx/movilidad/marchas/ruta-marcha-imss-hoy-1-de-diciembre-2026-cierres-cdmx-manifestacion-trabajadores-reforma"
-    ],
-    "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-marcha-sida-cdmx",
-    "seccion": "protestas_int",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "hora": "19:00",
-    "fecha": "2026-12-01",
-    "lugar": "Ángel de la Independencia al Monumento a la Revolución, Ciudad de México",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Activistas y personas que viven con VIH"
-    ],
-    "motivo": "Marcha silenciosa convocada para el martes 1 de diciembre de 2026 a las 19:00, Día Mundial del Sida, desde el Ángel de la Independencia hasta el Monumento a la Revolución. Los participantes recuerdan a quienes fallecieron y exigen acceso a tratamientos médicos y una vida libre de discriminación.",
-    "status": "convocada",
-    "lat": 19.427,
-    "lng": -99.1677,
-    "fuentes": [
-      "https://www.excelsior.com.mx/ciudad-de-mexico/llego-diciembre-y-con-marchas-y-manifestaciones-cdmx",
-      "https://www.nmas.com.mx/movilidad/marchas/ruta-marcha-imss-hoy-1-de-diciembre-2026-cierres-cdmx-manifestacion-trabajadores-reforma"
-    ],
-    "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-marcha-mujeres-afganas-cancun",
-    "seccion": "protestas_int",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "hora": "18:30",
-    "fecha": "2026-12-01",
-    "lugar": "Glorieta de El Ceviche, centro de Cancún, Quintana Roo, México",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Colectivos ciudadanos convocantes de la Marcha Mundial por las Mujeres de Afganistán"
-    ],
-    "motivo": "Manifestación pacífica convocada para el martes 1 de diciembre de 2026 a las 18:30 en la glorieta de El Ceviche, en el centro de Cancún, como parte de la convocatoria internacional de solidaridad con las mujeres y niñas afganas. Busca generar conciencia sobre la pérdida de derechos y libertades bajo el régimen talibán, especialmente las restricciones a la educación, el trabajo y la participación pública.",
-    "status": "convocada",
-    "lat": 21.1619,
-    "lng": -86.8515,
-    "fuentes": [
-      "https://www.poresto.com/quintana-roo/cancun/2026/11/30/convocan-marcha-cancun-apoyo-mujeres-afganas-horario-marcha.html"
-    ],
-    "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-luz-pacificacion-tlaxcala",
-    "seccion": "protestas_int",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "hora": "",
-    "fecha": "2026-12-01",
-    "lugar": "Frente al Palacio de Gobierno, Tlaxcala de Xicohténcatl, Tlaxcala, México",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Activistas, defensores de derechos humanos, periodistas, familiares de personas desaparecidas y ciudadanos"
-    ],
-    "motivo": "Movilización pacífica 'Enciende una luz por la pacificación de Tlaxcala' convocada para el martes 1 de diciembre de 2026 frente al Palacio de Gobierno. Los convocantes buscan visibilizar la violencia, recordar a las víctimas, acompañar a quienes buscan justicia y exigir condiciones de paz, sin normalizar las desapariciones ni el miedo en la vida cotidiana.",
-    "status": "convocada",
-    "lat": 19.6905,
-    "lng": -98.1994,
-    "fuentes": [
-      "https://24-horas.mx/estados/convocan-a-encender-una-luz-por-la-pacificacion-de-tlaxcala/"
-    ],
-    "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
-  },
-  {
-    "id": "intl-2026-12-01-marcha-sida-act-up-paris",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "18:00",
-    "fecha": "2026-12-01",
-    "lugar": "Plaza de la Nation a Plaza Léon Blum, París, Francia",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Act Up-Paris"
-    ],
-    "motivo": "Marcha separada por el Día Mundial del Sida convocada por Act Up-Paris para el martes 1 de diciembre de 2026 a las 18:00, desde la plaza de la Nation hacia la plaza Léon Blum, junto al ayuntamiento del distrito 11. La protesta denuncia la discriminación ligada al VIH y reclama políticas y acceso a tratamiento. La ruta puede sufrir cambios y se prevén concentraciones y desvíos de tráfico en la zona.",
-    "status": "convocada",
-    "lat": 48.8483,
-    "lng": 2.3956,
-    "fuentes": [
-      "https://www.parisalacarte.com/paris-protests/"
-    ],
-    "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "updatedAt": "2026-12-02T14:22:37Z"
   },
   {
     "id": "intl-2026-12-01-huelga-presupuesto-2027-sri-lanka",
@@ -588,73 +255,143 @@
     "pais": "Sri Lanka",
     "bandera": "🇱🇰",
     "hora": "",
-    "fecha": "2026-12-01",
-    "lugar": "Colombo y universidades, escuelas y organismos públicos de todo Sri Lanka",
+    "fecha": "2026-12-02",
+    "lugar": "Universidades estatales de todo Sri Lanka; protestas y concentraciones en Colombo y frente al Parlamento (Polduwa Junction)",
     "tipoAccion": "huelga",
     "organizaciones": [
       "University Trade Union Joint Committee",
+      "Inter-University Trade Union Federation",
       "Ceylon Teachers' Union",
       "Government Medical Officers' Association",
-      "asociaciones de cirujanos dentistas y otros sindicatos del sector público"
+      "asociaciones de directores y otros sindicatos del sector público"
     ],
-    "motivo": "Jornada de huelga simbólica y protestas del martes 1 de diciembre de 2026, primera de una acción de dos días, contra los recortes salariales, de asignaciones y de horas extras previstos en el presupuesto 2027. Los sindicatos de universidades estatales, docentes, directores, cirujanos dentistas y médicos exigen resolver la anomalía salarial, una asignación provisional de 25.000 rupias y mejoras de beneficios; la protesta principal está prevista en Colombo y puede afectar exámenes, investigaciones, laboratorios y servicios públicos.",
+    "motivo": "Segundo día de la huelga simbólica de dos días (1 y 2 de diciembre) convocada por el personal no académico de las universidades estatales contra los recortes salariales, de asignaciones y de horas extras previstos en el presupuesto 2027. Este miércoles 2 de diciembre se suman los empleados de todas las universidades estatales del país, mientras docentes y directores mantienen protestas cerca del Parlamento en Polduwa Junction. Los sindicatos exigen resolver la anomalía salarial, una asignación de 25.000 rupias y la restauración de beneficios; la medida puede afectar exámenes, investigaciones y servicios universitarios. La Asociación de Médicos del Gobierno inició además una huelga de 24 horas en tres provincias.",
     "status": "en_curso",
     "lat": 6.9271,
     "lng": 79.8612,
     "fuentes": [
+      "https://dailynews.lk/2026/12/02/local/1054347/university-staff-teachers-protest-near-parliament-over-budget/",
       "https://adaderana.lk/news/252413",
       "https://island.lk/teachers-doctors-university-workers-join-budget-2027-strike",
-      "https://lankanewsweb.net/archives/309635/state-university-employees-announce-two-day-islandwide-strike-over-salary-and-allowance-cuts/",
-      "https://www.themorning.lk/articles/AeJGKYvmVN0tCc9gL4OG"
+      "https://lankanewsweb.net/archives/309635/state-university-employees-announce-two-day-islandwide-strike-over-salary-and-allowance-cuts/"
     ],
     "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "updatedAt": "2026-12-02T14:22:37Z"
   },
   {
-    "id": "intl-2026-12-01-marcha-docentes-asamblea-madrid",
+    "id": "intl-2026-12-02-black-day-docentes-punjab",
     "seccion": "protestas_int",
-    "pais": "España",
-    "bandera": "🇪🇸",
-    "hora": "09:30",
-    "fecha": "2026-12-01",
-    "lugar": "Puente de Vallecas a la plaza de la Asamblea de Madrid, Madrid, España",
-    "tipoAccion": "movilizacion",
+    "pais": "Pakistán",
+    "bandera": "🇵🇰",
+    "hora": "",
+    "fecha": "2026-12-02",
+    "lugar": "Escuelas y colegios públicos de toda la provincia de Punjab, Pakistán; referencia Lahore",
+    "tipoAccion": "huelga",
     "organizaciones": [
-      "Comité de Huelga de la enseñanza pública de la Comunidad de Madrid",
-      "CC.OO.",
-      "UGT"
+      "Punjab Teachers Union (PTU)",
+      "Punjab Professors and Lecturers Association (PPLA)",
+      "All Pakistan Clerks Association (APCA)"
     ],
-    "motivo": "Manifestación de docentes de la enseñanza pública no universitaria convocada para el martes 1 de diciembre de 2026, entre las 09:30 y las 14:00, desde el Puente de Vallecas hasta la Asamblea de Madrid, en la octava semana de huelga indefinida del sector. Los manifestantes exigen negociación con la consejera de Educación, reducción de ratios, menos burocracia y más recursos para la escuela pública, mientras la Comunidad se niega a negociar fuera de la mesa sectorial.",
-    "status": "finalizado",
-    "lat": 40.4357,
-    "lng": -3.6603,
+    "motivo": "Jornada de huelga completa y 'día negro' convocada para este miércoles 2 de diciembre de 2026 por docentes de escuelas y colegios públicos de Punjab, con boicot a las actividades académicas y cintas negras en los colegios. Rechazan las reformas provinciales a las pensiones, la gratificación y la compensación por licencias, así como la privatización de centros educativos y los recortes a beneficios; exigen nombramientos permanentes para las vacantes y la restauración de derechos laborales. Los sindicatos anunciaron que será el inicio de una campaña de protestas hasta que el gobierno acepte sus demandas.",
+    "status": "en_curso",
+    "lat": 31.5204,
+    "lng": 74.3587,
     "fuentes": [
-      "https://www.lavanguardia.com/local/madrid/20261201/11697773/profesores-encaran-octava-semana-huelga-indefinida-recibidos-zarzalejo.html?mrfcid=202612016b038200cf95ff07da9823f0",
-      "https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-emt/01_12_2026-desvio-lineas-emt-manifestacion-albufera-asamblea?lang=en"
+      "https://www.dawn.com/news/2048331",
+      "https://www.edexlive.com/news/pakistan-punjab-teachers-announce-province-wide-strike-accuse-government-of-ignoring-long-pending-demand",
+      "https://pakera.pk/punjab-teachers-black-day-strike-2-december-2026-schools-colleges/"
     ],
-    "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "createdAt": "2026-12-02T14:00:00.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
   },
   {
-    "id": "intl-2026-12-01-desalojo-ghunguti-india",
+    "id": "intl-2026-12-02-huelga-rmt-cornwall",
+    "seccion": "protestas_int",
+    "pais": "Reino Unido",
+    "bandera": "🇬🇧",
+    "hora": "06:00",
+    "fecha": "2026-12-02",
+    "lugar": "Depósitos y rutas de Go Cornwall Bus en Cornualles, Reino Unido",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "National Union of Rail, Maritime and Transport Workers (RMT)"
+    ],
+    "motivo": "Huelga de trabajadores de Go Cornwall Bus afiliados a RMT desde las 06:00 de este miércoles 2 de diciembre de 2026 por la negativa de la empresa a reconocer al sindicato para la negociación colectiva. Los miembros votaron de forma abrumadora por la acción industrial y reclaman que Go Cornwall respete la decisión del Comité de Disputas del TUC de enero y establezca una estructura única de negociación para todos los conductores y trabajadores de los depósitos. Están previstas nuevas jornadas de huelga los miércoles 9, 16 y 23 de diciembre.",
+    "status": "en_curso",
+    "lat": 50.266,
+    "lng": -5.0527,
+    "fuentes": [
+      "https://www.counterfire.org/event/cornwall-rmt-recognition-strike"
+    ],
+    "createdAt": "2026-12-02T14:00:00.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
+  },
+  {
+    "id": "intl-2026-12-02-planton-jac-shillong",
     "seccion": "protestas_int",
     "pais": "India",
     "bandera": "🇮🇳",
-    "hora": "06:00",
-    "fecha": "2026-12-01",
-    "lugar": "Zona protestaria de Ghunguti, distrito de Shahdol, Madhya Pradesh, India",
+    "hora": "",
+    "fecha": "2026-12-02",
+    "lugar": "Estatua de U Kiang Nangbah, frente al Hospital Civil, Shillong, Meghalaya, India",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Villanos y jóvenes del área de Ghunguti"
+      "Joint Action Committee (JAC) Against the Shillong Ropeway Project"
     ],
-    "motivo": "Unos 500 policías llegaron alrededor de las 06:00 del martes 1 de diciembre de 2026 al sitio de protesta de Ghunguti y retiraron a unas 50 personas, poniendo fin —al menos temporalmente— a la sentada y manifestación contra la tala de bosques, la minería de carbón proyectada, las amenazas a los hábitats de fauna silvestre y el futuro de las comunidades rurales. El desalojo reabrió el debate sobre el derecho a protestar pacíficamente.",
-    "status": "finalizado",
-    "lat": 23.287,
-    "lng": 78.637,
+    "motivo": "El plantón y la huelga de hambre indefinida contra el proyecto de teleférico Shillong Peak, de 151 crore de rupias, continúan este miércoles 2 de diciembre de 2026 frente a la estatua de U Kiang Nangbah. La presidenta del JAC, Deborah Marbaniang, inició la huelga de hambre la noche del lunes y el comité rechazó retirar la protesta pese al aviso final de la administración del distrito de East Khasi Hills, que la declaró no autorizada y le fijó un plazo para explicar por qué no debería ser ilegal. Los manifestantes denuncian riesgos de deforestación y afectación a la cuenca hidrográfica de Lum Shyllong, fuente de agua potable de Shillong, y exigen cancelar o reubicar el proyecto.",
+    "status": "en_curso",
+    "lat": 25.5788,
+    "lng": 91.8933,
     "fuentes": [
-      "https://newsdarpan.in/en/article/500-police-remove-50-protesters-from-ghunguti-forest-protest-site"
+      "https://www.sentinelassam.com/north-east-india-news/assam-news/jac-defies-final-show-cause-notice-continues-hunger-strike-in-shillong-ropeway-protest",
+      "https://nenow.in/north-east-news/meghalaya/meghalaya-administration-issues-final-notice-to-jac-over-shillong-ropeway-protest.html",
+      "https://themeghalayanexpress.com/jac-protest-declared-illegal-as-it-turns-into-hunger-strike/"
     ],
-    "createdAt": "2026-12-01T16:24:21.000Z",
-    "updatedAt": "2026-12-01T16:44:54Z"
+    "createdAt": "2026-12-02T14:00:00.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
+  },
+  {
+    "id": "intl-2026-12-02-accion-banderas-palestina-amsterdam",
+    "seccion": "protestas_int",
+    "pais": "Países Bajos",
+    "bandera": "🇳🇱",
+    "hora": "15:00",
+    "fecha": "2026-12-02",
+    "lugar": "Cerca de la autopista A10, Ámsterdam, Países Bajos",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Convocantes ciudadanos pro-Palestina"
+    ],
+    "motivo": "Acción de banderas por Palestina convocada para este miércoles 2 de diciembre de 2026 a las 15:00 cerca de la autopista A10 en Ámsterdam, en el marco de las acciones semanales de solidaridad con Palestina que se realizan en distintos puntos de los Países Bajos. Ese mismo día también están previstas una protesta silenciosa en Utrecht a las 08:30 y una vigilia diaria por la Corte Penal Internacional en La Haya a las 10:00.",
+    "status": "convocada",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "fuentes": [
+      "https://brandhaardjes.nl/en"
+    ],
+    "createdAt": "2026-12-02T14:00:00.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
+  },
+  {
+    "id": "intl-2026-12-02-protesta-centros-datos-nueva-york",
+    "seccion": "protestas_int",
+    "pais": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "hora": "12:00",
+    "fecha": "2026-12-02",
+    "lugar": "Nueva York, NY, Estados Unidos",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Food & Water Watch"
+    ],
+    "motivo": "Protesta convocada por Food & Water Watch para este miércoles 2 de diciembre de 2026 a las 12:00 en Nueva York para exigir a la gobernadora Kathy Hochul que proteja a Nueva York de la expansión de los centros de datos. La acción forma parte de las movilizaciones climáticas y ambientales que reclaman límites a la infraestructura de datos por su consumo de energía y agua.",
+    "status": "convocada",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "fuentes": [
+      "https://www.findaprotest.info/usa/new-york/new-york"
+    ],
+    "createdAt": "2026-12-02T14:00:00.000Z",
+    "updatedAt": "2026-12-02T14:22:37Z"
   }
 ]
