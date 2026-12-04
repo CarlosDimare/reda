@@ -16,10 +16,12 @@
     "lat": -34.6013,
     "lng": -58.3859,
     "fuentes": [
-      "https://gremiar.com.ar/judiciales-paran-24-horas-el-viernes-4-de-diciembre-en-tribunales-de-todo-el-pais/"
+      "https://gremiar.com.ar/judiciales-paran-24-horas-el-viernes-4-de-diciembre-en-tribunales-de-todo-el-pais/",
+      "https://www.minutouno.com/politica/a-que-hora-empieza-el-paro-nacional-del-viernes-4-diciembre-n6351679",
+      "https://www.conclusion.com.ar/internacionales/no-habra-atencion-el-viernes-en-los-tribunales-federales-de-rosario-por-la-protesta-del-gremio-de-judiciales-nacionales/12/2026/"
     ],
     "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "ar-2026-12-04-paro-aceiteros-fresu",
@@ -42,7 +44,7 @@
       "https://www.degremiales.com/Aceiteros-paran-contra-la-Reforma-Laboral-y-desafian-a-la-CIARA-Podrian-generar-mas-empleo-si-reducen-la-jornada-4465"
     ],
     "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "ar-2026-12-04-movilizacion-congreso-reforma-laboral",
@@ -61,8 +63,8 @@
       "Sindicato de Trabajadores Viales y Afines (STVyARA)",
       "La Cámpora"
     ],
-    "motivo": "Movilización sindical frente al Congreso durante el debate en el Senado de la reforma laboral y la ley penal juvenil, este viernes 4 de diciembre de 2026. Las concentraciones comienzan a las 11:00 y marchan a la Plaza de los Dos Congresos; ATE y el FreSU encabezan la protesta, a la que se suma La Cámpora. Rechazan la reforma y reclaman aumento salarial y defensa de la industria y el empleo.",
-    "status": "programada",
+    "motivo": "Movilización sindical frente al Congreso durante el debate en el Senado de la reforma laboral y la ley penal juvenil, este viernes 4 de diciembre de 2026. Las concentraciones comenzaron a las 11:00 y marcharon a la Plaza de los Dos Congresos; ATE y el FreSU encabezaron la protesta, a la que se sumó La Cámpora. Rechazan la reforma y reclaman aumento salarial y defensa de la industria y el empleo. Pasadas las 14:00 se registraron incidentes y la mayoría de los manifestantes se desconcentró.",
+    "status": "en_curso",
     "lat": -34.6099,
     "lng": -58.3924,
     "fuentes": [
@@ -71,7 +73,7 @@
       "https://www.degremiales.com/Vialidad-Nacional-el-gremio-vial-marcho-al-Congreso-contra-la-Reforma-Laboral-y-por-la-reapertura-de-paritarias-4474"
     ],
     "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "ar-2026-12-04-marcha-velas-garrahan-obelisco",
@@ -91,76 +93,61 @@
     "lat": -34.6037,
     "lng": -58.3816,
     "fuentes": [
-      "https://monitorgremial.com.ar/en-el-garrahan-renace-el-conflicto-tras-los-despidos-y-suspensiones-marcha-con-velas-al-obelisco/"
+      "https://gestionsindical.com/garrahan-renace-conflicto-los-despidos-suspensiones-marcha-velas-al-obelisco/",
+      "https://accion.coop/2026/12/04/las-ultimas/marcha-de-velas-por-el-garrahan/"
     ],
     "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
-    "id": "ar-2026-12-04-caravana-ate-cnea",
+    "id": "ar-2026-12-04-ate-anac-aeropuertos",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "hora": "",
     "fecha": "2026-12-04",
-    "lugar": "Centro Atómico Constituyentes y sedes de la CNEA; caravana en el conurbano bonaerense",
-    "tipoAccion": "movilizacion",
+    "lugar": "Aeropuertos de todo el país; las medidas comenzaron en el Aeropuerto Internacional Martín Miguel de Güemes de Salta y se extienden a todas las terminales aéreas",
+    "tipoAccion": "huelga",
     "organizaciones": [
-      "Asociación Trabajadores del Estado (ATE)"
+      "Asociación Trabajadores del Estado (ATE)",
+      "Coordinación Nacional de ATE en la Administración Nacional de Aviación Civil (ANAC)"
     ],
-    "motivo": "Jornada de protesta de ATE este viernes 4 de diciembre de 2026 contra los despidos en la Comisión Nacional de Energía Atómica (CNEA), con una caravana hacia el Centro Atómico Constituyentes. El gremio reclama la reincorporación de cerca de un centenar de trabajadores cesanteados y no descarta convocar a un paro nacional del sector estatal.",
+    "motivo": "Plan de lucha de ATE ANAC desde el 1 y hasta el 31 de diciembre de 2026 con paro a la japonesa, retención de tareas y paros completos en los aeropuertos de todo el país. Reclaman recomposición salarial, la convocatoria a paritarias sectoriales tras tres años, el fin de diez meses de salarios congelados y mayor financiamiento para el organismo. Las medidas se profundizarán a partir del 15 de diciembre si no hay respuestas.",
     "status": "en_curso",
-    "lat": -34.5736,
-    "lng": -58.5172,
+    "lat": -24.8562,
+    "lng": -65.4863,
     "fuentes": [
-      "https://www.degremiales.com/ATE-protesto-en-la-CNEA-y-analiza-convocar-a-un-paro-nacional-por-los-despidos-en-el-organismo-5027"
+      "https://ate.org.ar/20260112-nacionales",
+      "https://www.vocescriticas.com/noticias/2026/12/02/228806-protestas-en-el-aeropuerto-de-salta-advierten-por-posibles-demoras-en-los-vuelos-durante-diciembre"
     ],
-    "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "createdAt": "2026-12-04T17:56:08.000Z",
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
-    "id": "ar-2026-12-04-corte-autopista-la-plata",
+    "id": "ar-2026-12-04-concentracion-pirotecnia-cero-comodoro",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "",
+    "hora": "18:00",
     "fecha": "2026-12-04",
-    "lugar": "Subida de la Autopista Buenos Aires–La Plata a la altura de Diagonal 74, La Plata, Buenos Aires",
-    "tipoAccion": "corte",
+    "lugar": "Plaza de la Escuela N° 83, Comodoro Rivadavia, Chubut",
+    "tipoAccion": "concentracion",
     "organizaciones": [
-      "Organizaciones sociales y sindicales"
+      "Vecinos autoconvocados",
+      "Familias de personas con TEA",
+      "Agrupaciones proteccionistas y ambientalistas"
     ],
-    "motivo": "Corte en la subida de la Autopista Buenos Aires–La Plata, a la altura de Diagonal 74, realizado este viernes 4 de diciembre de 2026 en rechazo a las políticas de ajuste del Gobierno nacional. Los manifestantes reclaman la restitución de los haberes jubilatorios y el financiamiento de salud, educación y programas sociales.",
-    "status": "en_curso",
-    "lat": -34.9185,
-    "lng": -57.96,
+    "motivo": "Concentración pacífica este viernes 4 de diciembre de 2026 a las 18:00 en la plaza de la Escuela N° 83 para exigir al Concejo Deliberante de Comodoro Rivadavia que restituya la ordenanza de Pirotecnia Cero, derogando la modificación de 2024 que habilitó artefactos lumínicos de hasta 87 decibeles. Los convocantes reunieron más de 1.500 firmas y denuncian la falta de controles y el impacto de los estruendos en personas con TEA, adultos mayores y animales.",
+    "status": "programada",
+    "lat": -45.8641,
+    "lng": -67.4966,
     "fuentes": [
-      "https://www.degremiales.com/Protesta-en-La-Plata-corte-en-la-subida-de-la-Autopista-por-los-ajustes-del-Gobierno-y-el-recorte-a-las-jubilaciones-4010"
+      "https://www.diariocronica.com.ar/noticias/2026/11/27/180363-reclaman-volver-a-pirotecnia-cero-y-convocan-a-una-marcha-el-4-de-diciembre",
+      "https://somoschubut.com/2026/11/29/comodoro-reclaman-restituir-ordenanza-pirotecnia-cero/",
+      "https://www.elcomodorense.net/proteccionistas-reclaman-mayores-medidas-para-controlar-la-superpoblacion-canina-y-felina-y-que-comodoro-vuelva-a-pirotecnia-cero"
     ],
-    "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
-  },
-  {
-    "id": "ar-2026-12-04-movilizacion-uthgra-capital-humano",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-04",
-    "lugar": "Ministerio de Capital Humano, Ciudad Autónoma de Buenos Aires",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Unión de Trabajadores del Turismo, Hoteleros y Gastronómicos de la República Argentina (UTHGRA)"
-    ],
-    "motivo": "Movilización de la UTHGRA, encabezada por Luis Barrionuevo, frente al Ministerio de Capital Humano este viernes 4 de diciembre de 2026 para reclamar la homologación de los acuerdos paritarios del sector, pendiente desde hace ocho meses, y la certificación de las autoridades sindicales electas.",
-    "status": "en_curso",
-    "lat": -34.61,
-    "lng": -58.38,
-    "fuentes": [
-      "https://www.degremiales.com/Barrionuevo-encabezo-una-movilizacion-de-gastronomicos-a-Capital-Humano-5565"
-    ],
-    "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "createdAt": "2026-12-04T17:56:08.000Z",
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-huelga-general-italia",
@@ -186,14 +173,13 @@
     "lat": 41.9028,
     "lng": 12.4964,
     "fuentes": [
-      "https://en.ilsole24ore.com/art/general-strike-on-4-december-transport-schools-and-healthcare-at-risk-here-are-the-guaranteed-minimum-services-AJL5d6aC",
-      "https://www.repubblica.it/en/economy/2026/12/03/news/general_strike_on_4_december_from_trains_to_planes__the_strike_timetable-425768400/",
+      "https://www.ansa.it/english/news/2026/12/04/general-strike-by-grassroots-trade-unions-creates-widespread-disruption_04ac1635-f11a-4776-a4fc-0d5e357a865d.html",
+      "https://m.aa.com.tr/en/europe/general-strike-disrupts-transport-healthcare-across-italy/4148103",
       "https://it.usembassy.gov/demonstration-alert-u-s-embassy-rome-italy-december-3-4-2026/",
-      "https://www.florencedailynews.com/2026/12/03/general-strike-to-disrupt-transport-in-florence-on-friday-december-4-2026/",
-      "https://ilkha.com/english/world/tens-of-thousands-march-across-italy-in-nationwide-strike-against-government-policies-572623"
+      "https://en.ilsole24ore.com/art/general-strike-on-4-december-transport-schools-and-healthcare-at-risk-here-are-the-guaranteed-minimum-services-AJL5d6aC"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-casques-pompiers-francia",
@@ -219,7 +205,7 @@
       "https://www.cfdtsdis.fr/securite-civile-mobilisation-intersyndicale-4-decembre-2026/"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-viernes-ira-popular-hezbollah-libano",
@@ -233,19 +219,18 @@
     "organizaciones": [
       "Hezbollah"
     ],
-    "motivo": "Jornada \"Viernes de la Ira Popular\" convocada por Hezbollah para este viernes 4 de diciembre de 2026, con concentraciones tras la oración del mediodía frente a todas las mezquitas y en diversas regiones del Líbano. La protesta rechaza la decisión del Gobierno de remitir al Consejo Judicial el caso de la carga de explosivos incautada en Dahr al-Baidar y se suma al tercer día de disturbios, bloqueos y enfrentamientos con las fuerzas de seguridad en Beirut.",
+    "motivo": "Jornada \"Viernes de la Ira Popular\" convocada por Hezbollah este viernes 4 de diciembre de 2026, con concentraciones tras la oración del mediodía frente a mezquitas en Beirut, suburbios del sur, Baalbek, Saida, Tiro y Nabatieh. La protesta rechaza la remisión al Consejo Judicial del caso de los explosivos incautados en Dahr al-Baidar. En Beirut hubo bloqueos de rutas y enfrentamientos con fuerzas de seguridad cerca del Grand Serail y la vía al aeropuerto.",
     "status": "en_curso",
     "lat": 33.8938,
     "lng": 35.5018,
     "fuentes": [
-      "https://www.mtv.com.lb/en/news/1764575",
-      "https://www.turkiyetoday.com/region/beirut-standoff-eases-as-hezbollah-calls-for-nationwide-rallies-after-friday-prayers-3233790",
-      "https://www.aljazeera.net/news/2026/12/4/%d9%82%d8%b6%d9%8a%d8%a9-%d9%85%d8%aa%d9%81%d8%ac%d8%b1%d8%a7%d8%aa-%d8%b6%d9%87%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%af%d8%b1-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa",
-      "https://dailybeirut.com/en/lebanon-news/hezbollah-calls-for-sit-in-and-rally-on-friday-of-popular-anger/",
-      "https://www.dailylebanon.com/en/news/hezbollah-supporters-protests-resume-in-beirut-and-tyre-for-a-third-day-as-party"
+      "https://today.lorientlejour.com/article/1556606/hezbollah-calls-for-nationwide-protests-against-dahr-al-baidar-explosives-case-handling-live.html",
+      "https://www.aljazeera.com/amp/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests",
+      "https://english.almanar.com.lb/article/158847/",
+      "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-protesta-senado-sara-duterte-filipinas",
@@ -273,13 +258,13 @@
     "lat": 14.535,
     "lng": 120.993,
     "fuentes": [
+      "https://newsinfo.inquirer.net/2351765/duterte-critics-supporters-hold-separate-rallies-near-senate",
       "https://www.rappler.com/philippines/sara-duterte-critics-backers-protest-december-4-2026/",
       "https://www.gmanetwork.com/news/topstories/nation/1011665/over-3k-protesters-troop-near-senate-as-sara-duterte-faces-impeachment-court/story/",
-      "https://newsinfo.inquirer.net/2351880/fwd-pnp-monitors-over-3000-rallyists-as-vp-sara-appears-at-senate",
-      "https://www.abs-cbn.com/news/nation/2026/12/4/pnp-vows-impartiality-amid-pro-and-anti-duterte-rallies-1251"
+      "https://newsinfo.inquirer.net/2351880/fwd-pnp-monitors-over-3000-rallyists-as-vp-sara-appears-at-senate"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-huelga-seguridad-aeropuerto-el-prat",
@@ -299,13 +284,13 @@
     "lat": 41.2974,
     "lng": 2.0833,
     "fuentes": [
-      "https://elpais.com/espana/catalunya/2026-12-04/los-vigilantes-de-seguridad-del-aeropuerto-de-el-prat-inician-una-huelga-a-las-puertas-del-puente.html",
-      "https://www.elperiodico.com/es/economia/20261204/convocada-huelga-controles-seguridad-aeropuerto-barcelona-el-prat-puente-navidad-137147010",
-      "https://www.infobae.com/espana/2026/12/03/se-convoca-una-huelga-para-los-miembros-de-seguridad-del-aeropuerto-del-prat-en-barcelona-para-el-puente-de-diciembre-y-navidad/",
+      "https://www.elconfidencial.com/espana/cataluna/2026-12-04/huelga-aeropuerto-barcelona-puente-1qrt_4478799/",
+      "https://www.independent.co.uk/travel/news-and-advice/barcelona-airport-security-strike-b3096739.html",
+      "https://www.lavanguardia.com/local/barcelona/20261204/11700828/huelga-prat-como-espera-controles-seguridad.html",
       "https://www.moncloa.com/2026/12/04/huelga-el-prat-seguridad-aeropuerto-3480501/"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-paros-parciales-metro-granada",
@@ -325,10 +310,11 @@
     "lng": -3.5986,
     "fuentes": [
       "https://www.europapress.es/andalucia/noticia-nueva-jornada-paros-parciales-metro-granada-viernes-servicios-minimos-60-20261203191549.html",
-      "https://www.catalunyainfo.com/en/guides/strikes-spain/"
+      "https://www.granadahoy.com/granada/huelga-metro-granada-noviembre-diciembre-enero-dias-horas-navidad_0_2008532749.html",
+      "https://www.juntadeandalucia.es/boja/2026/210/c01/1"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-huelga-bares-aeropuerto-malaga",
@@ -348,10 +334,12 @@
     "lat": 36.6749,
     "lng": -4.4991,
     "fuentes": [
-      "https://www.catalunyainfo.com/en/guides/strikes-spain/"
+      "https://www.catalunyainfo.com/en/guides/strikes-spain/",
+      "https://www.rustourismnews.com/2026/12/03/malaga-airport-faces-five-day-restaurant-strike-affecting-more-than-60000-travelers/",
+      "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/58_26-12-04--resolucion_select_service_partner_-_agp_(restauracion)_vi.pdf"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-huelga-salud-elft-londres",
@@ -377,7 +365,7 @@
       "https://protesttracker.online/p/london-nhs-job-cuts-strike-dec-2026"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-paros-comercio-austria",
@@ -403,7 +391,7 @@
       "https://www.nachrichten.at/wirtschaft/ein-bis-drei-stunden-fortsetzung-der-warnstreiks;art15,4239385"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
   },
   {
     "id": "intl-2026-12-04-paro-region-atica-grecia",
@@ -426,6 +414,82 @@
       "https://sypatt.gr/2026/12/%ce%ba%ce%ac%ce%bb%ce%b5%cf%83%ce%bc%ce%b1-%cf%83%cf%85%ce%bc%ce%bc%ce%b5%cf%84%ce%bf%cf%87%ce%ae%cf%82-%cf%83%cf%84%ce%b7-%cf%83%cf%84%ce%ac%cf%83%ce%b7-%ce%b5%cf%81%ce%b3%ce%b1%cf%83%ce%af%ce%b1/"
     ],
     "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T09:08:13Z"
+    "updatedAt": "2026-12-04T18:02:23Z"
+  },
+  {
+    "id": "intl-2026-12-04-protesta-municipal-helsinki-salud",
+    "seccion": "protestas_int",
+    "pais": "Finlandia",
+    "bandera": "🇫🇮",
+    "hora": "12:00",
+    "fecha": "2026-12-04",
+    "lugar": "Eduskuntatalo (Parlamento de Finlandia), Helsinki, Finlandia",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Alcaldes y líderes municipales de Finlandia",
+      "Suomen Yrittäjät"
+    ],
+    "motivo": "Concentración convocada por alcaldes y líderes municipales de distintas regiones de Finlandia este viernes 4 de diciembre de 2026 frente al Parlamento en Helsinki. Reclaman más plazo y evaluación de impacto antes de recortes y cierres de servicios sociales y de salud en los condados de bienestar, y piden proteger la atención cercana en los municipios.",
+    "status": "en_curso",
+    "lat": 60.1726,
+    "lng": 24.9333,
+    "fuentes": [
+      "https://yle.fi/a/74-20260652",
+      "https://www.suomenmaa.fi/uutiset/kuntajohtajat-vaativat-aikalisaa-sote-saastoihin-mielenosoitus-luvassa-eduskuntatalolla-perjantaina/",
+      "https://www.kuntalehti.fi/uutiset/kuntajohtajat-osoittavat-mieltaeaen-kuntalaisten-rinnalla-katso-kannanoton-allekirjoittaneet/332239",
+      "https://www.dailynorthern.com/41698/south-ostrobothnia-leaders-take-health-cuts-protest-to-helsinki/"
+    ],
+    "createdAt": "2026-12-04T17:50:01.000Z",
+    "updatedAt": "2026-12-04T18:02:23Z"
+  },
+  {
+    "id": "intl-2026-12-04-protesta-myanmar-icj-rohingya",
+    "seccion": "protestas_int",
+    "pais": "Myanmar",
+    "bandera": "🇲🇲",
+    "hora": "",
+    "fecha": "2026-12-04",
+    "lugar": "Yangón (desde la pagoda Shwedagon hasta el Ayuntamiento) y Mandalay, Myanmar",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Patriotic Myanmar Monks' Union",
+      "Nationalist Brothers and Sisters"
+    ],
+    "motivo": "Marchas nacionalistas en Yangón y Mandalay este viernes 4 de diciembre de 2026, Día Nacional de Myanmar, contra el fallo de la Corte Internacional de Justicia que concluyó que Myanmar cometió genocidio contra la minoría rohinyá. Los manifestantes, encabezados por monjes budistas, rechazaron la sentencia y pidieron no acatarla.",
+    "status": "en_curso",
+    "lat": 16.8409,
+    "lng": 96.1735,
+    "fuentes": [
+      "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling",
+      "https://www.arabnews.com/world/thousands-protest-in-myanmar-against-rohingya-genocide-ruling-3015188",
+      "https://www.rfa.org/burmese/news/2026/12/04/myanmar-icj-ruling-protest/"
+    ],
+    "createdAt": "2026-12-04T17:50:01.000Z",
+    "updatedAt": "2026-12-04T18:02:23Z"
+  },
+  {
+    "id": "intl-2026-12-04-marcha-marinaleda-4d-andalucia",
+    "seccion": "protestas_int",
+    "pais": "España",
+    "bandera": "🇪🇸",
+    "hora": "17:00",
+    "fecha": "2026-12-04",
+    "lugar": "Avenida de la Libertad (junto al SAT) hasta el Ayuntamiento de Marinaleda, Sevilla, Andalucía, España",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Plataforma 4 de Diciembre",
+      "Plataforma Andalucía por la Paz",
+      "SAT y más de 40 organizaciones"
+    ],
+    "motivo": "Manifestación convocada este viernes 4 de diciembre de 2026 en Marinaleda por el aniversario del 4D, bajo el lema \"Andalucía por su Soberanía\". Más de 40 organizaciones reclaman servicios públicos, vivienda, paz y salida de la OTAN, justicia social y memoria democrática.",
+    "status": "programada",
+    "lat": 37.3712,
+    "lng": -4.9592,
+    "fuentes": [
+      "https://www.eldiario.es/andalucia/40-organizaciones-movilizan-viernes-marinaleda-4d-lema-andalucia-soberania_1_13715224.html",
+      "https://manifestnow.es/"
+    ],
+    "createdAt": "2026-12-04T17:50:01.000Z",
+    "updatedAt": "2026-12-04T18:02:23Z"
   }
 ]
