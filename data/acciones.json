@@ -1,111 +1,11 @@
 [
   {
-    "id": "ar-2026-12-04-paro-nacional-uejn",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "00:00",
-    "fecha": "2026-12-04",
-    "lugar": "Tribunales nacionales y sedes de la Justicia Federal de todo el país; concentración central en el Palacio de Justicia, Ciudad Autónoma de Buenos Aires",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Unión de Empleados de la Justicia de la Nación (UEJN)"
-    ],
-    "motivo": "Paro nacional de 24 horas de la UEJN este viernes 4 de diciembre de 2026, desde las 00:00 y durante toda la jornada, con guardias mínimas para asuntos urgentes. Reclama mejoras salariales, rechaza el traspaso de fueros a la Ciudad de Buenos Aires y exige la normalización de la Obra Social del Personal Judicial de la Nación (OSPJN).",
-    "status": "en_curso",
-    "lat": -34.6013,
-    "lng": -58.3859,
-    "fuentes": [
-      "https://gremiar.com.ar/judiciales-paran-24-horas-el-viernes-4-de-diciembre-en-tribunales-de-todo-el-pais/",
-      "https://www.minutouno.com/politica/a-que-hora-empieza-el-paro-nacional-del-viernes-4-diciembre-n6351679",
-      "https://www.conclusion.com.ar/internacionales/no-habra-atencion-el-viernes-en-los-tribunales-federales-de-rosario-por-la-protesta-del-gremio-de-judiciales-nacionales/12/2026/"
-    ],
-    "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "ar-2026-12-04-paro-aceiteros-fresu",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "10:00",
-    "fecha": "2026-12-04",
-    "lugar": "Concentración en Avenida de Mayo y Salta, Ciudad Autónoma de Buenos Aires, y movilización hacia el Congreso de la Nación; paro en plantas de todo el país",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Federación de Trabajadores del Complejo Industrial Oleaginoso, Desmotadores de Algodón y Afines (FTCIODyARA)",
-      "Frente de Sindicatos Unidos (FreSU)"
-    ],
-    "motivo": "Huelga nacional de los trabajadores aceiteros desde la medianoche de este viernes 4 de diciembre de 2026, en rechazo al proyecto de reforma laboral que se debate en el Senado, con concentración a las 10:00 en Avenida de Mayo y Salta y movilización hacia el Parlamento.",
-    "status": "en_curso",
-    "lat": -34.6083,
-    "lng": -58.3853,
-    "fuentes": [
-      "https://www.degremiales.com/Aceiteros-paran-contra-la-Reforma-Laboral-y-desafian-a-la-CIARA-Podrian-generar-mas-empleo-si-reducen-la-jornada-4465"
-    ],
-    "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "ar-2026-12-04-movilizacion-congreso-reforma-laboral",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "11:00",
-    "fecha": "2026-12-04",
-    "lugar": "Plaza de los Dos Congresos y alrededores del Congreso de la Nación, Ciudad Autónoma de Buenos Aires; réplicas en distintas provincias",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Frente de Sindicatos Unidos (FreSU)",
-      "Asociación Trabajadores del Estado (ATE)",
-      "Unión Obrera Metalúrgica (UOM)",
-      "Central de Trabajadores de la Argentina (CTA)",
-      "Sindicato de Trabajadores Viales y Afines (STVyARA)",
-      "La Cámpora"
-    ],
-    "motivo": "Movilización sindical frente al Congreso durante el debate en el Senado de la reforma laboral y la ley penal juvenil, este viernes 4 de diciembre de 2026. Las concentraciones comenzaron a las 11:00 y marcharon a la Plaza de los Dos Congresos; ATE y el FreSU encabezaron la protesta, a la que se sumó La Cámpora. Rechazan la reforma y reclaman aumento salarial y defensa de la industria y el empleo. Pasadas las 14:00 se registraron incidentes y la mayoría de los manifestantes se desconcentró.",
-    "status": "en_curso",
-    "lat": -34.6099,
-    "lng": -58.3924,
-    "fuentes": [
-      "https://www.degremiales.com/Reforma-Laboral-en-el-Senado-fuerte-movilizacion-sindical-y-hasta-Spiderman-aparecio-en-defensa-de-los-trabajadores-junto-a-la-UOM-4469",
-      "https://crececatamarca.com.ar/index.php/noticias-bloque-01/senado-trata-hoy-la-reforma-laboral-y-la-ley-penal-juvenil",
-      "https://www.degremiales.com/Vialidad-Nacional-el-gremio-vial-marcho-al-Congreso-contra-la-Reforma-Laboral-y-por-la-reapertura-de-paritarias-4474"
-    ],
-    "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "ar-2026-12-04-marcha-velas-garrahan-obelisco",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "18:00",
-    "fecha": "2026-12-04",
-    "lugar": "Desde Avenida Corrientes y Callao hasta el Obelisco (Plaza de la República), Ciudad Autónoma de Buenos Aires",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Asociación de Profesionales y Trabajadores del Hospital Garrahan (APyT)",
-      "ATE Garrahan"
-    ],
-    "motivo": "Marcha con velas al Obelisco este viernes 4 de diciembre de 2026 a las 18:00, desde Corrientes y Callao, en rechazo a los despidos y suspensiones dispuestos por el Consejo de Administración del Hospital Garrahan y el Ministerio de Salud. Los gremios denuncian represalias contra delegados sindicales y exigen la reincorporación de los trabajadores cesanteados.",
-    "status": "programada",
-    "lat": -34.6037,
-    "lng": -58.3816,
-    "fuentes": [
-      "https://gestionsindical.com/garrahan-renace-conflicto-los-despidos-suspensiones-marcha-velas-al-obelisco/",
-      "https://accion.coop/2026/12/04/las-ultimas/marcha-de-velas-por-el-garrahan/"
-    ],
-    "createdAt": "2026-12-04T09:02:38.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "ar-2026-12-04-ate-anac-aeropuertos",
+    "id": "ar-2026-12-05-ate-anac-aeropuertos",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "hora": "",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "lugar": "Aeropuertos de todo el país; las medidas comenzaron en el Aeropuerto Internacional Martín Miguel de Güemes de Salta y se extienden a todas las terminales aéreas",
     "tipoAccion": "huelga",
     "organizaciones": [
@@ -121,208 +21,192 @@
       "https://www.vocescriticas.com/noticias/2026/12/02/228806-protestas-en-el-aeropuerto-de-salta-advierten-por-posibles-demoras-en-los-vuelos-durante-diciembre"
     ],
     "createdAt": "2026-12-04T17:56:08.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
+    "updatedAt": "2026-12-05T00:44:42Z"
   },
   {
-    "id": "ar-2026-12-04-concentracion-pirotecnia-cero-comodoro",
+    "id": "ar-2026-12-05-marcha-orgullo-berazategui",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "18:00",
-    "fecha": "2026-12-04",
-    "lugar": "Plaza de la Escuela N° 83, Comodoro Rivadavia, Chubut",
-    "tipoAccion": "concentracion",
+    "hora": "17:00",
+    "fecha": "2026-12-05",
+    "lugar": "Plaza Julia C. De Tiscornia, calle 132 y Avenida 14, Berazategui, Provincia de Buenos Aires; marcha hasta Avenida 14 y calle 148",
+    "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Vecinos autoconvocados",
-      "Familias de personas con TEA",
-      "Agrupaciones proteccionistas y ambientalistas"
+      "Comisión Organizadora Marcha del Orgullo Berazategui"
     ],
-    "motivo": "Concentración pacífica este viernes 4 de diciembre de 2026 a las 18:00 en la plaza de la Escuela N° 83 para exigir al Concejo Deliberante de Comodoro Rivadavia que restituya la ordenanza de Pirotecnia Cero, derogando la modificación de 2024 que habilitó artefactos lumínicos de hasta 87 decibeles. Los convocantes reunieron más de 1.500 firmas y denuncian la falta de controles y el impacto de los estruendos en personas con TEA, adultos mayores y animales.",
+    "motivo": "Marcha del Orgullo LGBTIQ+ de Berazategui este sábado 5 de diciembre de 2026 desde las 17:00, con concentración en la Plaza Julia C. De Tiscornia (calle 132 y Av. 14) y movilización hasta Av. 14 y calle 148, en defensa de los derechos de la diversidad sexual y de género y frente al avance del odio.",
     "status": "programada",
-    "lat": -45.8641,
-    "lng": -67.4966,
+    "lat": -34.7659,
+    "lng": -58.213,
     "fuentes": [
-      "https://www.diariocronica.com.ar/noticias/2026/11/27/180363-reclaman-volver-a-pirotecnia-cero-y-convocan-a-una-marcha-el-4-de-diciembre",
-      "https://somoschubut.com/2026/11/29/comodoro-reclaman-restituir-ordenanza-pirotecnia-cero/",
-      "https://www.elcomodorense.net/proteccionistas-reclaman-mayores-medidas-para-controlar-la-superpoblacion-canina-y-felina-y-que-comodoro-vuelva-a-pirotecnia-cero"
+      "https://argay.ar/marchas2026/",
+      "https://agenciapresentes.org/2026/09/24/orgullo-2026-en-argentina-guia-federal-y-colaborativa-de-marchas-y-actividades/",
+      "https://vive.click/marcha-del-orgullo-2026-en-argentina-guia-federal-de-marchas-y-actividades/"
     ],
-    "createdAt": "2026-12-04T17:56:08.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
+    "createdAt": "2026-12-05T00:40:48.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
   },
   {
-    "id": "intl-2026-12-04-huelga-general-italia",
-    "seccion": "protestas_int",
-    "pais": "Italia",
-    "bandera": "🇮🇹",
-    "hora": "14:00",
-    "fecha": "2026-12-04",
-    "lugar": "Roma y más de 40 ciudades de Italia; marcha central en Roma desde Piazza della Repubblica y actos en Milán, Turín, Génova, Bolonia, Florencia, Nápoles, Catania y Palermo",
-    "tipoAccion": "huelga",
+    "id": "ar-2026-12-05-marcha-orgullo-zarate",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "16:00",
+    "fecha": "2026-12-05",
+    "lugar": "Plaza Mitre, Zárate, Provincia de Buenos Aires",
+    "tipoAccion": "movilizacion",
     "organizaciones": [
-      "CUB",
-      "SGB",
-      "SGC",
-      "Si Cobas",
-      "USB",
-      "USI",
-      "ADL Varese",
-      "SBM"
+      "Comisión Organizadora Marcha del Orgullo Zárate"
     ],
-    "motivo": "Huelga general de 24 horas convocada para este viernes 4 de diciembre de 2026 por sindicatos de base en todos los sectores públicos y privados, con paros en transporte, escuelas, sanidad y administración. Reclaman aumentos salariales de al menos el 20% (300 euros netos mensuales), un salario mínimo de 12 euros por hora, pensiones indexadas y mayor inversión social, y rechazan el aumento del gasto militar. Las marchas se realizan en más de 40 ciudades y la central de Roma parte a las 14:00 desde Piazza della Repubblica.",
-    "status": "en_curso",
-    "lat": 41.9028,
-    "lng": 12.4964,
+    "motivo": "Marcha del Orgullo LGBTIQ+ de Zárate este sábado 5 de diciembre de 2026 a las 16:00, con concentración en Plaza Mitre, en defensa de los derechos de la diversidad sexual y de género.",
+    "status": "programada",
+    "lat": -34.0955,
+    "lng": -59.0265,
     "fuentes": [
-      "https://www.ansa.it/english/news/2026/12/04/general-strike-by-grassroots-trade-unions-creates-widespread-disruption_04ac1635-f11a-4776-a4fc-0d5e357a865d.html",
-      "https://m.aa.com.tr/en/europe/general-strike-disrupts-transport-healthcare-across-italy/4148103",
-      "https://it.usembassy.gov/demonstration-alert-u-s-embassy-rome-italy-december-3-4-2026/",
-      "https://en.ilsole24ore.com/art/general-strike-on-4-december-transport-schools-and-healthcare-at-risk-here-are-the-guaranteed-minimum-services-AJL5d6aC"
+      "https://argay.ar/marchas2026/",
+      "https://agenciapresentes.org/2026/09/24/orgullo-2026-en-argentina-guia-federal-y-colaborativa-de-marchas-y-actividades/"
     ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
+    "createdAt": "2026-12-05T00:40:48.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
   },
   {
-    "id": "intl-2026-12-04-casques-pompiers-francia",
+    "id": "ar-2026-12-05-marcha-orgullo-mendoza",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-05",
+    "lugar": "Desde Avenida Pedro Molina y San Martín hasta Plaza Independencia, Ciudad de Mendoza",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Comisión Organizadora Marcha del Orgullo Mendoza"
+    ],
+    "motivo": "16ª Marcha del Orgullo LGBTTIQNBA+ de la Ciudad de Mendoza este sábado 5 de diciembre de 2026, que parte desde Avenida Pedro Molina y San Martín hasta la Plaza Independencia, en defensa de los derechos de la diversidad sexual y de género.",
+    "status": "programada",
+    "lat": -32.8895,
+    "lng": -68.8458,
+    "fuentes": [
+      "https://argay.ar/marchas2026/",
+      "https://agenciapresentes.org/2026/09/24/orgullo-2026-en-argentina-guia-federal-y-colaborativa-de-marchas-y-actividades/",
+      "https://vive.click/marcha-del-orgullo-2026-en-argentina-guia-federal-de-marchas-y-actividades/",
+      "https://www.perfil.com/sociedad/nueva-marcha-del-orgullo-en-las-calles-de-todo-el-pais-ajIp55e2aYZg",
+      "https://www.gayout.com/south-america/argentina/mendoza/mega-events/marcha-del-orgullo-mendoza"
+    ],
+    "createdAt": "2026-12-05T00:40:48.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
+  },
+  {
+    "id": "ar-2026-12-05-marcha-orgullo-mar-del-plata",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "15:00",
+    "fecha": "2026-12-05",
+    "lugar": "Monumento a San Martín (Plaza San Martín), Avenida Luro, Mar del Plata, Provincia de Buenos Aires",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Comisión Organizadora Marcha del Orgullo Mar del Plata"
+    ],
+    "motivo": "20ª Marcha del Orgullo LGBTIQNB+ de Mar del Plata este sábado 5 de diciembre de 2026 desde las 15:00, con concentración en el Monumento a San Martín y movilización por la ciudad, en defensa de los derechos de la diversidad sexual y de género.",
+    "status": "programada",
+    "lat": -34.599,
+    "lng": -57.5522,
+    "fuentes": [
+      "https://argay.ar/marchas2026/",
+      "https://agenciapresentes.org/2026/09/24/orgullo-2026-en-argentina-guia-federal-y-colaborativa-de-marchas-y-actividades/",
+      "https://vive.click/marcha-del-orgullo-2026-en-argentina-guia-federal-de-marchas-y-actividades/",
+      "https://www.perfil.com/sociedad/nueva-marcha-del-orgullo-en-las-calles-de-todo-el-pais-ajIp55e2aYZg",
+      "https://puntonoticias.com/",
+      "https://www.concejomdp.gov.ar/legislacion/orden_comision/firmados/353.pdf"
+    ],
+    "createdAt": "2026-12-05T00:40:48.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
+  },
+  {
+    "id": "intl-2026-12-05-gilets-jaunes-acte-viii",
+    "seccion": "protestas_int",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
+    "hora": "14:00",
+    "fecha": "2026-12-05",
+    "lugar": "París: salida desde Place de la République hacia los centros de poder político y económico; concentraciones también en Lyon (Place Bellecour y otros puntos a las 13:00) y en distintas ciudades de Francia",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Coordination nationale des Gilets jaunes"
+    ],
+    "motivo": "Acte VIII de los Gilets Jaunes este sábado 5 de diciembre de 2026, con una convergencia nacional hacia París contra la vida cara, la suba de precios, el acceso a la vivienda, los salarios y las pensiones, y por los servicios públicos. La coordinación no fijó un punto ni horario único; la convocatoria parisina declara salida a las 14:00 desde Place de la République y se esperan acciones y cortejos en varias ciudades.",
+    "status": "programada",
+    "lat": 48.8675,
+    "lng": 2.3634,
+    "fuentes": [
+      "https://17octobregiletjaune.net/actualites/acte-viii-samedi-5-decembre-tous-a-paris-convergeons-vers-les-lieux-de-pouvoir",
+      "https://www.parisalacarte.com/paris-protests/",
+      "https://manifestationgiletsjaunesparis.fr/",
+      "https://tribunedelyon.fr/societe/manifestations-decembre-lyon/"
+    ],
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
+  },
+  {
+    "id": "intl-2026-12-05-greve-tcl-lyon",
     "seccion": "protestas_int",
     "pais": "Francia",
     "bandera": "🇫🇷",
     "hora": "",
-    "fecha": "2026-12-04",
-    "lugar": "Prefecturas de todos los departamentos de Francia; acciones destacadas en París, Le Mans, Amiens, Niort, Nancy, Metz, Nevers, Beauvais, Valence, Perpiñán y Toulon",
-    "tipoAccion": "movilizacion",
+    "fecha": "2026-12-05",
+    "lugar": "Red de metro, tranvía y funicular de TCL en Lyon, Francia; afectaciones también en líneas de bus durante la Fête des Lumières",
+    "tipoAccion": "huelga",
     "organizaciones": [
-      "Intersindical de sapeurs-pompiers (CFDT, FA SPP-PATS, UNSA, CGT, FO y otros)"
+      "CGT TCL Mode Lourd",
+      "UNSA",
+      "CFDT"
     ],
-    "motivo": "Jornada nacional de movilización de los bomberos profesionales este viernes 4 de diciembre de 2026, día de Santa Bárbara, con depósito de cascos frente a las prefecturas de cada departamento y entrega de una carta al ministro del Interior. Reclaman financiamiento sostenible de los servicios de bomberos, 21.000 bomberos profesionales adicionales, reconocimiento de la exposición a agentes tóxicos y cancerígenos y mejores condiciones laborales y salariales. El movimiento de huelga fue reconducido hasta mediados de febrero.",
+    "motivo": "Huelga convocada en la red TCL de Lyon para el sábado 5 de diciembre de 2026, primer día de la Fête des Lumières, con paros de metro, tranvía y funicular y preavisos en líneas de bus hasta el 8 de diciembre. Los sindicatos reclaman mejoras salariales y de condiciones laborales; no se publicaron horarios específicos.",
     "status": "en_curso",
-    "lat": 48.8566,
-    "lng": 2.3522,
+    "lat": 45.764,
+    "lng": 4.8357,
     "fuentes": [
-      "https://www.lefigaro.fr/social/en-colere-les-pompiers-professionnels-reconduisent-leur-mouvement-de-greve-jusqu-a-mi-fevrier-20261204",
-      "https://www.cnews.fr/france/2026-12-04/furieux-contre-le-gouvernement-les-pompiers-vont-deposer-leurs-casques-devant-les",
-      "https://www.leparisien.fr/societe/casques-au-sol-les-pompiers-demandent-plus-de-moyens-une-nouvelle-journee-de-mobilisation-ce-vendredi-04-12-2026-EZWJPGMRRBHJFEQS7BEONB4A2A.php",
-      "https://www.tf1info.fr/societe/en-colere-les-pompiers-professionnels-deposent-ce-vendredi-leurs-casques-devant-les-prefectures-2479827.html",
-      "https://www.cfdtsdis.fr/securite-civile-mobilisation-intersyndicale-4-decembre-2026/"
+      "https://striketracker.app/strikes-in-france/lyon-tcl-strikes-fete-des-lumieres-5-8-dec-2026",
+      "https://tribunedelyon.fr/societe/manifestations-decembre-lyon/",
+      "https://www.manifsendirect.fr/"
     ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
   },
   {
-    "id": "intl-2026-12-04-viernes-ira-popular-hezbollah-libano",
-    "seccion": "protestas_int",
-    "pais": "Líbano",
-    "bandera": "🇱🇧",
-    "hora": "",
-    "fecha": "2026-12-04",
-    "lugar": "Mezquitas y plazas de todo el Líbano; concentraciones principales en Beirut, incluida la zona del Grand Serail y los suburbios del sur",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Hezbollah"
-    ],
-    "motivo": "Jornada \"Viernes de la Ira Popular\" convocada por Hezbollah este viernes 4 de diciembre de 2026, con concentraciones tras la oración del mediodía frente a mezquitas en Beirut, suburbios del sur, Baalbek, Saida, Tiro y Nabatieh. La protesta rechaza la remisión al Consejo Judicial del caso de los explosivos incautados en Dahr al-Baidar. En Beirut hubo bloqueos de rutas y enfrentamientos con fuerzas de seguridad cerca del Grand Serail y la vía al aeropuerto.",
-    "status": "en_curso",
-    "lat": 33.8938,
-    "lng": 35.5018,
-    "fuentes": [
-      "https://today.lorientlejour.com/article/1556606/hezbollah-calls-for-nationwide-protests-against-dahr-al-baidar-explosives-case-handling-live.html",
-      "https://www.aljazeera.com/amp/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests",
-      "https://english.almanar.com.lb/article/158847/",
-      "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests"
-    ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "intl-2026-12-04-protesta-senado-sara-duterte-filipinas",
-    "seccion": "protestas_int",
-    "pais": "Filipinas",
-    "bandera": "🇵🇭",
-    "hora": "08:30",
-    "fecha": "2026-12-04",
-    "lugar": "Senado de Filipinas, Pasay City, Metro Manila",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Akbayan Party",
-      "Akbayan Youth",
-      "Anakbayan",
-      "Sandugo",
-      "Mamamayang Liberal",
-      "Magdalo",
-      "Tindig Pilipinas",
-      "1Sambayan",
-      "Nagkaisa Labor Coalition",
-      "Youth Against Kurakot"
-    ],
-    "motivo": "Concentraciones opositoras y oficialistas frente al Senado de Filipinas durante la comparecencia de la vicepresidenta Sara Duterte en su juicio político, este viernes 4 de diciembre de 2026. Más de 3.000 manifestantes, convocados por Akbayan, Anakbayan, Sandugo y otras agrupaciones, exigieron su condena y transparencia sobre su patrimonio, mientras unos 350 simpatizantes se concentraron en la zona de Diokno Boulevard. La policía desplegó unos 2.000 efectivos para separar a ambos grupos.",
-    "status": "en_curso",
-    "lat": 14.535,
-    "lng": 120.993,
-    "fuentes": [
-      "https://newsinfo.inquirer.net/2351765/duterte-critics-supporters-hold-separate-rallies-near-senate",
-      "https://www.rappler.com/philippines/sara-duterte-critics-backers-protest-december-4-2026/",
-      "https://www.gmanetwork.com/news/topstories/nation/1011665/over-3k-protesters-troop-near-senate-as-sara-duterte-faces-impeachment-court/story/",
-      "https://newsinfo.inquirer.net/2351880/fwd-pnp-monitors-over-3000-rallyists-as-vp-sara-appears-at-senate"
-    ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "intl-2026-12-04-huelga-seguridad-aeropuerto-el-prat",
+    "id": "intl-2026-12-05-huelga-seguridad-el-prat",
     "seccion": "protestas_int",
     "pais": "España",
     "bandera": "🇪🇸",
     "hora": "",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "lugar": "Aeropuerto Josep Tarradellas Barcelona-El Prat, filtros de seguridad del lote 4 gestionados por I-SEC, Barcelona",
     "tipoAccion": "huelga",
     "organizaciones": [
       "CSIF",
       "Comité de centro de I-SEC"
     ],
-    "motivo": "Huelga de los vigilantes de seguridad de los filtros del aeropuerto de El Prat convocada por CSIF desde este viernes 4 de diciembre de 2026 y hasta el 7 de enero de 2027, con servicios mínimos del 90%. Reclaman más personal, turnos y vacaciones transparentes, respeto a la desconexión digital y el fin de jornadas de hasta 28 días al mes y 260 horas mensuales frente a las 162 ordinarias.",
+    "motivo": "Huelga de los vigilantes de seguridad de los filtros del aeropuerto de El Prat en jornada del sábado 5 de diciembre de 2026, dentro de la convocatoria de CSIF del 4 al 7 de diciembre, con servicios mínimos del 90%. Reclaman más personal, planificación transparente de turnos y vacaciones, desconexión digital y el fin de jornadas de hasta 28 días y 260 horas mensuales.",
     "status": "en_curso",
     "lat": 41.2974,
     "lng": 2.0833,
     "fuentes": [
-      "https://www.elconfidencial.com/espana/cataluna/2026-12-04/huelga-aeropuerto-barcelona-puente-1qrt_4478799/",
       "https://www.independent.co.uk/travel/news-and-advice/barcelona-airport-security-strike-b3096739.html",
-      "https://www.lavanguardia.com/local/barcelona/20261204/11700828/huelga-prat-como-espera-controles-seguridad.html",
-      "https://www.moncloa.com/2026/12/04/huelga-el-prat-seguridad-aeropuerto-3480501/"
+      "https://www.infobae.com/espana/agencias/2026/12/04/largas-colas-frente-a-los-controles-de-seguridad-de-el-prat-por-la-huelga-de-vigilantes",
+      "https://www.diaridetarragona.com/catalunya/277418/largas-colas-controles-aeropuerto-prat-jornada-huelga-vigilantes.html",
+      "https://www.libertaddigital.com/cataluna/2026-12-03/huelga-en-los-controles-de-seguridad-del-aeropuerto-de-barcelona-justo-para-el-puente-y-las-navidades-7501747/"
     ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
   },
   {
-    "id": "intl-2026-12-04-paros-parciales-metro-granada",
-    "seccion": "protestas_int",
-    "pais": "España",
-    "bandera": "🇪🇸",
-    "hora": "07:00",
-    "fecha": "2026-12-04",
-    "lugar": "Metro de Granada, Andalucía, España",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Comité de empresa del Metro de Granada"
-    ],
-    "motivo": "Nueva jornada de paros parciales del personal del Metro de Granada este viernes 4 de diciembre de 2026, con interrupciones de 07:00 a 09:30, de 13:00 a 14:30 y de 19:30 a 22:00, y servicios mínimos del 60%. Los trabajadores reclaman mejoras salariales y sociales en el marco del nuevo convenio colectivo con la empresa Avanza.",
-    "status": "en_curso",
-    "lat": 37.1773,
-    "lng": -3.5986,
-    "fuentes": [
-      "https://www.europapress.es/andalucia/noticia-nueva-jornada-paros-parciales-metro-granada-viernes-servicios-minimos-60-20261203191549.html",
-      "https://www.granadahoy.com/granada/huelga-metro-granada-noviembre-diciembre-enero-dias-horas-navidad_0_2008532749.html",
-      "https://www.juntadeandalucia.es/boja/2026/210/c01/1"
-    ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "intl-2026-12-04-huelga-bares-aeropuerto-malaga",
+    "id": "intl-2026-12-05-huelga-bares-aeropuerto-malaga",
     "seccion": "protestas_int",
     "pais": "España",
     "bandera": "🇪🇸",
     "hora": "13:00",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "lugar": "Bares y restaurantes del Aeropuerto de Málaga-Costa del Sol (SSP), Málaga, España",
     "tipoAccion": "huelga",
     "organizaciones": [
@@ -330,7 +214,7 @@
       "Select Service Partner (SSP)"
     ],
     "motivo": "Huelga del personal de bares y restaurantes de Select Service Partner en el aeropuerto de Málaga, convocada del 4 al 8 de diciembre de 2026 en horario de 13:00 a 17:00. Los 265 trabajadores reclaman mejoras laborales y la autoridad fijó servicios mínimos del 30% en los locales de la zona aeronáutica.",
-    "status": "en_curso",
+    "status": "programada",
     "lat": 36.6749,
     "lng": -4.4991,
     "fuentes": [
@@ -338,158 +222,150 @@
       "https://www.rustourismnews.com/2026/12/03/malaga-airport-faces-five-day-restaurant-strike-affecting-more-than-60000-travelers/",
       "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/58_26-12-04--resolucion_select_service_partner_-_agp_(restauracion)_vi.pdf"
     ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
   },
   {
-    "id": "intl-2026-12-04-huelga-salud-elft-londres",
+    "id": "intl-2026-12-05-colgada-navidad-sin-presos-politicos",
+    "seccion": "protestas_int",
+    "pais": "Venezuela",
+    "bandera": "🇻🇪",
+    "hora": "09:00",
+    "fecha": "2026-12-05",
+    "lugar": "Plaza Venezuela, Caracas, Venezuela; réplicas en distintas plazas y comunidades del país",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Comité por la Libertad de los Presos Políticos (Clippve)"
+    ],
+    "motivo": "Jornada nacional «Colgada por una Navidad sin presos políticos» convocada para este sábado 5 de diciembre de 2026 desde las 09:00 en Plaza Venezuela, Caracas, con despliegue de telas y mensajes y réplicas en otras plazas. Familiares y activistas exigen la libertad plena de más de 400 presos políticos y que se concreten los indultos anunciados para diciembre.",
+    "status": "programada",
+    "lat": 10.4963,
+    "lng": -66.8983,
+    "fuentes": [
+      "https://elpitazo.net/politica/familias-convocan-a-jornada-colgada-por-una-navidad-sin-presos-politicos-para-exigir-que-se-concreten-las-liberaciones/",
+      "https://eldiario.com/2026/12/02/navidad-2026-sin-presos-politicos/",
+      "https://ground.news/article/families-of-political-prisoners-call-for-a-day-in-plaza-venezuela-to-demand-release-before-christmas"
+    ],
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
+  },
+  {
+    "id": "intl-2026-12-05-marchas-awami-swechasebak-bangladesh",
+    "seccion": "protestas_int",
+    "pais": "Bangladesh",
+    "bandera": "🇧🇩",
+    "hora": "",
+    "fecha": "2026-12-05",
+    "lugar": "Marchas en todo Bangladesh, con actividades en Dhaka y distritos",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Awami Swechasebak League"
+    ],
+    "motivo": "El ala juvenil de la Liga Awami, Awami Swechasebak League, convocó marchas nacionales para el sábado 5 de diciembre de 2026 dentro de su plan de agitación del 4 al 16 de diciembre. Exigen la liberación de presos políticos, la retirada de lo que consideran casos falsos y mejores condiciones de alimentación, salud y alojamiento para los reclusos conforme al Código de Prisiones.",
+    "status": "programada",
+    "lat": 23.8103,
+    "lng": 90.4125,
+    "fuentes": [
+      "https://www.wionews.com/world/dhaka-s-december-defiance-hasina-s-awami-league-announces-13-day-protest-plan-as-bnp-jamaat-mobilise-security-on-high-alert-1796320611981"
+    ],
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
+  },
+  {
+    "id": "intl-2026-12-05-sentada-teleferico-shillong",
+    "seccion": "protestas_int",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "12:00",
+    "fecha": "2026-12-05",
+    "lugar": "Khyndailad, Shillong, Meghalaya, India",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Supporters of the Shillong Ropeway Project"
+    ],
+    "motivo": "Sentada de dos horas convocada para el sábado 5 de diciembre de 2026, de 12:00 a 14:00, en Khyndailad, Shillong, en apoyo del proyecto de teleférico de Shillong. Los convocantes sostienen que la obra beneficiará a Meghalaya y a los residentes de Laban, frente a la oposición del Joint Action Committee.",
+    "status": "programada",
+    "lat": 25.5744,
+    "lng": 91.8964,
+    "fuentes": [
+      "https://www.sentinelassam.com/breakingnews/shillong-ropeway-project-supporters-announce-december-5-sit-in-at-khyndailad"
+    ],
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
+  },
+  {
+    "id": "intl-2026-12-05-demo-palestina-berlin",
+    "seccion": "protestas_int",
+    "pais": "Alemania",
+    "bandera": "🇩🇪",
+    "hora": "15:00",
+    "fecha": "2026-12-05",
+    "lugar": "Mehringplatz, Berlin-Kreuzberg; recorrido hasta Pariser Platz pasando por Friedrichstraße, Jägerstraße, Werderscher Markt y Unter den Linden",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Alliance of Internationalist Feminists",
+      "Shut Elbit Down"
+    ],
+    "motivo": "Demostración mensual masiva por Palestina «Free the Ulm 5! Shut Elbit Down!» este sábado 5 de diciembre de 2026 a las 15:00 en Mehringplatz, Berlín. Exigen la liberación de los cinco activistas detenidos tras la acción contra Elbit Systems en Ulm, el cierre de Elbit y el fin del comercio de armas, con una parada frente al Ministerio de Relaciones Exteriores.",
+    "status": "programada",
+    "lat": 52.4986,
+    "lng": 13.3889,
+    "fuentes": [
+      "https://international.nostate.net/",
+      "https://www.xhain.info/termine/demokalender.htm",
+      "https://political-prisoners.net/tag/widerstand",
+      "https://ulm5.info/"
+    ],
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
+  },
+  {
+    "id": "intl-2026-12-05-march-against-the-machines-londres",
     "seccion": "protestas_int",
     "pais": "Reino Unido",
     "bandera": "🇬🇧",
-    "hora": "06:30",
-    "fecha": "2026-12-04",
-    "lugar": "Newham Centre for Mental Health, Mile End Hospital, Homerton Hospital, York House y Three Colts Lane, East London; mitin y rally en Oxford House, Derbyshire Street, Londres",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Unite",
-      "East London NHS Foundation Trust (ELFT)"
-    ],
-    "motivo": "Segundo día de huelga de más de 700 trabajadores de salud mental y atención comunitaria de East London NHS Foundation Trust, este viernes 4 de diciembre de 2026, con piquetes desde las 06:30 y un mitin en Oxford House desde las 10:30. Rechazan el plan de ahorro de 25 millones de libras que prevé unos 330 recortes de puestos y denuncian la remoción de una secretaria sindical de Unite.",
-    "status": "en_curso",
-    "lat": 51.5255,
-    "lng": -0.0395,
-    "fuentes": [
-      "https://www.bbc.co.uk/news/articles/cqy7rv82d175o",
-      "https://keepournhspublic.com/event/east-london-foundation-trust-strikes-picket-lines-and-rally-dates/",
-      "https://www.counterfire.org/event/east-london-unite-el-nhs-trust-elft-strike-and-rally/",
-      "https://protesttracker.online/p/london-nhs-job-cuts-strike-dec-2026"
-    ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "intl-2026-12-04-paros-comercio-austria",
-    "seccion": "protestas_int",
-    "pais": "Austria",
-    "bandera": "🇦🇹",
-    "hora": "",
-    "fecha": "2026-12-04",
-    "lugar": "Filiales de Billa, Billa Plus, Bipa, Penny, Interspar, Spar, Hofer, NKD y Fetter Hagebau en toda Austria",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Gewerkschaft der Privatangestellten (GPA)",
-      "ÖGB"
-    ],
-    "motivo": "Continúan este viernes 4 de diciembre de 2026 los paros de advertencia de una a tres horas en el comercio austríaco, tras fracasar la cuarta ronda de negociación del convenio colectivo. Los trabajadores, unas 420.000 personas del sector, reclaman un aumento salarial del 3,5% frente al 2,5% más un pago único ofrecido por los empleadores.",
-    "status": "en_curso",
-    "lat": 48.2082,
-    "lng": 16.3738,
-    "fuentes": [
-      "https://noe.orf.at/stories/3382262",
-      "https://kurier.at/wirtschaft/handels-kv-warnstreik-donnerstag-freitag-filialen-handelsketten/403210182",
-      "https://www.krone.at/4400342",
-      "https://www.nachrichten.at/wirtschaft/ein-bis-drei-stunden-fortsetzung-der-warnstreiks;art15,4239385"
-    ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "intl-2026-12-04-paro-region-atica-grecia",
-    "seccion": "protestas_int",
-    "pais": "Grecia",
-    "bandera": "🇬🇷",
-    "hora": "09:00",
-    "fecha": "2026-12-04",
-    "lugar": "Contaduría General del Estado (Ministerio de Hacienda), calle Panepistimiou 37, Atenas, Grecia",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Syllogos Ypallilon Perifereias Attikis (SYPATT)",
-      "OSYAPE"
-    ],
-    "motivo": "Paro parcial de los empleados de la Región de Ática este viernes 4 de diciembre de 2026, de 08:00 a 11:00, con concentración a las 09:00 frente a la Contaduría General del Estado en Atenas. Reclaman aumentos salariales sustanciales, la restauración del 13.º y 14.º salario, contratación de personal permanente y medidas contra el costo de vida y la pobreza energética.",
-    "status": "en_curso",
-    "lat": 37.9838,
-    "lng": 23.7275,
-    "fuentes": [
-      "https://sypatt.gr/2026/12/%ce%ba%ce%ac%ce%bb%ce%b5%cf%83%ce%bc%ce%b1-%cf%83%cf%85%ce%bc%ce%bc%ce%b5%cf%84%ce%bf%cf%87%ce%ae%cf%82-%cf%83%cf%84%ce%b7-%cf%83%cf%84%ce%ac%cf%83%ce%b7-%ce%b5%cf%81%ce%b3%ce%b1%cf%83%ce%af%ce%b1/"
-    ],
-    "createdAt": "2026-12-04T08:58:28.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "intl-2026-12-04-protesta-municipal-helsinki-salud",
-    "seccion": "protestas_int",
-    "pais": "Finlandia",
-    "bandera": "🇫🇮",
     "hora": "12:00",
-    "fecha": "2026-12-04",
-    "lugar": "Eduskuntatalo (Parlamento de Finlandia), Helsinki, Finlandia",
+    "fecha": "2026-12-05",
+    "lugar": "Desde BBC Portland Place, Londres, Reino Unido; marcha por el centro de Londres",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Pull The Plug",
+      "PauseAI UK"
+    ],
+    "motivo": "Marcha nacional «March Against the Machines» este sábado 5 de diciembre de 2026 de 12:00 a 16:00, con salida en BBC Portland Place, Londres. Organizaciones y ciudadanos reclaman regulación de la inteligencia artificial, supervisión democrática frente a las grandes tecnológicas, y advierten sobre desinformación, vigilancia, impacto ambiental y expansión de centros de datos.",
+    "status": "programada",
+    "lat": 51.5185,
+    "lng": -0.1439,
+    "fuentes": [
+      "https://www.pulltheplug.uk/",
+      "https://luma.com/pauseai-dec26",
+      "https://theaoi.com/event/marchagainstthemachines/",
+      "https://www.findaprotest.info/event/london/evt-275be2352dcbeab0"
+    ],
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
+  },
+  {
+    "id": "intl-2026-12-05-rally-nycha-nueva-york",
+    "seccion": "protestas_int",
+    "pais": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "hora": "15:30",
+    "fecha": "2026-12-05",
+    "lugar": "Frente a Gracie Mansion (residencia del alcalde), East 88th Street y East End Avenue, Manhattan, Nueva York",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Alcaldes y líderes municipales de Finlandia",
-      "Suomen Yrittäjät"
+      "Equality for Flatbush",
+      "Defend the Projects Committee"
     ],
-    "motivo": "Concentración convocada por alcaldes y líderes municipales de distintas regiones de Finlandia este viernes 4 de diciembre de 2026 frente al Parlamento en Helsinki. Reclaman más plazo y evaluación de impacto antes de recortes y cierres de servicios sociales y de salud en los condados de bienestar, y piden proteger la atención cercana en los municipios.",
-    "status": "en_curso",
-    "lat": 60.1726,
-    "lng": 24.9333,
-    "fuentes": [
-      "https://yle.fi/a/74-20260652",
-      "https://www.suomenmaa.fi/uutiset/kuntajohtajat-vaativat-aikalisaa-sote-saastoihin-mielenosoitus-luvassa-eduskuntatalolla-perjantaina/",
-      "https://www.kuntalehti.fi/uutiset/kuntajohtajat-osoittavat-mieltaeaen-kuntalaisten-rinnalla-katso-kannanoton-allekirjoittaneet/332239",
-      "https://www.dailynorthern.com/41698/south-ostrobothnia-leaders-take-health-cuts-protest-to-helsinki/"
-    ],
-    "createdAt": "2026-12-04T17:50:01.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "intl-2026-12-04-protesta-myanmar-icj-rohingya",
-    "seccion": "protestas_int",
-    "pais": "Myanmar",
-    "bandera": "🇲🇲",
-    "hora": "",
-    "fecha": "2026-12-04",
-    "lugar": "Yangón (desde la pagoda Shwedagon hasta el Ayuntamiento) y Mandalay, Myanmar",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Patriotic Myanmar Monks' Union",
-      "Nationalist Brothers and Sisters"
-    ],
-    "motivo": "Marchas nacionalistas en Yangón y Mandalay este viernes 4 de diciembre de 2026, Día Nacional de Myanmar, contra el fallo de la Corte Internacional de Justicia que concluyó que Myanmar cometió genocidio contra la minoría rohinyá. Los manifestantes, encabezados por monjes budistas, rechazaron la sentencia y pidieron no acatarla.",
-    "status": "en_curso",
-    "lat": 16.8409,
-    "lng": 96.1735,
-    "fuentes": [
-      "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling",
-      "https://www.arabnews.com/world/thousands-protest-in-myanmar-against-rohingya-genocide-ruling-3015188",
-      "https://www.rfa.org/burmese/news/2026/12/04/myanmar-icj-ruling-protest/"
-    ],
-    "createdAt": "2026-12-04T17:50:01.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
-  },
-  {
-    "id": "intl-2026-12-04-marcha-marinaleda-4d-andalucia",
-    "seccion": "protestas_int",
-    "pais": "España",
-    "bandera": "🇪🇸",
-    "hora": "17:00",
-    "fecha": "2026-12-04",
-    "lugar": "Avenida de la Libertad (junto al SAT) hasta el Ayuntamiento de Marinaleda, Sevilla, Andalucía, España",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Plataforma 4 de Diciembre",
-      "Plataforma Andalucía por la Paz",
-      "SAT y más de 40 organizaciones"
-    ],
-    "motivo": "Manifestación convocada este viernes 4 de diciembre de 2026 en Marinaleda por el aniversario del 4D, bajo el lema \"Andalucía por su Soberanía\". Más de 40 organizaciones reclaman servicios públicos, vivienda, paz y salida de la OTAN, justicia social y memoria democrática.",
+    "motivo": "Rally «NYCHA Unwrapped — Save Section 9» convocado para el sábado 5 de diciembre de 2026 a las 15:30 frente a Gracie Mansion, Nueva York. Vecinos y organizaciones de vivienda exigen proteger la Sección 9 de NYCHA y a los inquilinos de vivienda pública frente a recortes y privatizaciones.",
     "status": "programada",
-    "lat": 37.3712,
-    "lng": -4.9592,
+    "lat": 40.7968,
+    "lng": -73.943,
     "fuentes": [
-      "https://www.eldiario.es/andalucia/40-organizaciones-movilizan-viernes-marinaleda-4d-lema-andalucia-soberania_1_13715224.html",
-      "https://manifestnow.es/"
+      "https://www.findaprotest.info/event/new-york/evt-blk-8f01ad2506e7782f"
     ],
-    "createdAt": "2026-12-04T17:50:01.000Z",
-    "updatedAt": "2026-12-04T18:02:23Z"
+    "createdAt": "2026-12-05T00:37:00.000Z",
+    "updatedAt": "2026-12-05T00:44:42Z"
   }
 ]
