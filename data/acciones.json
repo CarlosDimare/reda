@@ -1,437 +1,260 @@
 [
   {
-    "id": "ar-2026-12-06-festival-agua-tunuyan",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "17:00",
-    "fecha": "2026-12-06",
-    "lugar": "Plaza Departamental de Tunuyán, Valle de Uco, Mendoza",
+    "id": "intl-2026-12-07-protestas-hezbollah-beirut",
+    "seccion": "protestas_int",
+    "pais": "Líbano",
+    "bandera": "🇱🇧",
+    "hora": "",
+    "fecha": "2026-12-07",
+    "lugar": "Beirut y suburbios del sur, incluidos la carretera al aeropuerto, Ring Bridge y Salim Salam; también Tiro, Baalbek, Hermel y el valle de la Bekaa",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Asamblea por el Agua de Tunuyán",
-      "Autoconvocadxs por el Agua Tunuyán",
-      "vecinos y asambleas del Valle de Uco"
+      "Hezbollah"
     ],
-    "motivo": "Festival del Agua por el primer aniversario del acampe del Puente del Río y de las movilizaciones en defensa del agua, los glaciares y el territorio. La jornada, con música y actividades culturales, renueva el reclamo por la protección del recurso hídrico y el rechazo al proyecto minero San Jorge. Se realiza este domingo 6 de diciembre desde las 17:00 en la Plaza Departamental.",
+    "motivo": "Protestas y bloqueos de partidarios de Hezbollah que continúan de forma indefinida contra la decisión del Gobierno de remitir al Consejo Judicial el caso de los explosivos de Dahr al-Baidar. El líder del grupo, Naim Qassem, prometió sostener la campaña sin fecha límite y el movimiento se mantiene este lunes 7 de diciembre con cortes de rutas, neumáticos incendiados y despliegue militar en Beirut y otras regiones.",
     "status": "en_curso",
-    "lat": -33.5815,
-    "lng": -69.0158,
+    "lat": 33.8938,
+    "lng": 35.5018,
     "fuentes": [
-      "https://www.8digital.com.ar/tunuyan-celebrara-el-primer-aniversario-de-la-lucha-por-el-agua-con-un-festival",
-      "https://diariondi.com/tunuyan-realizaran-un-festival-del-agua-a-un-ano-del-acampe-en-defensa-de-la-7722",
-      "https://www.elcucodigital.com/un-ano-de-resistencia-en-el-puente-del-rio-tunuyan-habra-un-festival-por-la-defensa-del-agua"
+      "https://english.alarabiya.net/News/middle-east/2026/12/07/hezbollah-supporters-block-beirut-airport-road-as-protests-flare",
+      "https://www.freemalaysiatoday.com/category/world/2026/12/07/hezbollah-supporters-block-beirut-airport-road-as-protests-flare",
+      "https://www.bignewsnetwork.com/news/279487352/hezbollah-supporters-continue-protests-across-lebanon-clash-with-security-forces"
     ],
-    "createdAt": "2026-12-06T05:51:33.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
   },
   {
-    "id": "ar-2026-12-06-marcha-orgullo-puerto-madryn",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
+    "id": "intl-2026-12-07-huelga-camioneros-iran",
+    "seccion": "protestas_int",
+    "pais": "Irán",
+    "bandera": "🇮🇷",
     "hora": "",
-    "fecha": "2026-12-06",
-    "lugar": "Calles de Puerto Madryn, Chubut; punto de encuentro a confirmar por la organización (@marchadelorgullochubut)",
-    "tipoAccion": "movilizacion",
+    "fecha": "2026-12-07",
+    "lugar": "Huelga nacional de camioneros en más de 30 ciudades, entre ellas Teherán, Shiraz, Isfahán, Mashhad, Ahvaz y Bandar Abbas; protestas estudiantiles por el Día Nacional del Estudiante",
+    "tipoAccion": "huelga",
     "organizaciones": [
-      "Comisión Organizadora de la Marcha del Orgullo Chubut (C.O.M.O. CH)",
-      "Fundación Transformar Futuro"
+      "Unión de Organizaciones de Propietarios y Conductores de Camiones de Irán",
+      "Coordinadora de Asociaciones de Docentes",
+      "estudiantes universitarios"
     ],
-    "motivo": "8° Marcha Provincial y Plurinacional del Orgullo LGBTIQ+ de Chubut, que se realiza este domingo 6 de diciembre por la tarde en las calles de Puerto Madryn. El documento de la convocatoria pone el eje en el reconocimiento de derechos para las niñeces y adolescencias trans, el cumplimiento efectivo del cupo laboral travesti-trans y el acceso integral a la salud, la vivienda y el trabajo formal.",
+    "motivo": "La huelga nacional de camioneros continúa este lunes 7 de diciembre para exigir tarifas de flete justas, fin de la escasez y el encarecimiento del combustible, freno a la inflación y el fin de las comisiones abusivas. La jornada coincide con el Día Nacional del Estudiante, fecha histórica de protestas universitarias, en un contexto de fuerte malestar por el costo de vida.",
     "status": "en_curso",
-    "lat": -42.7692,
-    "lng": -65.0385,
+    "lat": 35.6892,
+    "lng": 51.389,
     "fuentes": [
-      "https://www.diariojornada.com.ar/428262/genero/nineces_trans_y_cupo_laboral_los_ejes_de_la_8_marcha_del_orgullo",
-      "https://argay.ar/marchas2026/",
-      "https://agenciapresentes.org/2026/09/24/orgullo-2026-en-argentina-guia-federal-y-colaborativa-de-marchas-y-actividades/"
+      "https://www.ncr-iran.org/en/news/iran-protests/irans-teachers-back-nationwide-truckers-strike-as-parliamentary-pressure-on-government-intensifies/",
+      "https://free-them-now.com/2026/12/05/december-5-truck-drivers-strike-continues-in-more-than-30-cities-across-iran/",
+      "https://www.thecheernews.com/iran-faces-renewed-anti-regime-protests-as-opposition-groups-call-for-nationwide-demonstrations/"
     ],
-    "createdAt": "2026-12-06T05:51:33.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
   },
   {
-    "id": "intl-2026-12-06-marcha-ine-marea-mexicana",
+    "id": "intl-2026-12-07-huelga-choferes-bolivia",
     "seccion": "protestas_int",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "hora": "10:00",
-    "fecha": "2026-12-06",
-    "lugar": "Auditorio Nacional hasta el Ángel de la Independencia por Paseo de la Reforma, Ciudad de México; concentraciones simultáneas en 45 ciudades del país y cinco del exterior (Barcelona, Chicago, Ginebra, Los Ángeles y Madrid)",
+    "pais": "Bolivia",
+    "bandera": "🇧🇴",
+    "hora": "",
+    "fecha": "2026-12-07",
+    "lugar": "Bloqueos y paro de transportistas en rutas de Bolivia; focos en Santa Cruz de la Sierra, Cuatro Cañadas, Oruro y La Paz",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Confederación de Choferes de Bolivia",
+      "transportistas pesados de Santa Cruz"
+    ],
+    "motivo": "Huelga indefinida y bloqueos de rutas de los transportistas para exigir la abrogación del Decreto Supremo 5716, que establece un precio variable del diésel. Tras romperse el diálogo con el Gobierno, las medidas se mantienen este lunes 7 de diciembre, cuando se espera una respuesta del Ejecutivo y el transporte pesado cruceño analiza sumarse al paro.",
+    "status": "en_curso",
+    "lat": -17.7833,
+    "lng": -63.1821,
+    "fuentes": [
+      "https://prensamercosur.org/2026/12/07/bolivia-los-bloqueos-en-santa-cruz-golpean-a-la-avicultura-y-reducen-la-siembra-de-arroz/",
+      "https://eju.tv/2026/12/bloqueos-continuaran-este-fin-de-semana-y-transportistas-amenazan-con-convocar-a-un-cabildo"
+    ],
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
+  },
+  {
+    "id": "intl-2026-12-07-huelga-edp-portugal",
+    "seccion": "protestas_int",
+    "pais": "Portugal",
+    "bandera": "🇵🇹",
+    "hora": "",
+    "fecha": "2026-12-07",
+    "lugar": "Tiendas y centros de contacto de empresas del Grupo EDP en todo Portugal",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "CGTP-IN",
+      "sindicatos de trabajadores del Grupo EDP"
+    ],
+    "motivo": "Huelga de 24 horas este lunes 7 de diciembre de los trabajadores de las tiendas y centros de contacto de empresas del Grupo EDP. Reclaman la valorización de su trabajo, respeto y mejores condiciones laborales y salariales tras reiteradas negociaciones sin avances.",
+    "status": "en_curso",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "fuentes": [
+      "http://www.cgtp.pt/accao-e-luta/22967-greve-dia-7-dezembro-nas-lojas-e-centros-de-contacto-da-edp"
+    ],
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
+  },
+  {
+    "id": "intl-2026-12-07-mobilisation-sante-privee-france",
+    "seccion": "protestas_int",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
+    "hora": "",
+    "fecha": "2026-12-07",
+    "lugar": "Clínicas y establecimientos privados lucrativos en todo el país; ramas asociadas a FHP, Synerpa y el termalismo",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Marea Mexicana",
-      "Poder Ciudadano",
-      "Sociedad Civil México",
-      "Frente Amplio Democrático",
-      "más de 90 organizaciones ciudadanas"
+      "CFDT",
+      "FO",
+      "CGT",
+      "UNSA"
     ],
-    "motivo": "Jornada nacional «INE Ciudadano Ya» bajo la consigna «Fuera Morena del INE». Marchas simultáneas en 45 ciudades de México y cinco del extranjero para exigir un INE autónomo e independiente, la renovación de sus consejeros y que se investiguen las presuntas irregularidades en el organismo. En la CDMX la marcha parte a las 10:00 del Auditorio Nacional hacia el Ángel de la Independencia, con José Woldenberg como orador.",
-    "status": "finalizado",
-    "lat": 19.4326,
-    "lng": -99.1332,
+    "motivo": "Movilización nacional que comienza este lunes 7 de diciembre en el sector de la sanidad privada lucrativa, convocada por la intersindical CFDT, FO, CGT y UNSA. Los trabajadores de clínicas y establecimientos privados reclaman mejoras salariales, condiciones laborales y financiación para el sector.",
+    "status": "en_curso",
+    "lat": 46.2276,
+    "lng": 2.2137,
     "fuentes": [
-      "https://www.infobae.com/mexico/2026/12/02/marea-mexicana-internacionaliza-su-protesta-contra-morena-en-el-ine-habra-marchas-en-espana-eeuu-y-suiza",
-      "https://www.jornada.com.mx/noticia/2026/12/01/politica/marea-mexicana-convoca-a-marchas-en-45-ciudades-y-el-extranjero-para-exigir-renovacion-del-ine",
-      "https://politica.expansion.mx/mexico/2026/12/05/domingo-6-de-diciembre-marcha-ine-mexico-ruta-horario-cdmx",
-      "https://safeabroad.com/the-week-ahead/the-week-ahead-november-30-2026",
-      "https://www.infobae.com/mexico/2026/12/06/marcha-en-defensa-del-ine-hoy-6-de-diciembre-ruta-horario-y-calles-afectadas-en-cdmx/",
-      "https://www.infobae.com/mexico/2026/12/06/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-domingo-6-de-diciembre/"
+      "https://lesreportersdunet.com/2026/12/une-mobilisation-nationale-est-prevue-a-partir-du-lundi-7-decembre-2026-dans-la-sante-privee-lucrative-a-lappel-de-lintersyndicale-cfdt-fo-cgt-et-unsa/"
     ],
-    "createdAt": "2026-12-06T05:48:57.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
   },
   {
-    "id": "intl-2026-12-06-rally-i638-olympia",
+    "id": "intl-2026-12-07-greve-tcl-lyon",
     "seccion": "protestas_int",
-    "pais": "Estados Unidos",
-    "bandera": "🇺🇸",
-    "hora": "12:30",
-    "fecha": "2026-12-06",
-    "lugar": "Sylvester Park, 615 Washington St SE, Olympia, WA; marcha hasta el Capitolio estatal de Washington",
-    "tipoAccion": "movilizacion",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
+    "hora": "",
+    "fecha": "2026-12-07",
+    "lugar": "Red de autobuses de TCL en Lyon, Francia, durante la Fête des Lumières",
+    "tipoAccion": "huelga",
     "organizaciones": [
-      "Gender Equity Movement (GEM)",
-      "Southend Indivisible",
-      "Indivisible EMF",
-      "WA Handmaid Coalition",
-      "Women's March"
+      "CGT",
+      "UNSA",
+      "CFDT"
     ],
-    "motivo": "Rally y marcha estatal «WA State Against I-638» de 12:30 a 14:30 para oponerse a la Iniciativa 638, que prohíbe la participación de niñas trans en deportes escolares femeninos e impone exámenes genitales invasivos. Colectivos feministas, LGBTQ+ y de derechos civiles se concentran en Sylvester Park y marchan al Capitolio estatal para defender a la juventud trans y exigir la derogación de la medida.",
-    "status": "finalizado",
-    "lat": 47.0379,
-    "lng": -122.9007,
+    "motivo": "Cuarto día de la huelga en la red TCL de Lyon durante la Fête des Lumières. Este lunes 7 de diciembre el metro y los tranvías funcionan, pero 38 líneas de autobús no operan por el preaviso sindical de huelga que se extiende hasta el 8 de diciembre. Los sindicatos reclaman mejoras salariales y de condiciones laborales.",
+    "status": "en_curso",
+    "lat": 45.764,
+    "lng": 4.8357,
     "fuentes": [
-      "https://www.mobilize.us/indivisible/event/1083241/",
-      "https://throughthestatic.org/2026/12/04/activists-prepared-to-take-fight-against-anti-trans-i-638-to-washingtons-capital/",
-      "https://action.womensmarch.com/events/wa-against-i-638-rally-march",
-      "https://www.findaprotest.info/usa/washington/olympia"
+      "https://striketracker.app/strikes-in-france/lyon-tcl-strikes-fete-des-lumieres-5-8-dec-2026",
+      "https://striketracker.app/strikes-in-france"
     ],
-    "createdAt": "2026-12-06T05:48:57.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
   },
   {
-    "id": "intl-2026-12-06-huelga-bares-aeropuerto-malaga",
+    "id": "intl-2026-12-07-huelga-bares-aeropuerto-malaga",
     "seccion": "protestas_int",
     "pais": "España",
     "bandera": "🇪🇸",
     "hora": "13:00",
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "lugar": "Bares y restaurantes del Aeropuerto de Málaga-Costa del Sol (SSP), Málaga, España",
     "tipoAccion": "huelga",
     "organizaciones": [
       "FeSMC-UGT",
       "Select Service Partner (SSP)"
     ],
-    "motivo": "Huelga del personal de bares y restaurantes de Select Service Partner en el aeropuerto de Málaga, convocada del 4 al 8 de diciembre en horario de 13:00 a 17:00. Los 265 trabajadores reclaman mejoras laborales y la autoridad fijó servicios mínimos del 30% en los locales de la zona aeronáutica. El domingo 6 de diciembre se cumple el tercer día de paros.",
-    "status": "finalizado",
+    "motivo": "Huelga del personal de bares y restaurantes de Select Service Partner en el aeropuerto de Málaga, convocada del 4 al 8 de diciembre en horario de 13:00 a 17:00. Los 265 trabajadores reclaman mejoras laborales y la autoridad fijó servicios mínimos del 30%. Este lunes 7 de diciembre se cumple el cuarto día de paros.",
+    "status": "programado",
     "lat": 36.6749,
     "lng": -4.4991,
     "fuentes": [
       "https://www.catalunyainfo.com/en/guides/strikes-spain/",
-      "https://www.rustourismnews.com/2026/12/03/malaga-airport-faces-five-day-restaurant-strike-affecting-more-than-60000-travelers/",
-      "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/58_26-12-04--resolucion_select_service_partner_-_agp_(restauracion)_vi.pdf"
+      "https://www.rustourismnews.com/2026/12/03/malaga-airport-faces-five-day-restaurant-strike-affecting-more-than-60000-travelers/"
     ],
-    "createdAt": "2026-12-05T00:37:00.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
   },
   {
-    "id": "intl-2026-12-06-cadena-humana-icc-la-haya",
+    "id": "intl-2026-12-07-huelga-hospitales-telangana",
+    "seccion": "protestas_int",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "",
+    "fecha": "2026-12-07",
+    "lugar": "Hospitales públicos de Telangana, India, incluidos los de Hyderabad",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Telangana United Medical and Health Employees Union",
+      "asociaciones distritales de trabajadores de la salud afiliadas a AITUC"
+    ],
+    "motivo": "Huelga estatal indefinida de trabajadores contratados de hospitales públicos de Telangana que comienza este lunes 7 de diciembre. Sanitarios, personal de atención al paciente, seguridad y salud reclaman un salario mínimo mensual de 26.000 rupias, el pago puntual de salarios y acción contra los contratistas que no abonan los sueldos.",
+    "status": "en_curso",
+    "lat": 17.385,
+    "lng": 78.4867,
+    "fuentes": [
+      "https://munsifdaily.com/government-hospital-contract-workers-announce-statewide-strike/",
+      "https://www.siasat.com/nhm-workers-in-telangana-worry-over-plan-to-merge-job-roles-3594652",
+      "https://telanganatoday.com/nhm-workers-wary-of-multi-role-plan"
+    ],
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
+  },
+  {
+    "id": "intl-2026-12-07-protesta-anefwa-nagaland",
+    "seccion": "protestas_int",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "",
+    "fecha": "2026-12-07",
+    "lugar": "Nagaland, India; dependencias del Departamento de Energía en Dimapur y Kohima",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "All Nagaland Electricity Field Workers Association (ANEFWA)"
+    ],
+    "motivo": "Agitación por fases que la All Nagaland Electricity Field Workers Association inicia este lunes 7 de diciembre por sus demandas pendientes, al considerar que el Gobierno estatal no ha dado respuesta favorable. Los trabajadores de campo del sector eléctrico advierten que el movimiento continuará hasta que sean atendidos sus reclamos.",
+    "status": "programado",
+    "lat": 25.6751,
+    "lng": 94.1086,
+    "fuentes": [
+      "https://nagalandpost.com/anefwa-to-launch-phase-wise-protest-from-dec-7"
+    ],
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
+  },
+  {
+    "id": "intl-2026-12-07-stilteprotest-utrecht",
     "seccion": "protestas_int",
     "pais": "Países Bajos",
     "bandera": "🇳🇱",
-    "hora": "13:00",
-    "fecha": "2026-12-06",
-    "lugar": "Sede de la Corte Penal Internacional (ICC), Oude Waalsdorperweg 10, La Haya",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "No Peace Without Justice (NPWJ)",
-      "Eumans",
-      "Global Sumud Flotilla",
-      "Global Sumud Flotilla Netherlands"
-    ],
-    "motivo": "Cadena humana «Stand Together for the ICC» alrededor de la sede de la Corte Penal Internacional, de 13:00 a 17:00, coincidiendo con la Asamblea de Estados Partes. Organizaciones y ciudadanos exigen proteger la independencia del tribunal frente a las sanciones y presiones políticas de Estados Unidos y muestran solidaridad con su labor contra la impunidad.",
-    "status": "finalizado",
-    "lat": 52.0567,
-    "lng": 4.3175,
-    "fuentes": [
-      "https://www.npwj.org/event/stand-together-for-the-icc-a-human-chain-around-the-international-criminal-court",
-      "https://www.globalsumudflotilla.org/press/global-sumud-flotilla-launches-week-long-defend-the-icc-mobilisation-in-the-hague-to-counter-us-sanctions",
-      "https://brandhaardjes.nl/en/events/2026-12-06-demonstratie-stand-together-for-the-icc-in-den-haag/"
-    ],
-    "createdAt": "2026-12-06T05:48:57.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-huelga-seguridad-metro-bilbao",
-    "seccion": "protestas_int",
-    "pais": "España",
-    "bandera": "🇪🇸",
-    "hora": "14:00",
-    "fecha": "2026-12-06",
-    "lugar": "Metro de Bilbao, líneas 1 y 2; retirada del personal de seguridad a las bases de Ansio, Bolueta y Leioa, Bizkaia",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "CCOO de Euskadi",
-      "USO",
-      "Prosegur SIS",
-      "I-SEC Aviation Security"
-    ],
-    "motivo": "Primera de las cinco jornadas de huelga parcial del personal de seguridad privada de las líneas 1 y 2 de Metro Bilbao, de 14:00 a 16:00, con servicios mínimos del 90%. Los alrededor de 180 vigilantes reclaman más protección frente a las agresiones, mejoras salariales y refuerzo de plantilla. El calendario continúa el 12 y 19 de diciembre, el 25 de diciembre y el 1 de enero.",
-    "status": "finalizado",
-    "lat": 43.263,
-    "lng": -2.935,
-    "fuentes": [
-      "https://www.europapress.es/euskadi/noticia-trabajadores-seguridad-metro-bilbao-inician-domingo-huelga-contra-agresiones-20261205110449.html",
-      "https://orain.eus/es/actualidad/economia/2026/12/05/trabajadores-seguridad-del-metro-bilbao-inician-este-domingo-una-huelga-contra-las-agresiones-en-defensa-subidas-salariales-sustanciales/",
-      "https://habitat.ccoo.es/noticia:773977--Los_y_las_vigilantes_de_seguridad_del_Metro_de_Bilbao_iran_a_la_huelga_en_diciembre",
-      "https://elfolio.es/huelga-metro-bilbao-servicios-minimos-90-por-ciento/"
-    ],
-    "createdAt": "2026-12-06T05:48:57.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-kundgebung-nuremberg",
-    "seccion": "protestas_int",
-    "pais": "Alemania",
-    "bandera": "🇩🇪",
-    "hora": "15:30",
-    "fecha": "2026-12-06",
-    "lugar": "Kornmarkt, Núremberg",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Allianz gegen Rechtsextremismus in der Metropolregion Nürnberg"
-    ],
-    "motivo": "Kundgebung central «Demokratie – ohne Alternative. Wir stehen auf gegen Rechtsextremismus» convocada por la alianza contra la ultraderecha de la región metropolitana de Núremberg. Participan partidos democráticos, sindicatos, iglesias y sociedad civil; el jurista y publicista Michel Friedman será el orador principal. La protesta se produce en una semana marcada por la posible elección de un político de la AfD como ministro presidente de Sajonia-Anhalt.",
-    "status": "finalizado",
-    "lat": 49.4521,
-    "lng": 11.0767,
-    "fuentes": [
-      "https://gruene-nbg.de/kv-nuernberg/zentrale-kundgebung-der-allianz-gegen-rechtsextremismus/",
-      "https://katholischejugend-nuernberg.de/aktuell/nachrichten/nachricht/Kundgebung-der-Allianz-gegen-Rechtsextremismus",
-      "https://evangelische-zeitung.de/michel-friedman-tritt-bei-nuernberger-demo-als-redner-auf",
-      "http://www.tdh.de/gegen-menschenfeindlichkeit-uebersicht-demonstrationen-gegen-rechts-in-deutschen-staedten",
-      "https://www.tdh.de/en/overview-of-demonstrations-against-right-wing-extremism-in-german-cities"
-    ],
-    "createdAt": "2026-12-06T05:48:57.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-greve-tcl-lyon",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "",
-    "fecha": "2026-12-06",
-    "lugar": "Red de metro, tranvía, funicular y líneas de bus de TCL en Lyon, Francia, durante la Fête des Lumières",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "CGT TCL Mode Lourd",
-      "UNSA",
-      "CFDT"
-    ],
-    "motivo": "Huelga en la red TCL de Lyon durante la Fête des Lumières, con paros de metro, tranvía y funicular el 5 de diciembre y preavisos en líneas de bus hasta el 8 de diciembre. El domingo 6 de diciembre TCL prevé metro reforzado por la noche, pero se mantiene el preaviso de huelga en parte del servicio de autobuses. Los sindicatos reclaman mejoras salariales y de condiciones laborales.",
-    "status": "finalizado",
-    "lat": 45.764,
-    "lng": 4.8357,
-    "fuentes": [
-      "https://mistertravel.news/2026/12/04/greve-tcl-lyon-fete-des-lumieres-rer-b-roissy/",
-      "https://striketracker.app/strikes-in-france/lyon-tcl-strikes-fete-des-lumieres-5-8-dec-2026",
-      "https://tribunedelyon.fr/societe/manifestations-decembre-lyon/"
-    ],
-    "createdAt": "2026-12-05T00:37:00.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-huelga-seguridad-el-prat",
-    "seccion": "protestas_int",
-    "pais": "España",
-    "bandera": "🇪🇸",
-    "hora": "",
-    "fecha": "2026-12-06",
-    "lugar": "Aeropuerto Josep Tarradellas Barcelona-El Prat, filtros de seguridad del lote 4 gestionados por I-SEC, Barcelona",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "CSIF",
-      "Comité de centro de I-SEC"
-    ],
-    "motivo": "Huelga de los cerca de 600 vigilantes de seguridad de los filtros del lote 4 del aeropuerto de El Prat, convocada por CSIF del 4 al 7 de diciembre y nuevamente del 21 de diciembre al 7 de enero, con servicios mínimos del 90%. El domingo 6 de diciembre la protesta se mantiene dentro del puente de diciembre. Reclaman más personal, planificación transparente de turnos y vacaciones, desconexión digital y el fin de jornadas de hasta 28 días y 260 horas mensuales.",
-    "status": "finalizado",
-    "lat": 41.2974,
-    "lng": 2.0833,
-    "fuentes": [
-      "https://www.infobae.com/espana/agencias/2026/12/05/el-aeropuerto-de-el-prat-recupera-la-normalidad-en-los-controles-de-seguridad-tras-colas",
-      "https://es.ara.cat/economia/aerolineas/huelga-prat-durara-protesta-puedes-pierdes-vuelo-colas-control-seguridad_1_5934350.html",
-      "https://tripover.app/es/news/barcelona-el-prat-security-strike-starts-4-december-two-rounds-90-percent-minimum",
-      "https://www.libertaddigital.com/cataluna/2026-12-03/huelga-en-los-controles-de-seguridad-del-aeropuerto-de-barcelona-justo-para-el-puente-y-las-navidades-7501747/"
-    ],
-    "createdAt": "2026-12-05T00:37:00.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-huelga-choferes-bolivia",
-    "seccion": "protestas_int",
-    "pais": "Bolivia",
-    "bandera": "🇧🇴",
-    "hora": "",
-    "fecha": "2026-12-06",
-    "lugar": "Bloqueos y huelga de transportistas en rutas de Bolivia; negociaciones en Santa Cruz de la Sierra y afectaciones en La Paz y otras regiones",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Confederación de Choferes de Bolivia"
-    ],
-    "motivo": "Huelga indefinida y bloqueos de rutas de los transportistas para exigir la abrogación del Decreto Supremo 5716, que establece un precio variable del diésel. Tras romperse el diálogo con el Gobierno, el sector mantiene las medidas durante el fin de semana y espera una reunión con el Ejecutivo el lunes 7 de diciembre.",
-    "status": "en_curso",
-    "lat": -17.7833,
-    "lng": -63.1821,
-    "fuentes": [
-      "https://www.telesurtv.net/choferes-bolivianos-rompen-dialogo-con-el-gobierno-por-el-precio-del-diesel/"
-    ],
-    "createdAt": "2026-12-05T08:54:13.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-huelga-camioneros-iran",
-    "seccion": "protestas_int",
-    "pais": "Irán",
-    "bandera": "🇮🇷",
-    "hora": "",
-    "fecha": "2026-12-06",
-    "lugar": "Huelga nacional de camioneros en más de 30 ciudades, entre ellas Teherán, Shiraz, Isfahán, Mashhad, Ahvaz y Bandar Abbas",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Unión de Organizaciones de Propietarios y Conductores de Camiones de Irán",
-      "Asociaciones de docentes en solidaridad"
-    ],
-    "motivo": "Huelga nacional de camioneros que cumple su tercera semana para exigir tarifas de flete justas, el fin de la escasez y el encarecimiento del combustible, freno a la inflación, seguridad vial y el fin de las comisiones abusivas de los intermediarios. El 5 de diciembre la protesta se extendió a 36 ciudades con apoyo de asociaciones de docentes, y continúa el domingo 6.",
-    "status": "en_curso",
-    "lat": 35.6892,
-    "lng": 51.389,
-    "fuentes": [
-      "https://free-them-now.com/2026/12/05/december-5-truck-drivers-strike-continues-in-more-than-30-cities-across-iran/",
-      "https://www.ncr-iran.org/en/news/iran-protests/irans-teachers-back-nationwide-truckers-strike-as-parliamentary-pressure-on-government-intensifies/",
-      "https://www.iranintl.com/en/202612030820"
-    ],
-    "createdAt": "2026-12-05T23:49:14.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-protestas-hezbollah-beirut",
-    "seccion": "protestas_int",
-    "pais": "Líbano",
-    "bandera": "🇱🇧",
-    "hora": "",
-    "fecha": "2026-12-06",
-    "lugar": "Beirut y suburbios del sur, incluidos los alrededores del Grand Serail y la carretera al aeropuerto; también Nabatieh, valle de la Bekaa y Hermel",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Hezbollah"
-    ],
-    "motivo": "Protestas y bloqueos de partidarios de Hezbollah que continúan durante el fin de semana contra la decisión del Gobierno de remitir al Consejo Judicial el caso de los explosivos de Dahr al-Baidar. Tras cinco días consecutivos de movilizaciones, el líder del grupo, Naim Qassem, prometió sostener la campaña sin fecha límite. Se reportan concentraciones y cortes de rutas en Beirut y sus suburbios del sur, Nabatieh, el valle de la Bekaa y Hermel.",
-    "status": "en_curso",
-    "lat": 33.8938,
-    "lng": 35.5018,
-    "fuentes": [
-      "https://www.arabnews.com/middle-east/hezbollah-vows-open-ended-protests-as-beirut-unrest-enters-5th-day-3015335",
-      "https://www.albawaba.com/news/hezbollah-protests-leave-80-armed-forces-1642853",
-      "https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-protests-spread-pm-cancels-qatar-visit-berri-keeps-distance"
-    ],
-    "createdAt": "2026-12-05T08:54:13.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-huelga-rer-b-paris",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "",
-    "fecha": "2026-12-06",
-    "lugar": "RER B de París, tramo norte entre Gare du Nord y Aéroport Charles de Gaulle 2 / Mitry-Claye; servicio casi normal al sur",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Sindicatos del RER B (movimiento social local)"
-    ],
-    "motivo": "Huelga local que reduce el servicio del RER B durante todo el domingo 6 de diciembre, con tres de cada cuatro trenes en el tramo norte entre Gare du Nord y el aeropuerto Charles de Gaulle 2 o Mitry-Claye. El servicio al sur, hacia Saint-Rémy-lès-Chevreuse y Robinson, es casi normal y no es necesario cambiar de tren en Gare du Nord.",
-    "status": "finalizado",
-    "lat": 48.8809,
-    "lng": 2.3553,
-    "fuentes": [
-      "https://www.ratp.fr/en/infos-trafic/rer-transilien/b",
-      "https://mistertravel.news/2026/12/04/greve-tcl-lyon-fete-des-lumieres-rer-b-roissy/",
-      "https://deeparrival.com/news/paris-rer-b-strike-cdg-mitry-claye-december-5-6-2026/"
-    ],
-    "createdAt": "2026-12-06T05:48:57.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-rassemblement-baumettes-marseille",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "15:00",
-    "fecha": "2026-12-06",
-    "lugar": "Parada de bus Morgiou Beauvallon, chemin de Morgiou, frente a la prisión de Les Baumettes, Marsella",
+    "hora": "08:30",
+    "fecha": "2026-12-07",
+    "lugar": "Utrecht, Países Bajos",
     "tipoAccion": "concentracion",
     "organizaciones": [],
-    "motivo": "Rassemblement de solidaridad con las personas detenidas en la prisión de Les Baumettes y con sus allegados, convocado en Marsella este domingo 6 de diciembre.",
-    "status": "finalizado",
-    "lat": 43.2324,
-    "lng": 5.4147,
+    "motivo": "Protesta silenciosa por Palestina en Utrecht, convocada para este lunes 7 de diciembre a las 08:30. Se trata de una acción pacífica recurrente de solidaridad con la población palestina.",
+    "status": "programado",
+    "lat": 52.0907,
+    "lng": 5.1214,
     "fuentes": [
-      "https://marseille.evous.fr/citoyen/manifestations",
-      "https://mars-infos.org/spip.php?date_agenda=2030-12&page=agenda"
+      "https://brandhaardjes.nl/en"
     ],
-    "createdAt": "2026-12-06T15:13:47.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
   },
   {
-    "id": "intl-2026-12-06-marseille-contre-le-racisme",
+    "id": "intl-2026-12-07-stil-protest-apeldoorn",
     "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "18:30",
-    "fecha": "2026-12-06",
-    "lugar": "Boulevard Rabatau (salida a las 19:00) hacia el parvis de la tribuna Ganay del Stade Vélodrome, Marsella",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Fanatics",
-      "South Winners",
-      "MTP",
-      "Commando Ultra 84",
-      "Dodger's",
-      "Club des Amis de l'OM"
-    ],
-    "motivo": "Cortège «Marseille contre le racisme» convocado por los grupos de hinchas del Olympique de Marsella antes del partido OM-Nice, en respuesta a los incidentes racistas ocurridos el 26 de noviembre durante OM-Levski Sofia. La marcha parte del boulevard Rabatau y se dirige al Vélodrome para reivindicar una ciudad cosmopolita, unida y solidaria.",
-    "status": "finalizado",
-    "lat": 43.27,
-    "lng": 5.3959,
-    "fuentes": [
-      "https://www.footmarseille.com/167386-marseille-contre-le-racisme-la-belle-initiative-des-supporters-de-lom-avant-la-reception-de-nice",
-      "https://www.footballclubdemarseille.fr/om-actualites/om-levski-sofia-supporters-rassemblement-contre-racisme-avant-nice.html",
-      "https://www.footmercato.net/a5156198176401070057-om-apres-les-incidents-face-au-levski-sofia-les-supporters-passent-a-laction"
-    ],
-    "createdAt": "2026-12-06T15:13:47.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
-  },
-  {
-    "id": "intl-2026-12-06-veillee-bollore-mouans-sartoux",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "18:00",
-    "fecha": "2026-12-06",
-    "lugar": "Mouans-Sartoux (Alpes-Maritimes), Francia",
+    "pais": "Países Bajos",
+    "bandera": "🇳🇱",
+    "hora": "17:00",
+    "fecha": "2026-12-07",
+    "lugar": "Apeldoorn, Países Bajos",
     "tipoAccion": "concentracion",
     "organizaciones": [],
-    "motivo": "Veillée de acción colectiva contra el imperio mediático e industrial de Bolloré, en el marco de los días de movilización convocados en Francia a comienzos de diciembre.",
-    "status": "finalizado",
-    "lat": 43.6197,
-    "lng": 6.9719,
+    "motivo": "Protesta silenciosa por Palestina en Apeldoorn, convocada para este lunes 7 de diciembre a las 17:00. Es una acción pacífica de solidaridad con la población palestina.",
+    "status": "programado",
+    "lat": 52.2112,
+    "lng": 5.9699,
     "fuentes": [
-      "https://radarmanif.fr/",
-      "https://www.actu-alt-plus.com/idees-solutions/manifestation-a-venir-en-france-dates-decembre-2026/45976"
+      "https://brandhaardjes.nl/en"
     ],
-    "createdAt": "2026-12-06T15:13:47.000Z",
-    "updatedAt": "2026-12-06T22:34:20Z"
+    "createdAt": "2026-12-07T03:42:58.000Z",
+    "updatedAt": "2026-12-07T03:48:38Z"
   }
 ]
