@@ -1,239 +1,408 @@
 [
   {
-    "id": "intl-2026-12-09-bloqueos-hezbollah-libano",
+    "id": "intl-2026-12-10-manifestacion-non-profit-bruselas",
     "seccion": "protestas_int",
-    "pais": "Líbano",
-    "bandera": "🇱🇧",
-    "hora": "",
-    "fecha": "2026-12-09",
-    "lugar": "Beirut (carretera al aeropuerto, Tayouneh, Ring Bridge, túnel Salim Salam, Hamra, Raouche y suburbios del sur), Tiro y valle de la Bekaa, Líbano",
+    "pais": "Bélgica",
+    "bandera": "🇧🇪",
+    "hora": "10:30",
+    "fecha": "2026-12-10",
+    "lugar": "Bruselas: marcha desde Gare du Nord (Boulevard Roi Albert II) hacia Gare du Midi y Rond-Point Schuman, Bélgica",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Simpatizantes de Hezbollah"
+      "Front commun syndical (ACV-CSC, FGTB, CGSLB)",
+      "Sector no lucrativo (servicios sociales, atención sanitaria, cultura)"
     ],
-    "motivo": "Simpatizantes de Hezbollah bloquearon con neumáticos incendiados y barricadas carreteras clave en Beirut y otras zonas del país en protesta por la remisión al Consejo Judicial del caso de los explosivos de Dahr al-Baidar. El Ejército libanés reabrió la mayoría de las vías durante la mañana.",
-    "status": "en_curso",
-    "lat": 33.8938,
-    "lng": 35.5018,
+    "motivo": "Manifestación nacional del sector no lucrativo y los sindicatos contra los recortes presupuestarios, exigiendo inversión en empleo, servicios públicos y condiciones laborales. Se esperan entre 15.000 y 20.000 manifestantes.",
+    "status": "convocada",
+    "lat": 50.8597,
+    "lng": 4.361,
     "fuentes": [
-      "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown",
-      "https://www.arabnews.com/middle-east/lebanese-army-reopens-beirut-roads-after-hezbollah-supporters-block-them-in-protest-3015736",
-      "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown",
-      "http://english.alarabiya.net/News/middle-east/2026/12/09/hezbollah-supporters-block-major-roads-in-and-around-beirut-correspondents"
+      "https://www.brussels.be/protest",
+      "https://be.usembassy.gov/demonstration-alert-u-s-embassy-brussels-december-10-2026/",
+      "https://www.brusselstimes.com/2440646/national-and-farmers-protests-to-bring-brussels-to-standstill-on-thursday",
+      "https://www.lesoir.be/787472/article/2026-12-09/manifestation-nationale-du-10-decembre-le-point-sur-les-perturbations-attendues",
+      "https://ochtendkrant.be/en/2026-12-09/betogingen-donderdag-non-profit-boeren-brussel"
     ],
-    "createdAt": "2026-12-07T03:42:58.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
   },
   {
-    "id": "intl-2026-12-09-huelga-camioneros-iran",
+    "id": "intl-2026-12-10-protesta-agricultores-bruselas",
     "seccion": "protestas_int",
-    "pais": "Irán",
-    "bandera": "🇮🇷",
+    "pais": "Bélgica",
+    "bandera": "🇧🇪",
+    "hora": "11:00",
+    "fecha": "2026-12-10",
+    "lugar": "Boulevard du Souverain, Place du Luxembourg y Rond-Point Schuman, Bruselas, Bélgica",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Agricultores italianos",
+      "Organizaciones agrarias europeas"
+    ],
+    "motivo": "Protesta de agricultores, principalmente italianos, contra los recortes previstos a la agricultura en el presupuesto de la UE y la reducción del peso del sector en el próximo marco financiero.",
+    "status": "convocada",
+    "lat": 50.8419,
+    "lng": 4.3838,
+    "fuentes": [
+      "https://www.brusselstimes.com/2440646/national-and-farmers-protests-to-bring-brussels-to-standstill-on-thursday",
+      "https://www.lesoir.be/787472/article/2026-12-09/manifestation-nationale-du-10-decembre-le-point-sur-les-perturbations-attendues",
+      "https://ochtendkrant.be/en/2026-12-09/betogingen-donderdag-non-profit-boeren-brussel",
+      "https://www.brussels.be/protest"
+    ],
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "intl-2026-12-10-huelga-municipal-tournai",
+    "seccion": "protestas_int",
+    "pais": "Bélgica",
+    "bandera": "🇧🇪",
     "hora": "",
-    "fecha": "2026-12-09",
-    "lugar": "Huelga nacional de camioneros en decenas de ciudades de Irán, entre ellas Teherán, Shiraz, Isfahán, Mashhad, Ahvaz y Bandar Abbas",
+    "fecha": "2026-12-10",
+    "lugar": "Servicios municipales de Tournai (piscina de Kain y distritos de Kain, Gaurain, Templeuve y Froidmont), Bélgica",
     "tipoAccion": "huelga",
     "organizaciones": [
-      "Unión de Organizaciones de Propietarios y Conductores de Camiones de Irán",
-      "Coordinadora de Asociaciones de Docentes"
+      "Trabajadores municipales de Tournai",
+      "Sindicatos de servicios públicos"
     ],
-    "motivo": "La huelga nacional de camioneros iniciada el 22 de noviembre continúa por tercer semana, con conductores en al menos 30 ciudades exigiendo tarifas de flete justas, acceso a combustible, freno a la inflación y el fin de costos operativos insostenibles. Docentes y otros sectores han expresado solidaridad.",
-    "status": "en_curso",
-    "lat": 35.6892,
-    "lng": 51.389,
+    "motivo": "Huelga de trabajadores municipales que provoca el cierre de la piscina de Kain y de varios distritos y servicios comunales de Tournai.",
+    "status": "convocada",
+    "lat": 50.607,
+    "lng": 3.389,
     "fuentes": [
-      "https://www.breitbart.com/middle-east/2026/12/07/iranian-truckers-persist-as-strike-enters-third-week-inflation-keeps-rising/",
-      "https://www.breitbart.com/middle-east/2026/12/08/iran-declares-national-holiday-to-conserve-fuel/",
-      "https://www.ncr-iran.org/en/news/iran-protests/irans-teachers-back-nationwide-truckers-strike-as-parliamentary-pressure-on-government-intensifies/",
-      "https://www.mixedtimes.com/business/iranian-truckers-persist-as-strike-enters-third-week-and-inflation-keeps-rising"
+      "https://www.tournai.be/actualites/greve-du-10-decembre-2026-fonctionnement-des-services-communaux",
+      "https://www.notele.be/short-xLOTDN4jXWAaXIuJ-t-actu-media-la-greve-des-services-publics-a-pris-une-tournure-tendue-au-departement-maintenance-de-la-ville-de-tournai.html",
+      "https://protesttracker.online/p/tournai-municipal-workers-strike-dec-2026"
     ],
-    "createdAt": "2026-12-07T03:42:58.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
   },
   {
-    "id": "intl-2026-12-09-bloqueos-transporte-bolivia",
+    "id": "intl-2026-12-10-huelga-thermo-fisher-groningen",
     "seccion": "protestas_int",
-    "pais": "Bolivia",
-    "bandera": "🇧🇴",
-    "hora": "",
-    "fecha": "2026-12-09",
-    "lugar": "Bloqueos y paro de transportistas en rutas de Bolivia, con focos en Santa Cruz (incluida la zona de Guarayos) y convocatoria a reunión en Cochabamba",
+    "pais": "Países Bajos",
+    "bandera": "🇳🇱",
+    "hora": "08:00",
+    "fecha": "2026-12-10",
+    "lugar": "Entrada principal de Thermo Fisher Scientific, Zuiderweg 72/2, Hoogkerk, Groninga, Países Bajos",
     "tipoAccion": "huelga",
     "organizaciones": [
-      "Confederación Sindical de Choferes de Bolivia",
-      "Federación de Trabajadores Campesinos de Guarayos"
+      "FNV",
+      "CNV"
     ],
-    "motivo": "Continúan las medidas de presión de transportistas por el precio del diésel y contra el Decreto Supremo 5716. El Gobierno convocó para este martes a una reunión en Cochabamba (YPFB) para presentar una propuesta al sector, mientras se mantienen bloqueos en Santa Cruz.",
-    "status": "en_curso",
-    "lat": -17.7833,
-    "lng": -63.1821,
+    "motivo": "Huelga de 24 horas de trabajadores de Thermo Fisher en Hoogkerk tras rechazar la oferta salarial del 3,32 %, exigiendo un aumento que compense la inflación y mejores condiciones laborales.",
+    "status": "convocada",
+    "lat": 53.201,
+    "lng": 6.51,
     "fuentes": [
-      "https://prensamercosur.org/2026/12/09/bolivia-gobierno-lleva-propuesta-sobre-el-diesel-a-los-transportistas-mientras-se-extienden-los-bloqueos/",
-      "https://eldeber.com.bo/pais/diesel-suman-movilizaciones-acrecienta-tension-previa-reunion-convocada-gobierno_1796697710",
-      "https://eju.tv/2026/12/santa-cruz-concentra-7-puntos-de-bloqueo-guarayos-se-une-al-corte-de-rutas/"
+      "https://nlnow.nl/a/thermo-fisher-strike-in-groningen-goes-ahead-on-thursday/",
+      "https://www.oogtv.nl/2026/12/toch-weer-staking-bij-thermo-fisher-hoogkerk/",
+      "https://gic.nl/nieuws/medewerkers-thermo-fisher-gaan-donderdag-toch-staken",
+      "https://protesttracker.online/p/hoogkerk-thermo-fisher-strike-dec-2026"
     ],
-    "createdAt": "2026-12-07T03:42:58.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
   },
   {
-    "id": "intl-2026-12-09-rally-precios-atenas",
+    "id": "intl-2026-12-10-movilizacion-docentes-olme",
     "seccion": "protestas_int",
     "pais": "Grecia",
     "bandera": "🇬🇷",
+    "hora": "13:00",
+    "fecha": "2026-12-10",
+    "lugar": "Ministerio de Educación, Marousi, Atenas; concentraciones en Tesalónica y en las direcciones regionales de educación, Grecia",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Federación de Funcionarios de Educación Secundaria (OLME)"
+    ],
+    "motivo": "Jornada nacional de acción contra las sanciones disciplinarias a docentes y el nuevo régimen disciplinario del sector público, con paro laboral de 12:00 a 14:00 y concentración central a las 13:00 en el Ministerio de Educación.",
+    "status": "convocada",
+    "lat": 38.037,
+    "lng": 23.797,
+    "fuentes": [
+      "https://www.skai.gr/news/world/olme-panelladikes-kinitopoiiseis-simera-kata-ton-peitharxikon-diokseon-ekpaideytikon",
+      "https://www.esos.gr/arthra/102951/olme-panelladiki-kinitopoiisi-enantia-stis-peitharhikes-dioxeis-ekpaideytikon",
+      "https://www.alphatv.gr/koinonia/stous-dromous-i-olme-gia-peitharxika-kai-poines-se-ekpaideftikous/",
+      "https://www.reader.gr/ellada/ohi-alles-peitharhikes-dioxeis-se-ekpaideytikoys-ayrio-sygkentroseis-tis-olme-se-athina-kai/672400",
+      "https://drepani.gr/ekpaideusi/10-dekemvriou-panekpaideftiki-apantisi-stis-diokseis-oxi-stin-poinikopoiisi-tis-syndikalistikis-drasis"
+    ],
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "intl-2026-12-10-movilizacion-sanitarios-poedhn",
+    "seccion": "protestas_int",
+    "pais": "Grecia",
+    "bandera": "🇬🇷",
+    "hora": "08:30",
+    "fecha": "2026-12-10",
+    "lugar": "Plaza Mavili y marcha al Ministerio de Salud, Atenas; huelga de 24 horas en el resto del país, Grecia",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Federación Panhelénica de Empleados de Hospitales Públicos (POEDHN)"
+    ],
+    "motivo": "Movilización nacional de trabajadores de la salud para exigir contrataciones permanentes, aumentos salariales, restitución del 13.º y 14.º salario y medidas contra la violencia en los hospitales. Paro de 08:00 a 15:00 en Ática y huelga de 24 horas en las regiones.",
+    "status": "convocada",
+    "lat": 37.988,
+    "lng": 23.755,
+    "fuentes": [
+      "https://www.poedhn.gr/kinitopoiiseis/item/8893-tin-pempti-10-dekemvriou-2026-panygeionomiki-kinitopoiisi-kai-panelladiki-sygkentrosi-830pm-stin-plateia-mavili-tha-akolouthisei-poreia-sto-ypourgeio-ygeias",
+      "https://akouses.gr/en/ygeia/panygeionomiki-kinitopoiisi-stis-10-dekemvriou-me-epikentro-tis-elleipseis-sto-esy/",
+      "https://www.neakriti.gr/kriti/2215782_panelladiki-apergia-ton-ygeionomikon-tin-pempti-ihitiko",
+      "https://ekozani.gr/poedin-panelladiki-kinitopoiisi-ygeionomikon-stis-10-dekemvriou/",
+      "https://protesttracker.online/p/athens-health-workers-strike-dec-2026"
+    ],
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "intl-2026-12-10-protesta-repartidores-wolt-novi-sad",
+    "seccion": "protestas_int",
+    "pais": "Serbia",
+    "bandera": "🇷🇸",
+    "hora": "14:00",
+    "fecha": "2026-12-10",
+    "lugar": "Frente al Wolt Market, Partizanska 42, Novi Sad, Serbia",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Repartidores de Wolt de Novi Sad",
+      "Iniciativa para el Socialismo Democrático (IDS)"
+    ],
+    "motivo": "Protesta de repartidores de Wolt contra la reducción de las tarifas por entrega (hasta 145 dinares), el aumento de costos y las malas condiciones laborales; exigen una tarifa base de 200 dinares, contratos y pago de impuestos y contribuciones.",
+    "status": "convocada",
+    "lat": 45.253,
+    "lng": 19.84,
+    "fuentes": [
+      "https://www.mojnovisad.com/protest-dostavljaca-wolta-u-cetvrtak-u-partizanskoj-ulici/",
+      "https://www.021.rs/novi-sad/vesti/463939/protest-wolt-dostavljaca-u-cetvrtak-u-novom-sadu",
+      "https://nsbi.org.rs/sr/podrska-novosadskim-wolt-dostavljacima-bezbednost-u-saobracaju-pocinje-dostojanstvenim-uslovima-rada",
+      "https://protesttracker.online/p/novi-sad-wolt-delivery-protest-dec-2026"
+    ],
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "intl-2026-12-10-manifestacion-estudiantes-indonesia",
+    "seccion": "protestas_int",
+    "pais": "Indonesia",
+    "bandera": "🇮🇩",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "Manifestaciones simultáneas en 14 regiones de Indonesia (Aceh, Sumatra, Java, Kalimantan, Sulawesi, Bali-Nusa Tenggara, Papúa y Maluku), Indonesia",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Alianza Kerakyatan del BEM SI (Consejo Ejecutivo Estudiantil de toda Indonesia)"
+    ],
+    "motivo": "Jornada de protestas estudiantiles bajo la consigna \"Indonesia Emergencia por Violaciones de Derechos Humanos\" para exigir al gobierno resolver casos de derechos humanos, coincidiendo con el Día Internacional de los Derechos Humanos.",
+    "status": "convocada",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "fuentes": [
+      "https://voi.id/en/news/605685",
+      "https://globalincidenttracker.com/protests-today"
+    ],
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "intl-2026-12-10-huelga-universidades-sri-lanka",
+    "seccion": "protestas_int",
+    "pais": "Sri Lanka",
+    "bandera": "🇱🇰",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "17 universidades estatales de Sri Lanka",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Comité Conjunto de Sindicatos Universitarios",
+      "Personal no académico de las universidades estatales"
+    ],
+    "motivo": "Huelga de dos días (10 y 11 de diciembre) del personal no académico de las 17 universidades estatales contra los recortes salariales del presupuesto de 2025 y la falta de medidas de alivio prometidas en el presupuesto de 2027.",
+    "status": "en_curso",
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "fuentes": [
+      "https://srilankamirror.com/2026/12/10/news/university-tus-begin-2-day-strike-today",
+      "https://newsfirst.lk/2026/12/10/university-non-academic-staff-launch-two-day-strike",
+      "https://www.lankanewspapers.com/2026/12/09/university-non-academic-staff-to-stage-two-day-nationwide-strike-over-wage-cuts",
+      "https://www.divaina.lk/main-news/119806"
+    ],
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "intl-2026-12-10-protesta-docentes-shillong",
+    "seccion": "protestas_int",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "De Iewrynghep (Fire Brigade Ground) a Madan Football, Pohkseh, Shillong, Meghalaya, India",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Asociación de Maestros de Escuelas Deficitarias Khasi Jaintia (KJDSTA)"
+    ],
+    "motivo": "Protesta pública pacífica de docentes de escuelas deficitarias, en huelga indefinida desde hace casi un mes, para exigir salarios pendientes, atrasos de subsidio y seguridad a través del Fondo de Previsión Centralizado.",
+    "status": "convocada",
+    "lat": 25.5788,
+    "lng": 91.8933,
+    "fuentes": [
+      "https://highlandpost.com/deficit-teachers-to-rally-today-govt-responds-with-salary-orders/",
+      "https://theshillongtimes.com/2026/12/10/jac-members-to-continue-protest-through-christmas/"
+    ],
+    "createdAt": "2026-12-10T04:24:44.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "ar-2026-12-10-marcha-resistencia-46",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "15:30",
+    "fecha": "2026-12-10",
+    "lugar": "Pirámide de Mayo, Plaza de Mayo, Ciudad Autónoma de Buenos Aires",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Madres de Plaza de Mayo - Línea Fundadora",
+      "Red de Hermanxs de Desaparecidxs",
+      "Abuelas de Plaza de Mayo",
+      "Familiares de Desaparecidos y Detenidos por Razones Políticas",
+      "H.I.J.O.S. Capital Federal",
+      "ATE"
+    ],
+    "motivo": "46.ª Marcha de la Resistencia por el Día Internacional de los Derechos Humanos, bajo las consignas \"Hoy, como ayer, organizarse y luchar no son delito\", \"No a la Ley Antiterrorista\" y \"30.000 presentes: que digan dónde están\".",
+    "status": "convocada",
+    "lat": -34.6083,
+    "lng": -58.3712,
+    "fuentes": [
+      "https://www.anred.org/46-a-marcha-de-la-resistencia-organizarse-y-luchar-no-son-delito/",
+      "https://redeco.com.ar/principal/78524-46-marcha-de-la-resistencia",
+      "https://kaosenlared.net/buenos-aires-46-marcha-de-la-resistencia-jueves-10-de-diciembre/",
+      "https://www.tiempoar.com.ar/ta_article/la-lucha-por-la-memoria-y-la-figura-del-indio-solari-presentes-y-en-movimiento-en-la-plaza-de-mayo/"
+    ],
+    "createdAt": "2026-12-10T04:27:58.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "ar-2026-12-10-marcha-garrahan-salud",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
     "hora": "16:00",
-    "fecha": "2026-12-09",
-    "lugar": "Plaza Klafthmonos, Atenas, Grecia",
-    "tipoAccion": "concentracion",
+    "fecha": "2026-12-10",
+    "lugar": "Ministerio de Salud de la Nación, Av. 9 de Julio 1925, hacia Plaza de Mayo, Ciudad Autónoma de Buenos Aires",
+    "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Iniciativa \"Basta! Tenemos voz\" (Φτάνει! Έχουμε φωνή)"
+      "Asociación de Profesionales y Técnicos (APyT) del Hospital Garrahan",
+      "ATE Hospital Garrahan",
+      "Fesprosa",
+      "Trabajadores del Subte",
+      "GPS-Aerolíneas Argentinas",
+      "Partido de los Trabajadores Socialistas (PTS) y espacios de izquierda"
     ],
-    "motivo": "Concentración contra el alto costo de vida, la crisis de vivienda y las desigualdades económicas y sociales en Grecia.",
+    "motivo": "Marcha de la Resistencia contra el vaciamiento, los despidos y las suspensiones en el Hospital Garrahan y en defensa de la salud pública, con reclamos de reapertura de paritarias y salario inicial de $3.300.000. Concentración frente al Ministerio de Salud y movilización hacia Plaza de Mayo en el Día Internacional de los Derechos Humanos.",
     "status": "convocada",
-    "lat": 37.9795,
-    "lng": 23.7308,
+    "lat": -34.6106,
+    "lng": -58.382,
     "fuentes": [
-      "https://en.rua.gr/2026/12/08/enough-a-rally-against-high-prices-will-be-held-in-athens/",
-      "https://ground.news/article/rally-at-klafthmonos-square-enough-we-have-a-voice-on-december-9-onlarissagr-news-larissa"
+      "https://www.perfil.com/politica/trabajadores-del-garrahan-hacen-una-marcha-de-la-resistencia-contra-ajuste-y-despidos-aNPB19y2892K",
+      "https://www.izquierdadiario.es/Este-jueves-nos-volvemos-a-encontrar-en-la-Marcha-de-la-Resistencia",
+      "https://www.notaalpie.com.ar/2026/12/09/fesprosa-jornada-nacional/"
     ],
-    "createdAt": "2026-12-09T13:14:57.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
+    "createdAt": "2026-12-10T04:27:58.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
   },
   {
-    "id": "intl-2026-12-09-rally-derecho-huelga-ottawa",
-    "seccion": "protestas_int",
-    "pais": "Canadá",
-    "bandera": "🇨🇦",
-    "hora": "12:30",
-    "fecha": "2026-12-09",
-    "lugar": "Centretown United Church, Ottawa, Canadá",
-    "tipoAccion": "concentracion",
+    "id": "ar-2026-12-10-jornada-lucha-cta-cordoba",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "10:00",
+    "fecha": "2026-12-10",
+    "lugar": "Córdoba: jornada provincial en calles y rutas; concentración en la Plaza Central de Río Cuarto, Córdoba",
+    "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Canadian Labour Congress",
-      "Union des artistes (UDA)"
+      "Frente FreSU Córdoba",
+      "ATE Córdoba",
+      "CTA Autónoma Córdoba",
+      "CTA Autónoma Regional Río Cuarto"
     ],
-    "motivo": "Rally nacional de sindicatos y trabajadores para defender el derecho de huelga y presionar contra el proyecto de ley C-39.",
+    "motivo": "Jornada Provincial de Lucha contra el ajuste, el hambre y el saqueo, con cortes de ruta, ollas populares y asambleas abiertas en coincidencia con el Día de los Derechos Humanos y los tres años de la actual gestión nacional. En Río Cuarto la concentración es en la Plaza Central bajo la consigna \"El hambre es un crimen\".",
     "status": "convocada",
-    "lat": 45.4167,
-    "lng": -75.695,
+    "lat": -31.4201,
+    "lng": -64.1888,
     "fuentes": [
-      "https://canadianlabour.ca/fight-over-the-right-to-strike-escalates-as-workers-head-to-ottawa",
-      "https://share.canadianlabour.ca/s/CSz5lfsh"
+      "https://ctaa.org.ar/10d-jornada-de-lucha-provincial-de-la-cta-cordoba/"
     ],
-    "createdAt": "2026-12-09T13:14:57.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
+    "createdAt": "2026-12-10T04:27:58.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
   },
   {
-    "id": "intl-2026-12-09-huelga-educacion-amsterdam",
-    "seccion": "protestas_int",
-    "pais": "Países Bajos",
-    "bandera": "🇳🇱",
-    "hora": "12:00",
-    "fecha": "2026-12-09",
-    "lugar": "Plaza Dam, Ámsterdam, Países Bajos",
-    "tipoAccion": "huelga",
-    "organizaciones": [],
-    "motivo": "Huelga educativa convocada en la plaza Dam de Ámsterdam.",
-    "status": "convocada",
-    "lat": 52.3731,
-    "lng": 4.8926,
-    "fuentes": [
-      "https://brandhaardjes.nl/en"
-    ],
-    "createdAt": "2026-12-09T13:14:57.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
-  },
-  {
-    "id": "intl-2026-12-09-marcha-silenciosa-heerlen",
-    "seccion": "protestas_int",
-    "pais": "Países Bajos",
-    "bandera": "🇳🇱",
+    "id": "ar-2026-12-10-marcha-violencia-institucional-salta",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
     "hora": "17:00",
-    "fecha": "2026-12-09",
-    "lugar": "Heerlen, Países Bajos",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [],
-    "motivo": "Marcha silenciosa convocada en Heerlen.",
-    "status": "convocada",
-    "lat": 50.8882,
-    "lng": 5.9795,
-    "fuentes": [
-      "https://brandhaardjes.nl/en"
-    ],
-    "createdAt": "2026-12-09T13:14:57.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
-  },
-  {
-    "id": "ar-2026-12-09-marcha-jubilados-anses",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "12:00",
-    "fecha": "2026-12-09",
-    "lugar": "Sede de ANSES, Av. Córdoba 720, Ciudad Autónoma de Buenos Aires, y marcha hacia el Congreso de la Nación",
+    "fecha": "2026-12-10",
+    "lugar": "Plaza 9 de Julio, Salta capital, Salta",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Mesa Coordinadora Nacional de Organizaciones de Jubilados y Pensionados",
-      "Unión de Trabajadores de la Economía Popular (UTEP)",
-      "Organizaciones sociales y eclesiales"
+      "Red contra la Violencia Institucional",
+      "Familiares de víctimas",
+      "Organizaciones sociales, de derechos humanos, de mujeres y LGBTIQ+"
     ],
-    "motivo": "Marcha semanal número 155 de jubilados y organizaciones sociales en reclamo de un aumento urgente de las jubilaciones mínimas, cobertura de medicamentos al 100%, restitución del PAMI a la administración de trabajadores y jubilados y rechazo al vaciamiento del Fondo de Garantía de Sustentabilidad (FGS). La concentración se realiza frente a ANSES y luego se traslada al Congreso.",
+    "motivo": "Marcha contra la violencia institucional y policial convocada por familiares de víctimas y organizaciones sociales y de derechos humanos en el Día Internacional de los Derechos Humanos.",
     "status": "convocada",
-    "lat": -34.5985,
-    "lng": -58.381,
+    "lat": -24.7883,
+    "lng": -65.4106,
     "fuentes": [
-      "https://www.infobae.com/politica/2026/12/08/jubilados-vuelven-a-marchar-frente-a-anses-contra-el-vaciamiento-del-fondo-de-garantia-de-sustentabilidad",
-      "https://www.ambito.com/informacion-general/jubilados-volveran-movilizarse-frente-al-anses-y-marcharan-el-congreso-n6353578",
-      "https://www.rionegro.com.ar/politica/jubilados-volveran-a-marchar-este-miercoles-frente-a-la-anses-y-hacia-el-congreso-sus-principales-reclamos-4829544",
-      "https://prensamercosur.org/2026/12/09/argentina-jubilados-vuelven-a-marchar-este-miercoles-frente-a-la-anses-en-su-encuentro-155/"
+      "https://www.pagina12.com.ar/2026/12/10/la-red-contra-la-violencia-institucional-convoca-a-una-marcha-hoy/"
     ],
-    "createdAt": "2026-12-09T13:18:39.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
+    "createdAt": "2026-12-10T04:27:58.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
   },
   {
-    "id": "ar-2026-12-09-paro-soyem-bariloche",
+    "id": "ar-2026-12-10-corte-autopista-la-plata",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "hora": "",
-    "fecha": "2026-12-09",
-    "lugar": "Corralón Municipal hacia el Centro Cívico, San Carlos de Bariloche, Río Negro",
-    "tipoAccion": "huelga",
+    "fecha": "2026-12-10",
+    "lugar": "Subida de la Autopista Buenos Aires-La Plata, a la altura de Diagonal 74, La Plata, Buenos Aires",
+    "tipoAccion": "corte",
     "organizaciones": [
-      "Sindicato de Obreros y Empleados Municipales (SOYEM) de Bariloche"
+      "Organizaciones sociales y sindicales"
     ],
-    "motivo": "Paro y movilización de trabajadores municipales contra el pago del aguinaldo en dos cuotas dispuesto por el Ejecutivo municipal. La concentración se realiza en el Corralón Municipal y marcha hacia el Centro Cívico bajo la consigna “No al desdoblamiento del aguinaldo”.",
-    "status": "en_curso",
-    "lat": -41.1335,
-    "lng": -71.3103,
-    "fuentes": [
-      "https://www.barilocheopina.com/noticias/2026/12/08/98288-el-soyem-convoco-a-un-paro-y-movilizacion-contra-el-pago-del-aguinaldo-en-cuotas"
-    ],
-    "createdAt": "2026-12-09T13:18:39.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
-  },
-  {
-    "id": "ar-2026-12-09-paro-docente-feb",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-09",
-    "lugar": "Escuelas de la Provincia de Buenos Aires",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Federación de Educadores Bonaerenses (FEB)"
-    ],
-    "motivo": "Paro docente de 24 horas en reclamo de la reapertura de la negociación paritaria y un aumento salarial. La medida afecta a las escuelas de la provincia de Buenos Aires y se suma a los feriados del 7 y 8 de diciembre.",
-    "status": "en_curso",
+    "motivo": "Corte de la subida de la Autopista Buenos Aires-La Plata en rechazo a las políticas de ajuste, el recorte de las jubilaciones, la pérdida del poder adquisitivo y el desfinanciamiento de programas sociales.",
+    "status": "convocada",
     "lat": -34.9215,
     "lng": -57.9545,
     "fuentes": [
-      "https://www.larazondechivilcoy.com.ar/locales/2026/12/6/la-feb-convoco-a-un-paro-para-el-miercoles-9-de-diciembre-185677.html",
-      "https://www.eldia.com/la-ciudad/por-paro-de-un-gremio-docente-solo-2-dias-de-clases-la-ciudad_1796706394",
-      "https://www.cronista.com/informacion-gral/paro-docente-confirmado-para-el-miercoles-9-los-alumnos-podrian-quedar-sin-clases-y-se-complica-el-cierre-del-ano",
-      "https://www.latecla.info/171656-sigue-el-conflicto-entre-docentes-y-la-provincia-convocaron-a-un-paro-para-el-9-de-diciembre"
+      "https://www.degremiales.com/Protesta-en-La-Plata-corte-en-la-subida-de-la-Autopista-por-los-ajustes-del-Gobierno-y-el-recorte-a-las-jubilaciones-4010"
     ],
-    "createdAt": "2026-12-09T13:18:39.000Z",
-    "updatedAt": "2026-12-09T13:20:39Z"
+    "createdAt": "2026-12-10T04:27:58.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
+  },
+  {
+    "id": "ar-2026-12-10-jornada-nacional-ctera",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "Todo el país: movilizaciones, clases públicas, caravanas y radios abiertas en escuelas y plazas de distintas provincias",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Confederación de Trabajadores de la Educación de la República Argentina (CTERA)"
+    ],
+    "motivo": "Jornada Nacional de Lucha en defensa de la educación pública y los derechos docentes, con reclamos de reapertura de la Paritaria Nacional Docente, restitución del FONID y sanción de una nueva Ley de Financiamiento Educativo.",
+    "status": "convocada",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "fuentes": [
+      "https://www.degremiales.com/CTERA-realizo-una-Jornada-Nacional-de-Lucha-en-defensa-de-la-educacion-publica-y-los-derechos-docentes-3900"
+    ],
+    "createdAt": "2026-12-10T04:27:58.000Z",
+    "updatedAt": "2026-12-10T04:31:06Z"
   }
 ]
