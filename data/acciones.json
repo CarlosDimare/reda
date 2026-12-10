@@ -24,7 +24,7 @@
       "https://ochtendkrant.be/en/2026-12-09/betogingen-donderdag-non-profit-boeren-brussel"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-protesta-agricultores-bruselas",
@@ -50,7 +50,7 @@
       "https://www.brussels.be/protest"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-huelga-municipal-tournai",
@@ -75,7 +75,7 @@
       "https://protesttracker.online/p/tournai-municipal-workers-strike-dec-2026"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-huelga-thermo-fisher-groningen",
@@ -101,7 +101,7 @@
       "https://protesttracker.online/p/hoogkerk-thermo-fisher-strike-dec-2026"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-movilizacion-docentes-olme",
@@ -127,7 +127,7 @@
       "https://drepani.gr/ekpaideusi/10-dekemvriou-panekpaideftiki-apantisi-stis-diokseis-oxi-stin-poinikopoiisi-tis-syndikalistikis-drasis"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-movilizacion-sanitarios-poedhn",
@@ -142,7 +142,7 @@
       "Federación Panhelénica de Empleados de Hospitales Públicos (POEDHN)"
     ],
     "motivo": "Movilización nacional de trabajadores de la salud para exigir contrataciones permanentes, aumentos salariales, restitución del 13.º y 14.º salario y medidas contra la violencia en los hospitales. Paro de 08:00 a 15:00 en Ática y huelga de 24 horas en las regiones.",
-    "status": "convocada",
+    "status": "en_curso",
     "lat": 37.988,
     "lng": 23.755,
     "fuentes": [
@@ -153,7 +153,7 @@
       "https://protesttracker.online/p/athens-health-workers-strike-dec-2026"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-protesta-repartidores-wolt-novi-sad",
@@ -179,7 +179,7 @@
       "https://protesttracker.online/p/novi-sad-wolt-delivery-protest-dec-2026"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-manifestacion-estudiantes-indonesia",
@@ -193,16 +193,19 @@
     "organizaciones": [
       "Alianza Kerakyatan del BEM SI (Consejo Ejecutivo Estudiantil de toda Indonesia)"
     ],
-    "motivo": "Jornada de protestas estudiantiles bajo la consigna \"Indonesia Emergencia por Violaciones de Derechos Humanos\" para exigir al gobierno resolver casos de derechos humanos, coincidiendo con el Día Internacional de los Derechos Humanos.",
-    "status": "convocada",
+    "motivo": "Jornada de protestas estudiantiles y acciones en el Día Internacional de los Derechos Humanos bajo la consigna \"Indonesia Emergencia por Violaciones de Derechos Humanos\", con movilizaciones simultáneas en varias regiones del país.",
+    "status": "en_curso",
     "lat": -6.2088,
     "lng": 106.8456,
     "fuentes": [
       "https://voi.id/en/news/605685",
-      "https://globalincidenttracker.com/protests-today"
+      "https://globalincidenttracker.com/protests-today",
+      "https://service.bridgenote.asia/news/jakarta-human-rights-day-rallies-10-december-2026-vice-president-vote",
+      "https://literasihukum.com/en/news/human-rights-day-action-in-jakarta-crowd-stops-official-vehicles-and-posts-demand-banners",
+      "https://jawawa.id/newsitem/metro-jaya-police-deploy-personnel-to-secure-human-rights-day-demonstrations-from-monas-to-parliament-1796874735"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-huelga-universidades-sri-lanka",
@@ -228,7 +231,7 @@
       "https://www.divaina.lk/main-news/119806"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "intl-2026-12-10-protesta-docentes-shillong",
@@ -251,7 +254,149 @@
       "https://theshillongtimes.com/2026/12/10/jac-members-to-continue-protest-through-christmas/"
     ],
     "createdAt": "2026-12-10T04:24:44.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
+  },
+  {
+    "id": "intl-2026-12-10-protestas-hezbola-beirut",
+    "seccion": "protestas_int",
+    "pais": "Líbano",
+    "bandera": "🇱🇧",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "Beirut (Grand Serail, centro y accesos) y bloqueos en otras zonas del país, Líbano",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Simpatizantes de Hezbollah",
+      "Movimiento Amal (apoyo político reportado)"
+    ],
+    "motivo": "Décimo día consecutivo de protestas y cortes de rutas contra la decisión del gobierno de remitir al Consejo Judicial el caso de explosivos incautados vinculado a Hezbollah; manifestantes bloquearon accesos en Beirut y obligaron a postergar la reunión del gabinete.",
+    "status": "en_curso",
+    "lat": 33.8938,
+    "lng": 35.5018,
+    "fuentes": [
+      "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon",
+      "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut",
+      "https://assamtribune.com/international/lebanon-protests-continue-for-ninth-day-as-hezbollah-backs-rallies-1623773",
+      "https://www.arabnews.com/middle-east/can-lebanons-government-withstand-hezbollahs-escalating-street-protests-3015775"
+    ],
+    "createdAt": "2026-12-10T19:59:27.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
+  },
+  {
+    "id": "intl-2026-12-10-marcha-derechos-humanos-manila",
+    "seccion": "protestas_int",
+    "pais": "Filipinas",
+    "bandera": "🇵🇭",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "Marcha desde la Puerta España de la Universidad Santo Tomás hacia Mendiola, Manila, Filipinas",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Philippine Alliance of Human Rights Advocates (PAHRA)",
+      "Organizaciones de derechos humanos y grupos de la sociedad civil"
+    ],
+    "motivo": "Movilización por el Día Internacional de los Derechos Humanos para exigir rendición de cuentas por abusos y corrupción, justicia para víctimas y aprobación de la ley de protección a defensores de derechos humanos.",
+    "status": "en_curso",
+    "lat": 14.6091,
+    "lng": 120.9894,
+    "fuentes": [
+      "https://www.abs-cbn.com/news/nation/2026/12/10/rights-groups-demand-accountability-from-marcos-dutertes-1246"
+    ],
+    "createdAt": "2026-12-10T19:59:27.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
+  },
+  {
+    "id": "intl-2026-12-10-protesta-derechos-humanos-cebu",
+    "seccion": "protestas_int",
+    "pais": "Filipinas",
+    "bandera": "🇵🇭",
+    "hora": "09:00",
+    "fecha": "2026-12-10",
+    "lugar": "Fuente Osmeña y downtown Colon, Ciudad de Cebú, Filipinas",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Karapatan Central Visayas",
+      "BAYAN Central Visayas",
+      "Organizaciones progresistas"
+    ],
+    "motivo": "Protesta por el Día Internacional de los Derechos Humanos para exigir justicia por presuntas violaciones de derechos, desapariciones forzadas y hostigamiento a activistas.",
+    "status": "en_curso",
+    "lat": 10.3157,
+    "lng": 123.8854,
+    "fuentes": [
+      "https://cebudailynews.inquirer.net/792916/international-human-rights-day-cebu-groups-demand-justice-for-alleged-violations"
+    ],
+    "createdAt": "2026-12-10T19:59:27.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
+  },
+  {
+    "id": "intl-2026-12-10-protesta-derechos-humanos-papua",
+    "seccion": "protestas_int",
+    "pais": "Indonesia",
+    "bandera": "🇮🇩",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "Jayapura y Mimika, Papúa, Indonesia",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Estudiantes y residentes de Papúa"
+    ],
+    "motivo": "Protestas por el Día Internacional de los Derechos Humanos bajo la consigna \"Papúa, zona de emergencia por violaciones de derechos humanos\", exigiendo justicia por abusos pasados y retiro de presencia militar.",
+    "status": "en_curso",
+    "lat": -2.5337,
+    "lng": 140.7181,
+    "fuentes": [
+      "http://www.thejakartapost.com/indonesia/2026/12/10/papuans-protest-rights-abuses-under-tight-security-on-human-rights-day",
+      "http://www.thejakartapost.com/indonesia/2026/12/10/papuas-rights-crisis-takes-center-stage-on-human-rights-day"
+    ],
+    "createdAt": "2026-12-10T19:59:27.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
+  },
+  {
+    "id": "intl-2026-12-10-marcha-derechos-humanos-muzaffarabad",
+    "seccion": "protestas_int",
+    "pais": "Pakistán",
+    "bandera": "🇵🇰",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "Muzaffarabad, Azad Cachemira, Pakistán",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "All Parties Hurriyat Conference Azad Kashmir (APHC-AJK)",
+      "Jammu and Kashmir Liberation Cell (JKLC)"
+    ],
+    "motivo": "Marcha por el Día Internacional de los Derechos Humanos en solidaridad con Cachemira, denunciando violaciones de derechos y exigiendo el derecho a la autodeterminación.",
+    "status": "en_curso",
+    "lat": 34.37,
+    "lng": 73.4711,
+    "fuentes": [
+      "https://kmsnews.org/kms/2026/12/10/international-human-rights-day-aphc-ajk-jklc-organise-rally-in-muzaffarabad.html"
+    ],
+    "createdAt": "2026-12-10T19:59:27.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
+  },
+  {
+    "id": "intl-2026-12-10-protesta-derecha-jerusalen",
+    "seccion": "protestas_int",
+    "pais": "Israel",
+    "bandera": "🇮🇱",
+    "hora": "",
+    "fecha": "2026-12-10",
+    "lugar": "Exterior de la Knéset, Jerusalén, Israel",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Manifestantes de derecha israelí"
+    ],
+    "motivo": "Concentración contra la propuesta de gobierno de Gadi Eisenkot y su posible respaldo de partidos árabes, con llamados a impedir la formación de esa coalición.",
+    "status": "en_curso",
+    "lat": 31.7767,
+    "lng": 35.2057,
+    "fuentes": [
+      "https://www.euronews.com/video/2026/12/10/right-wing-protesters-rally-against-eisenkots-proposed-government",
+      "https://www.africanews.com/2026/12/10/right-wing-protesters-rally-against-eisenkots-proposed-government/"
+    ],
+    "createdAt": "2026-12-10T19:59:27.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "ar-2026-12-10-marcha-resistencia-46",
@@ -270,18 +415,19 @@
       "H.I.J.O.S. Capital Federal",
       "ATE"
     ],
-    "motivo": "46.ª Marcha de la Resistencia por el Día Internacional de los Derechos Humanos, bajo las consignas \"Hoy, como ayer, organizarse y luchar no son delito\", \"No a la Ley Antiterrorista\" y \"30.000 presentes: que digan dónde están\".",
-    "status": "convocada",
+    "motivo": "46.ª Marcha de la Resistencia por el Día Internacional de los Derechos Humanos, con ronda de las Madres a las 15:30 en la Pirámide de Mayo y acto central a las 19:30 en el marco de \"Derechos Humanos en Movimiento\", bajo las consignas \"Hoy, como ayer, organizarse y luchar no son delito\", \"No a la Ley Antiterrorista\" y \"30.000 presentes: que digan dónde están\".",
+    "status": "en_curso",
     "lat": -34.6083,
     "lng": -58.3712,
     "fuentes": [
       "https://www.anred.org/46-a-marcha-de-la-resistencia-organizarse-y-luchar-no-son-delito/",
       "https://redeco.com.ar/principal/78524-46-marcha-de-la-resistencia",
       "https://kaosenlared.net/buenos-aires-46-marcha-de-la-resistencia-jueves-10-de-diciembre/",
-      "https://www.tiempoar.com.ar/ta_article/la-lucha-por-la-memoria-y-la-figura-del-indio-solari-presentes-y-en-movimiento-en-la-plaza-de-mayo/"
+      "https://www.tiempoar.com.ar/ta_article/la-lucha-por-la-memoria-y-la-figura-del-indio-solari-presentes-y-en-movimiento-en-la-plaza-de-mayo/",
+      "https://fmlaboca.com.ar/derechos-humanos-plaza-mayo-10-diciembre-2026/"
     ],
     "createdAt": "2026-12-10T04:27:58.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "ar-2026-12-10-marcha-garrahan-salud",
@@ -300,17 +446,45 @@
       "GPS-Aerolíneas Argentinas",
       "Partido de los Trabajadores Socialistas (PTS) y espacios de izquierda"
     ],
-    "motivo": "Marcha de la Resistencia contra el vaciamiento, los despidos y las suspensiones en el Hospital Garrahan y en defensa de la salud pública, con reclamos de reapertura de paritarias y salario inicial de $3.300.000. Concentración frente al Ministerio de Salud y movilización hacia Plaza de Mayo en el Día Internacional de los Derechos Humanos.",
-    "status": "convocada",
+    "motivo": "Marcha de la Resistencia contra el vaciamiento, los despidos y las suspensiones en el Hospital Garrahan y en defensa de la salud pública, con reclamos de reapertura de paritarias y salario inicial de $3.300.000. Concentración a las 16:00 frente al Ministerio de Salud y movilización hacia Plaza de Mayo en el Día Internacional de los Derechos Humanos.",
+    "status": "en_curso",
     "lat": -34.6106,
     "lng": -58.382,
     "fuentes": [
       "https://www.perfil.com/politica/trabajadores-del-garrahan-hacen-una-marcha-de-la-resistencia-contra-ajuste-y-despidos-aNPB19y2892K",
       "https://www.izquierdadiario.es/Este-jueves-nos-volvemos-a-encontrar-en-la-Marcha-de-la-Resistencia",
-      "https://www.notaalpie.com.ar/2026/12/09/fesprosa-jornada-nacional/"
+      "https://www.notaalpie.com.ar/2026/12/09/fesprosa-jornada-nacional/",
+      "https://noticiasd.com/argentina/marcha-de-la-resistencia-a-que-hora-comienza-y-donde-sera-la-movilizacion-201347700",
+      "https://tramanacional.com/2026/12/10/trabajadores-garrahan-marcha-10-diciembre/",
+      "https://www.laizquierdadiario.com/Vivo-miles-se-encuentran-en-la-Marcha-de-la-Resistencia"
     ],
     "createdAt": "2026-12-10T04:27:58.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
+  },
+  {
+    "id": "ar-2026-12-10-paro-residentes-hospitales",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "14:30",
+    "fecha": "2026-12-10",
+    "lugar": "Hospital Garrahan (Combate de los Pozos y Brasil) hacia el Ministerio de Salud y Plaza de Mayo, Ciudad Autónoma de Buenos Aires",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Residentes de hospitales de la Ciudad de Buenos Aires y nacionales",
+      "ATE Hospital Garrahan",
+      "Hospital Garrahan"
+    ],
+    "motivo": "Paro de 24 horas sin cobertura de guardias y movilización de residentes de los hospitales de CABA y nacionales, que parte a las 14:30 desde el Hospital Garrahan y confluye con la columna del Garrahan hacia el Ministerio de Salud y Plaza de Mayo, en reclamo salarial y contra el ajuste en el sistema de salud.",
+    "status": "en_curso",
+    "lat": -34.6299,
+    "lng": -58.3978,
+    "fuentes": [
+      "https://politicaobrera.com/17296-la-masiva-movilizacion-conjunta-de-los-residentes-de-caba-y-nacion-dejo-un-mandato-seguir-luchando-hasta-ganar",
+      "https://gestionsindical.com/garrahan-renace-conflicto-los-despidos-suspensiones-marcha-velas-al-obelisco"
+    ],
+    "createdAt": "2026-12-10T20:02:38.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "ar-2026-12-10-jornada-lucha-cta-cordoba",
@@ -328,14 +502,15 @@
       "CTA Autónoma Regional Río Cuarto"
     ],
     "motivo": "Jornada Provincial de Lucha contra el ajuste, el hambre y el saqueo, con cortes de ruta, ollas populares y asambleas abiertas en coincidencia con el Día de los Derechos Humanos y los tres años de la actual gestión nacional. En Río Cuarto la concentración es en la Plaza Central bajo la consigna \"El hambre es un crimen\".",
-    "status": "convocada",
+    "status": "en_curso",
     "lat": -31.4201,
     "lng": -64.1888,
     "fuentes": [
-      "https://ctaa.org.ar/10d-jornada-de-lucha-provincial-de-la-cta-cordoba/"
+      "https://ctaa.org.ar/10d-jornada-de-lucha-provincial-de-la-cta-cordoba/",
+      "https://ctaa.org.ar/la-cta-autonoma-definio-su-agenda-de-acciones-para-el-cierre-del-ano"
     ],
     "createdAt": "2026-12-10T04:27:58.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
     "id": "ar-2026-12-10-marcha-violencia-institucional-salta",
@@ -352,57 +527,57 @@
       "Organizaciones sociales, de derechos humanos, de mujeres y LGBTIQ+"
     ],
     "motivo": "Marcha contra la violencia institucional y policial convocada por familiares de víctimas y organizaciones sociales y de derechos humanos en el Día Internacional de los Derechos Humanos.",
-    "status": "convocada",
+    "status": "en_curso",
     "lat": -24.7883,
     "lng": -65.4106,
     "fuentes": [
       "https://www.pagina12.com.ar/2026/12/10/la-red-contra-la-violencia-institucional-convoca-a-una-marcha-hoy/"
     ],
     "createdAt": "2026-12-10T04:27:58.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "updatedAt": "2026-12-10T20:10:31Z"
   },
   {
-    "id": "ar-2026-12-10-corte-autopista-la-plata",
+    "id": "ar-2026-12-10-marcha-resistencia-neuquen",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "",
+    "hora": "20:00",
     "fecha": "2026-12-10",
-    "lugar": "Subida de la Autopista Buenos Aires-La Plata, a la altura de Diagonal 74, La Plata, Buenos Aires",
-    "tipoAccion": "corte",
-    "organizaciones": [
-      "Organizaciones sociales y sindicales"
-    ],
-    "motivo": "Corte de la subida de la Autopista Buenos Aires-La Plata en rechazo a las políticas de ajuste, el recorte de las jubilaciones, la pérdida del poder adquisitivo y el desfinanciamiento de programas sociales.",
-    "status": "convocada",
-    "lat": -34.9215,
-    "lng": -57.9545,
-    "fuentes": [
-      "https://www.degremiales.com/Protesta-en-La-Plata-corte-en-la-subida-de-la-Autopista-por-los-ajustes-del-Gobierno-y-el-recorte-a-las-jubilaciones-4010"
-    ],
-    "createdAt": "2026-12-10T04:27:58.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
-  },
-  {
-    "id": "ar-2026-12-10-jornada-nacional-ctera",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-10",
-    "lugar": "Todo el país: movilizaciones, clases públicas, caravanas y radios abiertas en escuelas y plazas de distintas provincias",
+    "lugar": "Olascoaga y Vuelta de Obligado, monumento a la madre, Neuquén capital, Neuquén",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Confederación de Trabajadores de la Educación de la República Argentina (CTERA)"
+      "Grupo por la Memoria y compromiso con las Madres y los 30.000"
     ],
-    "motivo": "Jornada Nacional de Lucha en defensa de la educación pública y los derechos docentes, con reclamos de reapertura de la Paritaria Nacional Docente, restitución del FONID y sanción de una nueva Ley de Financiamiento Educativo.",
+    "motivo": "46.ª edición en Neuquén de la Marcha de la Resistencia, con marcha circular alrededor del monumento a la madre, repintado de las huellas de las Madres y presentación de artistas, bajo el lema \"Transformemos la indignación en organización y lucha\".",
     "status": "convocada",
-    "lat": -34.6037,
-    "lng": -58.3816,
+    "lat": -38.9516,
+    "lng": -68.0591,
     "fuentes": [
-      "https://www.degremiales.com/CTERA-realizo-una-Jornada-Nacional-de-Lucha-en-defensa-de-la-educacion-publica-y-los-derechos-docentes-3900"
+      "https://www.rionegro.com.ar/sociedad/la-marcha-de-la-resistencia-sera-el-jueves-en-neuquen"
     ],
-    "createdAt": "2026-12-10T04:27:58.000Z",
-    "updatedAt": "2026-12-10T04:31:06Z"
+    "createdAt": "2026-12-10T20:02:38.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
+  },
+  {
+    "id": "ar-2026-12-10-marcha-derechos-humanos-gualeguay",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "19:45",
+    "fecha": "2026-12-10",
+    "lugar": "Plaza Constitución, Gualeguay, Entre Ríos",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Asamblea Permanente por los Derechos Humanos (APDH) de Gualeguay"
+    ],
+    "motivo": "Marcha y concentración por el Día Internacional de los Derechos Humanos y los 43 años de la recuperación democrática, con lectura de un documento y homenaje a los militantes fallecidos este año.",
+    "status": "convocada",
+    "lat": -33.1444,
+    "lng": -59.3097,
+    "fuentes": [
+      "https://www.diariodebatepregon.com/locales/apdh-gualeguay-convoca-a-plaza-constitucion-por-el-dia-de-los-derechos-humanos"
+    ],
+    "createdAt": "2026-12-10T20:02:38.000Z",
+    "updatedAt": "2026-12-10T20:10:31Z"
   }
 ]
