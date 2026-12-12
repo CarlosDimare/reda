@@ -1,510 +1,296 @@
 [
   {
-    "id": "intl-2026-12-11-huelga-enfermeros-portugal",
-    "seccion": "protestas_int",
-    "pais": "Portugal",
-    "bandera": "🇵🇹",
-    "hora": "08:00",
-    "fecha": "2026-12-11",
-    "lugar": "Hospitales y centros de salud del Servicio Nacional de Salud (SNS) de todo el país, Portugal",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Sindicato de Enfermeros Portugueses (SEP)"
-    ],
-    "motivo": "Huelga nacional de enfermeros del SNS entre las 08:00 y las 24:00 para exigir aumentos salariales, el pago de retroactivos, la contratación de más profesionales y la valorización de la carrera de enfermería.",
-    "status": "en_curso",
-    "lat": 38.7223,
-    "lng": -9.1393,
-    "fuentes": [
-      "https://www.sep.org.pt/artigo/enfermeiros-portugal/pre-aviso-de-greve-para-11-de-dezembro/",
-      "https://www.rtp.pt/noticias/pais/enorme-carencia-enfermeiros-em-greve-por-aumento-de-salarios-e-mais-meios-humanos_n1784745",
-      "https://www.publico.pt/2026/12/11/sociedade/noticia/enfermeiros-greve-sextafeira-melhores-salarios-recursos-humanos-2197928",
-      "https://observador.pt/liveblogs/enfermeiros-estao-hoje-em-greve-para-exigir-o-aumento-de-salarios-e-a-contratacao-de-mais-profissionais/"
-    ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "intl-2026-12-11-huelga-docentes-madrid",
-    "seccion": "protestas_int",
-    "pais": "España",
-    "bandera": "🇪🇸",
-    "hora": "10:00",
-    "fecha": "2026-12-11",
-    "lugar": "Sede de CCOO y centros educativos públicos de la Comunidad de Madrid, España",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "CCOO",
-      "UGT",
-      "CGT",
-      "STEM",
-      "CNT",
-      "Solidaridad Obrera",
-      "Plataforma Marea Verde"
-    ],
-    "motivo": "Huelga indefinida de docentes de la educación pública no universitaria de Madrid, iniciada el 14 de octubre, con asamblea general el 11 de diciembre a las 10:00 y reclamos de reducción de horas lectivas y ratios, más recursos y aumento salarial.",
-    "status": "en_curso",
-    "lat": 40.4168,
-    "lng": -3.7038,
-    "fuentes": [
-      "https://madridinformacion.com/huelga-educativa-madrid-cortes-trafico-autobuses-manifestaciones/",
-      "https://www.lavanguardia.com/local/madrid/20261211/11705733/marea-verde-corta-gran-madrilena-defensa-ensenanza-publica.html",
-      "https://www.elconstitucional.es/en/communities/madrid/striking-teachers-block-madrid-gran-via-again-and-set-up-28-desks-to-demand-that-ayuso-sit-down-to-negotiate_12159_102.html"
-    ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "intl-2026-12-11-protesta-empleo-publico-roma",
+    "id": "intl-2026-12-12-marcha-cgil-cosenza",
     "seccion": "protestas_int",
     "pais": "Italia",
     "bandera": "🇮🇹",
-    "hora": "10:30",
-    "fecha": "2026-12-11",
-    "lugar": "Piazza Vidoni, frente al Ministerio de la Función Pública, Roma, Italia",
-    "tipoAccion": "concentracion",
+    "hora": "12:00",
+    "fecha": "2026-12-12",
+    "lugar": "Piazza Loreto hacia Piazza dei Bruzi, Cosenza, Italia",
+    "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Unione Sindacale di Base (USB)",
-      "Trabajadores del empleo público"
+      "CGIL",
+      "Maurizio Landini"
     ],
-    "motivo": "Manifestación del personal del empleo público convocada por USB contra los recortes en la administración pública, el bloqueo de contrataciones y el desvío de recursos hacia el gasto militar, en el marco de las movilizaciones previas a la marcha nacional del 12 de diciembre.",
-    "status": "en_curso",
-    "lat": 41.8966,
-    "lng": 12.4738,
-    "fuentes": [
-      "https://www.usb.it/leggi-notizia/l11-e-12-dicembre-anche-le-agenzie-fiscali-in-piazza-per-cambiare-davvero-0904.html",
-      "https://www.usb.it/leggi-notizia/12-dicembre-manifestazione-nazionale-contro-il-governo-meloni-1845.html",
-      "https://roma.corriere.it/notizie/cronaca/26_dicembre_11/roma-sabato-corteo-anti-governo-e-domenica-derby-antagonisti-controlli-web-e-ai-caselli-autostradali-b46c54b4-bfbd-4a1f-abad-419a666e8xlk.shtml"
-    ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "intl-2026-12-11-protesta-efet-atenas",
-    "seccion": "protestas_int",
-    "pais": "Grecia",
-    "bandera": "🇬🇷",
-    "hora": "12:30",
-    "fecha": "2026-12-11",
-    "lugar": "Ministerio de Desarrollo Rural y Alimentación, Acharnon 2, Atenas, Grecia",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Sindicato de Empleados Permanentes del EFET"
-    ],
-    "motivo": "Paro laboral de los empleados permanentes del EFET desde las 11:30 y concentración a las 12:30 frente al Ministerio de Desarrollo Rural y Alimentación para exigir más personal y financiación para la autoridad de seguridad alimentaria.",
+    "motivo": "Manifestación nacional de la CGIL \"Una e indivisibile: l'Italia riparte dal Mezzogiorno\" para reclamar aumento de salarios y pensiones, más inversión en sanidad y educación pública, empleo e infraestructura en el sur, y rechazo a la autonomía diferenciada y al gasto militar.",
     "status": "convocada",
-    "lat": 37.9926,
-    "lng": 23.7296,
+    "lat": 39.2983,
+    "lng": 16.2536,
     "fuentes": [
-      "https://crisismonitor.gr/en/2026/12/11/social-risk-monitor-efet-walkout-athens-southern-france-train-disruption/",
-      "https://athens247.gr/2026/12/11/efet-stasi-ergasias-11-dekemvriou-apergia-23-dekemvriou/",
-      "https://pamehellas.gr/syllogos-monimon-ypallilon-efet-kiryxi-stasi-ergasias-11-dekemvri"
+      "https://www.fisac-cgil.it/164221/litalia-riparte-dal-mezzogiorno-manifestazione-nazionale-del-12-dicembre-a-cosenza-diretta-streaming",
+      "https://demopin.app/today",
+      "https://strikewatchlive.com/strike-calendar/"
     ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:35:23.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   },
   {
-    "id": "intl-2026-12-11-protesta-charite-berlin",
+    "id": "intl-2026-12-12-marcha-roma-coste-vita",
+    "seccion": "protestas_int",
+    "pais": "Italia",
+    "bandera": "🇮🇹",
+    "hora": "14:00",
+    "fecha": "2026-12-12",
+    "lugar": "Piazza della Repubblica hacia Piazza San Giovanni, Roma, Italia",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Movimientos sociales",
+      "Colectivos estudiantiles",
+      "Sindicatos de base"
+    ],
+    "motivo": "Marcha en Roma contra el aumento del costo de vida, la maniobra financiera del gobierno y el gasto militar, con pedido de inversiones en sanidad, escuela y transporte público.",
+    "status": "convocada",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "fuentes": [
+      "https://www.rainews.it/articoli/2026/12/roma-sabato-di-protesta-corteo-contro-carovita-e-riarmo-509c817c-1d56-4313-ac2b-a5155029ec04.html",
+      "https://it.usembassy.gov/demonstration-alert-u-s-embassy-rome-italy-december-12th-2026/"
+    ],
+    "createdAt": "2026-12-12T03:35:23.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
+  },
+  {
+    "id": "intl-2026-12-12-protestas-vivienda-portugal",
+    "seccion": "protestas_int",
+    "pais": "Portugal",
+    "bandera": "🇵🇹",
+    "hora": "15:00",
+    "fecha": "2026-12-12",
+    "lugar": "18 ciudades de Portugal (Lisboa: Largo Camões hacia Largo José Saramago; Porto: Praça dos Leões)",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Casa para Viver",
+      "Porta a Porta",
+      "1.º Esquerdo",
+      "Vida Justa"
+    ],
+    "motivo": "Jornadas nacionales de protesta por el derecho a la vivienda en 18 localidades, exigiendo retirar la reforma de la ley de alquileres, regular rentas, frenar la especulación, ampliar vivienda pública y parar desalojos sin alternativa habitacional.",
+    "status": "convocada",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "fuentes": [
+      "https://tugadaily.com/en/real-estate/housing-protests-18-cities-saturday-12-december/"
+    ],
+    "createdAt": "2026-12-12T03:35:23.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
+  },
+  {
+    "id": "intl-2026-12-12-movilizacion-genz-alemania",
     "seccion": "protestas_int",
     "pais": "Alemania",
     "bandera": "🇩🇪",
-    "hora": "09:00",
-    "fecha": "2026-12-11",
-    "lugar": "Charité Campus Mitte, Virchowweg 6, Berlín, Alemania",
-    "tipoAccion": "concentracion",
+    "hora": "",
+    "fecha": "2026-12-12",
+    "lugar": "61 ciudades de Alemania (convocatoria nacional coordinada; incluye Berlín, Múnich, Hamburgo, Frankfurt y otras)",
+    "tipoAccion": "movilizacion",
     "organizaciones": [
-      "ver.di",
-      "Trabajadores de Charité"
+      "Gen Z regelt",
+      "Grupos locales de la iniciativa Gen Z"
     ],
-    "motivo": "Protesta de trabajadores de Charité frente a la reunión del consejo de supervisión contra el estancamiento de las negociaciones colectivas, exigiendo su reanudación y la preservación de las normas de alivio laboral.",
-    "status": "en_curso",
-    "lat": 52.5253,
-    "lng": 13.3786,
+    "motivo": "Protestas coordinadas en toda Alemania convocadas por Gen Z regelt contra recortes en educación y servicios sociales, aumento del costo de vida, rearmamiento/conscripción, vigilancia y falta de acción climática, con reclamo de inversión social y voz para la juventud.",
+    "status": "convocada",
+    "lat": 52.52,
+    "lng": 13.405,
     "fuentes": [
-      "https://www.verdi.de/bb/presse/pressemitteilungen/1112-charite-beschaeftigte-protestieren-aufsichtsratssitzung-verdi-fordert-wiederaufnahme",
-      "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/",
-      "https://demonstrations.org/de/events/65628--streikdemo-der-charit--besch-ftigten"
+      "https://genz-regelt.de/en/",
+      "https://www.sueddeutsche.de/politik/2-500-menshen-erwartet-gen-z-und-anti-afd-protest-demonstrationen-am-samstag-dpa.urn-newsml-dpa-com-20090101-261211-930-133626",
+      "https://demopin.app/today"
     ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:35:23.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   },
   {
-    "id": "intl-2026-12-11-huelga-lidl-valonia",
+    "id": "intl-2026-12-12-manifestacion-cnews-paris",
     "seccion": "protestas_int",
-    "pais": "Bélgica",
-    "bandera": "🇧🇪",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
+    "hora": "14:00",
+    "fecha": "2026-12-12",
+    "lugar": "Place Vauban / Les Invalides, París, Francia",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Inter-organisation CMort (Désarmer Bolloré y organizaciones aliadas)"
+    ],
+    "motivo": "Manifestación nacional en París para pedir a la Arcom el retiro de la frecuencia TNT de CNews y denunciar la concentración mediática del grupo Bolloré, en el marco de movilizaciones convocadas en varias ciudades.",
+    "status": "convocada",
+    "lat": 48.8566,
+    "lng": 2.3126,
+    "fuentes": [
+      "https://mavigilance.fr/jour/2026-12-12",
+      "https://radarmanif.fr/journee/12-decembre-2026",
+      "https://strikewatchlive.com/strike-calendar/"
+    ],
+    "createdAt": "2026-12-12T03:35:23.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
+  },
+  {
+    "id": "intl-2026-12-12-huelga-t2c-clermont-ferrand",
+    "seccion": "protestas_int",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
     "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "Una veintena de supermercados Lidl en Valonia y en Bruselas (Forest y Jette), Bélgica",
+    "fecha": "2026-12-12",
+    "lugar": "Red de transporte T2C, Clermont-Ferrand y metrópoli, Francia",
     "tipoAccion": "huelga",
     "organizaciones": [
-      "CNE Commerce",
-      "Trabajadores de Lidl"
+      "CGT T2C"
     ],
-    "motivo": "Cuarto día de huelga de trabajadores de Lidl contra la carga laboral y el proyecto de apertura dominical; una veintena de tiendas permanecen cerradas, principalmente en Valonia.",
+    "motivo": "Huelga de trabajadores del transporte T2C que afecta buses y tranvía en Clermont-Ferrand durante la jornada de aniversario del tranvía, en reclamo por condiciones laborales, negociaciones salariales y el modelo de gestión del servicio.",
     "status": "en_curso",
-    "lat": 50.5039,
-    "lng": 4.4699,
+    "lat": 45.7772,
+    "lng": 3.087,
     "fuentes": [
-      "https://www.sudinfo.be/id1238921/article/2026-12-11/greve-chez-lidl-une-vingtaine-de-magasins-restent-fermes-le-bras-de-fer-se",
-      "https://www.lavenir.net/actu/conso/2026/12/11/une-vingtaine-de-magasins-lidl-encore-fermes-ce-vendredi-en-raison-de-la-greve-essentiellement-en-wallonie-BY233YDX75G4HDHYV2G6K72UJQ/",
-      "https://www.lesoir.be/787901/article/2026-12-11/greve-chez-lidl-une-vingtaine-de-magasins-fermes"
+      "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/clermont-ferrand/transports-en-commun-greve-sur-le-reseau-t2c-a-clermont-ferrand-et-dans-la-metropole-ce-samedi-12-decembre-6582321",
+      "https://www.manifsendirect.fr/"
     ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:35:23.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   },
   {
-    "id": "intl-2026-12-11-protestas-hezbola-beirut",
+    "id": "intl-2026-12-12-mitin-ankara-disk-kesk",
     "seccion": "protestas_int",
-    "pais": "Líbano",
-    "bandera": "🇱🇧",
+    "pais": "Turquía",
+    "bandera": "🇹🇷",
     "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "Beirut (zona del Grand Serail, plaza Riad al-Solh y accesos viales), Líbano",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Simpatizantes de Hezbollah",
-      "Movimiento Amal (apoyo político reportado)"
-    ],
-    "motivo": "Protestas que entran en su décimo día contra la decisión del gobierno de remitir al Consejo Judicial el caso de explosivos vinculado a Hezbollah; manifestantes mantienen bloqueos de rutas y el ejército lanza bengalas en Beirut.",
-    "status": "en_curso",
-    "lat": 33.8959,
-    "lng": 35.5049,
-    "fuentes": [
-      "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226",
-      "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon",
-      "https://www.timesofisrael.com/hezbollah-supporters-riot-for-10th-straight-day-forcing-cabinet-to-push-off-session/",
-      "https://www.saidagate.com/article/%D8%AD%D8%B5%D8%A7%D8%B1-%D9%84%D9%84%D8%B3%D8%B1%D8%A7%D9%8A-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D9%88%D8%A5%D9%82%D9%81%D8%A7%D9%84-%D8%B4%D8%B1%D8%A7%D9%8A%D9%8A%D9%86-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%C2%AB%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87%C2%BB-13089"
-    ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "intl-2026-12-11-protesta-estudiantes-naga-kohima",
-    "seccion": "protestas_int",
-    "pais": "India",
-    "bandera": "🇮🇳",
-    "hora": "08:00",
-    "fecha": "2026-12-11",
-    "lugar": "Naga Solidarity Park y cruce de la Secretaría de la NLA, Kohima, Nagaland, India",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Naga Students' Federation (NSF)"
-    ],
-    "motivo": "Protesta de estudiantes contra la imposición obligatoria del himno revisado Vande Mataram en actos oficiales, coincidiendo con la sesión de invierno de la Asamblea Legislativa de Nagaland; exigen una resolución que respete las creencias religiosas del pueblo naga.",
-    "status": "en_curso",
-    "lat": 25.6751,
-    "lng": 94.1086,
-    "fuentes": [
-      "https://www.ptinews.com/detail/national/naga-students-federation-holds-protest-against-compulsory-imposition-of-vande-mataram/4344440",
-      "https://nenews.in/nagaland/naga-students-federation-renews-protest-against-compulsory-singing-of-vande-mataram-in-nagaland/74046/",
-      "https://nagalandpost.com/nsf-peaceful-protestagainst-vande-mataram/",
-      "https://aadtak.com/story/nagaland-vande-mataram-row-naga-students-federation-resumes-0a9aca6acafa"
-    ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "intl-2026-12-11-huelga-universidades-sri-lanka",
-    "seccion": "protestas_int",
-    "pais": "Sri Lanka",
-    "bandera": "🇱🇰",
-    "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "17 universidades estatales de Sri Lanka",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Comité Conjunto de Sindicatos Universitarios",
-      "Personal no académico de las universidades estatales"
-    ],
-    "motivo": "Segundo día de la huelga de dos días del personal no académico de las 17 universidades estatales contra los recortes salariales del presupuesto de 2025 y la falta de medidas de alivio en el presupuesto de 2027.",
-    "status": "en_curso",
-    "lat": 6.9271,
-    "lng": 79.8612,
-    "fuentes": [
-      "https://newsline.lk/university-staff-on-strike-for-a-second-day-to-wear-black-on-budget-vote-day/",
-      "https://srilankamirror.com/2026/12/10/news/university-tus-begin-2-day-strike-today",
-      "https://island.lk/iutuf-warns-of-tougher-trade-union-action/",
-      "https://www.wsws.org/en/articles/2026/12/11/rqrn-d11.html"
-    ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "intl-2026-12-11-protesta-sijes-toronto",
-    "seccion": "protestas_int",
-    "pais": "Canadá",
-    "bandera": "🇨🇦",
-    "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "Exterior del Rogers Centre, Toronto, Ontario, Canadá",
+    "fecha": "2026-12-12",
+    "lugar": "Ankara, Turquía",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Sikhs for Justice",
-      "World Sikh Organization of Canada",
-      "Sikh Federation Canada"
+      "DISK",
+      "KESK",
+      "TMMOB",
+      "TTB"
     ],
-    "motivo": "Protestas de la comunidad sij contra la visita del primer ministro indio Narendra Modi y el acuerdo comercial entre Canadá e India, en coincidencia con el mitin de Modi en el Rogers Centre; exigen rendición de cuentas por el asesinato de Hardeep Singh Nijjar.",
+    "motivo": "Mitin masivo en Ankara por justicia económica, derechos democráticos y un presupuesto público orientado a trabajadores y servicios, con reclamos por salarios, condiciones laborales y fiscalidad justa.",
     "status": "convocada",
-    "lat": 43.6414,
-    "lng": -79.3894,
+    "lat": 39.9334,
+    "lng": 32.8597,
     "fuentes": [
-      "https://www.dw.com/en/india-news-sikh-protests-mark-modis-visit-to-canada/live-80196014",
-      "https://www.cbc.ca/news/canada/toronto/modi-visit-peel-mixed-response-9.7456422",
-      "https://www.cbc.ca/news/canada/british-columbia/modi-canada-visit-reaction-9.7453675",
-      "https://apnews.com/article/canada-india-carney-modi-toronto-rally-trade-deal-c2466133c4b419d10a0b360b8fa4749d",
-      "https://www.theglobeandmail.com/canada/video-why-is-modis-visit-to-canada-sparking-protest/"
+      "https://etuc.org/en/event/democratic-turkey-justice-income-and-taxation-and-budget-people"
     ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:35:23.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   },
   {
-    "id": "intl-2026-12-11-protesta-anti-ice-tukwila",
-    "seccion": "protestas_int",
-    "pais": "Estados Unidos",
-    "bandera": "🇺🇸",
-    "hora": "09:00",
-    "fecha": "2026-12-11",
-    "lugar": "Sede del Departamento de Seguridad Nacional (DHS/ICE), 12500 Tukwila International Blvd, Tukwila, Washington, EE. UU.",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Southend Indivisible",
-      "West Seattle Indivisible"
-    ],
-    "motivo": "Protesta semanal pacífica contra las operaciones del ICE y las deportaciones, exigiendo el fin de las separaciones familiares y de la criminalización de las comunidades inmigrantes.",
-    "status": "convocada",
-    "lat": 47.4625,
-    "lng": -122.2884,
-    "fuentes": [
-      "https://www.westseattleindivisible.com/events-actions/protest-ice-terror-at-ice-headquarters-zxxjx-d9x75-7etkj-lem8m-s3kgn-ae5aa-ppx7a-yr22l-6d26y-j6tly-ad4jy-5brbb-c5zmn"
-    ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "intl-2026-12-11-protesta-reclutamiento-policial-turkana",
-    "seccion": "protestas_int",
-    "pais": "Kenia",
-    "bandera": "🇰🇪",
-    "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "Estación de policía de Lokichogio, condado de Turkana, Kenia",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Residentes de Lokichogio",
-      "Jóvenes locales"
-    ],
-    "motivo": "Protesta de residentes contra un proceso de reclutamiento policial que consideran injusto y favorable a candidatos de fuera de la zona; la confrontación obligó a revisar la lista y reasignar plazas a postulantes locales.",
-    "status": "en_curso",
-    "lat": 4.2041,
-    "lng": 34.3486,
-    "fuentes": [
-      "https://www.tnx.africa/national/article/2001564060/police-recruitment-protests-expose-job-desperation-claims-of-favouritism",
-      "https://www.theonlinekenyan.com/daily/2026-12-11"
-    ],
-    "createdAt": "2026-12-11T10:05:43.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "ar-2026-12-11-paro-nacional-fresu-congreso",
+    "id": "ar-2026-12-12-marcha-orgullo-pilar",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "10:00",
-    "fecha": "2026-12-11",
-    "lugar": "Salta y Avenida de Mayo hacia el Congreso de la Nación, Ciudad Autónoma de Buenos Aires",
+    "hora": "16:00",
+    "fecha": "2026-12-12",
+    "lugar": "Tanque de agua, Ruta 8 y Pedro Lagrave hacia la Plaza 12 de Octubre, Pilar, Buenos Aires",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "ATE",
-      "FreSU",
-      "Federación de Trabajadores Aceiteros (FTCIODyARA)",
-      "STVyARA",
-      "UOM",
-      "CTA Autónoma",
-      "La Cámpora"
+      "Asamblea Permanente LGBT+ de Pilar"
     ],
-    "motivo": "Paro nacional de la administración pública y movilización al Congreso convocada por el FreSU mientras el Senado debate la reforma laboral. La concentración central es a las 10:00 en Salta y Avenida de Mayo, desde donde las columnas avanzan al Parlamento. Reclaman salarios, paritarias y el rechazo a la reforma laboral.",
-    "status": "en_curso",
-    "lat": -34.6093,
-    "lng": -58.3867,
+    "motivo": "8ª Marcha del Orgullo de Pilar bajo la consigna \"Ante el odio, el orgullo y la bronca crecen\", con reclamos por igualdad, justicia y contra la violencia institucional; incluye una parada frente a la Fiscalía y un festival cultural en la plaza 12 de Octubre.",
+    "status": "convocada",
+    "lat": -34.4585,
+    "lng": -58.9142,
     "fuentes": [
-      "https://www.degremiales.com/ATE-inicio-el-paro-nacional-y-advirtio-que-la-Reforma-Laboral-pondra-en-riesgo-la-paz-social-4464",
-      "http://crececatamarca.com.ar/index.php/noticias-bloque-01/senado-trata-hoy-la-reforma-laboral-y-la-ley-penal-juvenil",
-      "https://www.degremiales.com/Aceiteros-paran-contra-la-Reforma-Laboral-y-desafian-a-la-CIARA-Podrian-generar-mas-empleo-si-reducen-la-jornada-4465",
-      "https://www.degremiales.com/Vialidad-Nacional-el-gremio-vial-marcho-al-Congreso-contra-la-Reforma-Laboral-y-por-la-reapertura-de-paritarias-4474"
+      "https://www.pilaradiario.com/informacion-general/con-un-festival-cultural-se-realizara-pilar-la-8va-marcha-del-orgullo-n5474040",
+      "https://pilardetodos.com.ar/secciones/noticias/sociedad/pilar-ya-le-puso-fecha-a-la-proxima-marcha-del-orgullo",
+      "https://argay.ar/marchas2026/"
     ],
-    "createdAt": "2026-12-11T10:10:44.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:39:20.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   },
   {
-    "id": "ar-2026-12-11-movilizacion-cgt-mar-del-plata",
+    "id": "ar-2026-12-12-marcha-orgullo-bariloche",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "09:30",
-    "fecha": "2026-12-11",
-    "lugar": "Plaza España, Catamarca y Chacabuco, Mar del Plata, Buenos Aires",
+    "hora": "14:00",
+    "fecha": "2026-12-12",
+    "lugar": "Plaza de los Pañuelos, Centro Cívico, hacia calle Independencia, San Carlos de Bariloche, Río Negro",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "CGT Regional Mar del Plata-Batán",
-      "CTA de los Trabajadores Regional Mar y Sierras",
-      "CTA Autónoma",
-      "UTHGRA Mar del Plata"
+      "Asamblea de Trolxs Antifascistas Furilofche (T.A.F.)"
     ],
-    "motivo": "Movilización de la CGT Regional Mar del Plata-Batán, las dos CTA y UTHGRA Mar del Plata durante la visita de Javier Milei y Sandra Pettovello, contra las políticas de ajuste y para exigir la homologación de los acuerdos salariales y la certificación de las autoridades del gremio gastronómico.",
+    "motivo": "14ª Marcha del Orgullo Antifascista bajo la consigna \"Furia antifascista. Territorios y cuerpos en lucha\", con feria, festival artístico y movilización por el centro; reclamos por derechos LGBT+, reparación histórica para personas trans mayores de 50 años y rechazo a los discursos de odio.",
     "status": "convocada",
-    "lat": -38.0055,
-    "lng": -57.5426,
+    "lat": -41.1335,
+    "lng": -71.3103,
     "fuentes": [
-      "https://mi8.com.ar/en-contra-de-todas-sus-politicas-de-ajuste-las-centrales-sindicales-se-movilizan-manana-por-la-visita-de-milei/",
-      "https://elretratodehoy.com.ar/2026/12/10/movilizacion-ante-la-presencia-de-javier-milei-y-sandra-pettovello-en-mar-del-plata/",
-      "https://lapostaldemardelplata.com/Milei-y-Pettovello-llegan-a-Mar-del-Plata-y-los-gastronomicos-salen-a-la-calle-12825",
-      "https://vive.click/javier-milei-llega-este-viernes-a-mar-del-plata-con-una-protesta-gastronomica/"
+      "https://infobariloche.com.ar/sociedad/bariloche/14a-marcha-del-orgullo-movilizacion-y-actividades-en-bariloche.html",
+      "https://www.bariloche2000.com/sociedad/14-marcha-del-orgullo-bariloche-se-prepara-para-una-jornada-de-cultura-protesta-y-comunidad-20261211-0013.html",
+      "https://www.elcordillerano.com.ar/noticias/2026/12/10/277917-bariloche-se-prepara-para-una-nueva-marcha-del-orgullo-con-una-jornada-de-lucha-musica-y-organizacion-colectiva",
+      "https://barilochenotecalles.com.ar/cortes-de-transito-bariloche-sabado-12-diciembre-marcha-del-orgullo-centro/"
     ],
-    "createdAt": "2026-12-11T10:10:44.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:39:20.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   },
   {
-    "id": "ar-2026-12-11-marcha-rosario-milei",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "17:30",
-    "fecha": "2026-12-11",
-    "lugar": "Plaza Sarmiento hacia la Bolsa de Comercio de Rosario, Rosario, Santa Fe",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "CATT",
-      "CTA Autónoma",
-      "Corriente Clasista y Combativa (CCC)",
-      "Marina Mercante",
-      "ATE Rosario",
-      "Organizaciones sociales y políticas"
-    ],
-    "motivo": "Marcha contra la visita de Javier Milei a Rosario durante el 142° aniversario de la Bolsa de Comercio; las organizaciones sindicales y sociales lo declararon 'persona no grata' y reclamaron por el empleo, los jubilados y la Marina Mercante.",
-    "status": "convocada",
-    "lat": -32.947,
-    "lng": -60.639,
-    "fuentes": [
-      "https://www.degremiales.com/Rosario-se-movilizo-contra-Milei-y-las-organizaciones-sindicales-lo-declararon-persona-no-grata-5212"
-    ],
-    "createdAt": "2026-12-11T10:10:44.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "ar-2026-12-11-corte-autopista-la-plata",
+    "id": "ar-2026-12-12-marcha-orgullo-moron",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "Subida de la Autopista Buenos Aires–La Plata, altura Diagonal 74, La Plata, Buenos Aires",
-    "tipoAccion": "corte",
-    "organizaciones": [
-      "Organizaciones sociales y sindicales"
-    ],
-    "motivo": "Corte en la subida de la Autopista Buenos Aires–La Plata a la altura de Diagonal 74 contra las políticas de ajuste, el recorte a las jubilaciones y el desfinanciamiento de programas sociales y de salud y educación.",
-    "status": "en_curso",
-    "lat": -34.918,
-    "lng": -57.95,
-    "fuentes": [
-      "https://www.degremiales.com/Protesta-en-La-Plata-corte-en-la-subida-de-la-Autopista-por-los-ajustes-del-Gobierno-y-el-recorte-a-las-jubilaciones-4010"
-    ],
-    "createdAt": "2026-12-11T10:10:44.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "ar-2026-12-11-marcha-adep-jujuy",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "19:00",
-    "fecha": "2026-12-11",
-    "lugar": "Casa Central de ADEP, calle Lamadrid 348, San Salvador de Jujuy, Jujuy",
+    "fecha": "2026-12-12",
+    "lugar": "Morón, Buenos Aires",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Hormiguero Docente",
-      "Docentes de base de ADEP"
+      "Comisión organizadora de la Marcha del Orgullo de Morón"
     ],
-    "motivo": "Marcha de docentes de base de ADEP al cumplirse dos años de acefalía en la conducción provincial; exigen normalización institucional, llamado a elecciones, salario igual a la canasta básica y un bono de fin de año de $2.000.000.",
+    "motivo": "5ª Marcha del Orgullo de Morón con ejes de defensa de derechos, rechazo al racismo y al fascismo y construcción de una alternativa democrática, orgullosa, antifascista y antirracista.",
     "status": "convocada",
-    "lat": -24.1858,
-    "lng": -65.2995,
+    "lat": -34.6534,
+    "lng": -58.6198,
     "fuentes": [
-      "https://eltribunodejujuy.com/nota/2026-12-10-0-0-0-convocan-a-una-marcha-por-dos-anos-de-acefalia-en-adep",
-      "https://www.jujuyalmomento.com/docentes/docentes-adep-exigen-bono-2-millones-y-marcharan-dos-anos-acefalia-n210993",
-      "https://palpalainforma.com/jujuy-adep-docentes-de-base-bono-2-millones-marcha-acefalia-seom-municipales-bono-sin-cuotas/",
-      "https://24sietenoticias.com/docentes-marcharan-por-la-normalizacion-de-adep/"
+      "https://larealidadoeste.com/nota/moron-confirma-su-marcha-del-orgullo-para-el-12-de-diciembre",
+      "https://laciudadweb.com.ar/hay-fecha-la-marcha-del-orgullo-de-moron-definio-cuando-sera-su-nueva-edicion-2/",
+      "https://argay.ar/marchas2026/"
     ],
-    "createdAt": "2026-12-11T10:10:44.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:39:20.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   },
   {
-    "id": "ar-2026-12-11-paro-adosac-santa-cruz",
+    "id": "ar-2026-12-12-abrazo-predio-ex-osn-beccar",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "Escuelas públicas de toda la provincia de Santa Cruz",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Asociación Docentes de Santa Cruz (ADOSAC)"
-    ],
-    "motivo": "Paro de 24 horas de ADOSAC en todas las escuelas de Santa Cruz y no inicio del ciclo lectivo 2027, con reclamo de paritaria salarial urgente, cláusula gatillo, devolución de descuentos y cese de la criminalización de la protesta.",
-    "status": "en_curso",
-    "lat": -51.6226,
-    "lng": -69.2181,
-    "fuentes": [
-      "https://www.opisantacruz.com.ar/2026/12/11/escuelas-de-santa-cruz-sin-clases-este-viernes-y-en-alerta-por-el-ciclo-2027/"
-    ],
-    "createdAt": "2026-12-11T10:10:44.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
-  },
-  {
-    "id": "ar-2026-12-11-acampe-lacteos-veronica-lehmann",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "Planta de Lácteos Verónica, Lehmann, departamento Castellanos, Santa Fe",
+    "hora": "12:00",
+    "fecha": "2026-12-12",
+    "lugar": "Avenida Centenario y Tomkinson, ex predio de Obras Sanitarias de la Nación, Beccar, San Isidro, Buenos Aires",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Asociación de Trabajadores de la Industria Lechera de la República Argentina (ATILRA)",
-      "Trabajadores de Lácteos Verónica"
+      "Asamblea Barrial de Beccar"
     ],
-    "motivo": "Acampe de trabajadores de la planta de Lácteos Verónica en Lehmann para exigir la reapertura de la fábrica, el pago de salarios atrasados y la continuidad de los más de 120 puestos de trabajo.",
-    "status": "en_curso",
-    "lat": -31.1167,
-    "lng": -61.45,
+    "motivo": "Abrazo simbólico al ex predio de Obras Sanitarias de la Nación para reclamar que las casi 20 hectáreas sean recuperadas por el Estado y convertidas en un parque público, frente al riesgo de un acuerdo que habilite un desarrollo inmobiliario.",
+    "status": "convocada",
+    "lat": -34.4664,
+    "lng": -58.5089,
     "fuentes": [
-      "https://www.degremiales.com/Trabajadores-de-Lacteos-Veronica-acampan-frente-a-la-planta-de-Lehmann-y-reclaman-la-reactivacion-de-la-produccion-4553"
+      "https://www.infoban.com.ar/10/12/2026/vecinos-de-beccar-convocan-a-un-abrazo-al-predio-de-la-ex-osn/",
+      "https://www.diariolonuestro.com.ar/single-post/abrazo-al-predio-de-la-ex-osn-de-b%C3%A9ccar",
+      "https://eldiarionorte.com.ar/nota/21889/abrazo-al-ex-predio-de-obras-sanitarias-vecinos-de-beccar-piden-que-sea-un-parque-publico/",
+      "https://www.redaccionnorte.com.ar/san-isidro-vecinos-reclaman-un-parque-publico-en-el-ex-predio-de-obras-sanitarias-y-esperan-definiciones-de-ramon-lanus/"
     ],
-    "createdAt": "2026-12-11T10:10:44.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:39:20.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   },
   {
-    "id": "ar-2026-12-11-protesta-laboratorios-richmond",
+    "id": "ar-2026-12-12-festival-estacion-hipolito-yrigoyen-barracas",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-11",
-    "lugar": "Edificio Fortabat, calle Bouchard al 600, Puerto Madero, Ciudad Autónoma de Buenos Aires",
+    "hora": "14:00",
+    "fecha": "2026-12-12",
+    "lugar": "Pasaje Juan Darquier entre Osvaldo Cruz y Villarino, Barracas, Ciudad Autónoma de Buenos Aires",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Asociación de Agentes de Propaganda Médica (AAPM)",
-      "CTA Provincia de Buenos Aires"
+      "Vecinos Unidos por la Recuperación de Nuestra Estación Hipólito Yrigoyen"
     ],
-    "motivo": "Movilización frente al Edificio Fortabat de Puerto Madero convocada por AAPM para exigir el cese de despidos en Laboratorios Richmond y la reincorporación de los trabajadores desvinculados.",
-    "status": "en_curso",
-    "lat": -34.607,
-    "lng": -58.369,
+    "motivo": "Festival comunitario al cumplirse tres años del cierre de la estación Hipólito Yrigoyen de la línea Roca, para exigir su reapertura y visibilizar reclamos por transporte, educación, espacios públicos e identidad barrial.",
+    "status": "convocada",
+    "lat": -34.6356,
+    "lng": -58.376,
     "fuentes": [
-      "https://www.degremiales.com/El-gremio-de-salud-exige-el-cese-de-despidos-en-Laboratorios-Richmond-2992"
+      "https://www.notaalpie.com.ar/2026/12/11/estacion-hipolito-yrigoyen/",
+      "https://adnpopulares.com/2026/11/07/barracas-reclama-la-reapertura-de-la-estacion-hipolito-yrigoyen/",
+      "https://www.alertastransito.com/p/pronostico-de-piquetes.html"
     ],
-    "createdAt": "2026-12-11T10:10:44.000Z",
-    "updatedAt": "2026-12-11T10:16:18Z"
+    "createdAt": "2026-12-12T03:39:20.000Z",
+    "updatedAt": "2026-12-12T03:43:52Z"
   }
 ]
