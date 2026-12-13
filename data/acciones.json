@@ -1,451 +1,301 @@
 [
   {
-    "id": "intl-2026-12-12-marcha-cgil-cosenza",
+    "id": "intl-2026-12-13-macromanifestacion-madrid-servicios-publicos",
     "seccion": "protestas_int",
-    "pais": "Italia",
-    "bandera": "🇮🇹",
+    "pais": "España",
+    "bandera": "🇪🇸",
     "hora": "12:00",
-    "fecha": "2026-12-12",
-    "lugar": "Piazza Loreto hacia Piazza dei Bruzi, Cosenza, Italia",
+    "fecha": "2026-12-13",
+    "lugar": "Estación de Atocha hacia Plaza de España, Madrid, España (el bloque de sanidad parte a las 11:30 desde la puerta del Jardín Botánico)",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "CGIL",
-      "Maurizio Landini"
+      "Comité de extensión de la huelga educativa",
+      "CCOO",
+      "CGT",
+      "CNT",
+      "UGT",
+      "STEM",
+      "Solidaridad Obrera",
+      "Asamblea Marea Verde",
+      "MATS"
     ],
-    "motivo": "Manifestación nacional de la CGIL \"Una e indivisibile: l'Italia riparte dal Mezzogiorno\" para reclamar aumento de salarios y pensiones, más inversión en sanidad y educación pública, empleo e infraestructura en el sur, y rechazo a la autonomía diferenciada y al gasto militar.",
-    "status": "en_curso",
-    "lat": 39.2983,
-    "lng": 16.2536,
+    "motivo": "Macromanifestación bajo la consigna \"Por los servicios públicos y el derecho a la huelga\" contra los recortes y las privatizaciones en educación, sanidad, residencias, transporte y vivienda, en continuidad con la huelga educativa indefinida en la Comunidad de Madrid.",
+    "status": "convocada",
+    "lat": 40.4066,
+    "lng": -3.6906,
     "fuentes": [
-      "https://www.fisac-cgil.it/164221/litalia-riparte-dal-mezzogiorno-manifestazione-nazionale-del-12-dicembre-a-cosenza-diretta-streaming",
-      "https://www.rainews.it/tgr/calabria/articoli/2026/12/cosenza-la-cgil-in-piazza-per-il-mezzogiorno-landini-basta-spopolamento-e-lavoro-povero-8f7ce8f6-5f4b-4ce8-9f95-8d0d8b9f8f8a.html",
-      "https://demopin.app/today"
+      "https://www.publico.es/sociedad/nueva-manifestacion-servicios-publicos-madrid-horario-recorrido-reivindicaciones.html",
+      "https://www.elplural.com/autonomias/madrid/mas-80-organizaciones-sindicatos-lanzan-domingo-tomar-calles-madrid-macromanifestacion_806903102",
+      "https://mats-sanidad.com/2026/12/11/manifestacion-13-diciembre-por-los-servicios-publicos-y-el-derecho-a-la-huelga-3/",
+      "https://www.cnt.es/noticias/el-13-de-diciembre-todas-a-la-calle/"
     ],
-    "createdAt": "2026-12-12T03:35:23.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
+    "createdAt": "2026-12-13T08:04:20.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
   },
   {
-    "id": "intl-2026-12-12-marcha-roma-coste-vita",
+    "id": "intl-2026-12-13-marcha-justice-jacky-londres",
     "seccion": "protestas_int",
-    "pais": "Italia",
-    "bandera": "🇮🇹",
-    "hora": "14:00",
-    "fecha": "2026-12-12",
-    "lugar": "Piazza della Repubblica hacia Piazza San Giovanni, Roma, Italia",
+    "pais": "Reino Unido",
+    "bandera": "🇬🇧",
+    "hora": "13:30",
+    "fecha": "2026-12-13",
+    "lugar": "Embajada de Estados Unidos, 33 Nine Elms Lane, hacia Richmond Terrace, Whitehall, Londres, Reino Unido",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Movimientos sociales",
-      "Colectivos estudiantiles",
-      "Sindicatos de base"
+      "Justice for Jacky London",
+      "London for Jacky"
     ],
-    "motivo": "Marcha en Roma contra el aumento del costo de vida, la maniobra financiera del gobierno y el gasto militar, con pedido de inversiones en sanidad, escuela y transporte público.",
-    "status": "en_curso",
-    "lat": 41.9028,
-    "lng": 12.4964,
+    "motivo": "Marcha y vigilia en memoria de Jacky Liang, inmigrante chino asesinado en el metro de Nueva York, contra el odio y la violencia antiasiática y para pedir seguridad, dignidad e igualdad para las comunidades asiáticas.",
+    "status": "convocada",
+    "lat": 51.4832,
+    "lng": -0.129,
     "fuentes": [
-      "https://www.rainews.it/articoli/2026/12/roma-sabato-di-protesta-corteo-contro-carovita-e-riarmo-509c817c-1d56-4313-ac2b-a5155029ec04.html",
-      "https://it.usembassy.gov/demonstration-alert-u-s-embassy-rome-italy-december-12th-2026/",
-      "https://protesttracker.online/p/rome-anti-cost-living-march-dec-2026"
+      "https://uk.usembassy.gov/demonstration-alert-planned-demonstrations-in-london-december-13-2026/",
+      "https://www.eventbrite.co.uk/e/justice-for-jacky-london-memorial-march-stop-asian-hate-tickets-2006254041846",
+      "https://www.dotspaceart.co.uk/jfj"
     ],
-    "createdAt": "2026-12-12T03:35:23.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
+    "createdAt": "2026-12-13T08:04:20.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
   },
   {
-    "id": "intl-2026-12-12-protestas-vivienda-portugal",
+    "id": "intl-2026-12-13-vigilia-justice-jacky-manchester",
     "seccion": "protestas_int",
-    "pais": "Portugal",
-    "bandera": "🇵🇹",
-    "hora": "15:00",
-    "fecha": "2026-12-12",
-    "lugar": "18 ciudades de Portugal (Lisboa: Largo Camões hacia Largo José Saramago; Porto: Praça dos Leões)",
-    "tipoAccion": "movilizacion",
+    "pais": "Reino Unido",
+    "bandera": "🇬🇧",
+    "hora": "13:00",
+    "fecha": "2026-12-13",
+    "lugar": "St Peter's Square, frente a la Biblioteca Central, Manchester, Reino Unido",
+    "tipoAccion": "concentracion",
     "organizaciones": [
-      "Casa para Viver",
-      "Porta a Porta",
-      "1.º Esquerdo",
-      "Vida Justa"
+      "Organizadores locales de Manchester"
     ],
-    "motivo": "Jornadas nacionales de protesta por el derecho a la vivienda en 18 localidades, exigiendo retirar la reforma de la ley de alquileres, regular rentas, frenar la especulación, ampliar vivienda pública y parar desalojos sin alternativa habitacional.",
-    "status": "en_curso",
-    "lat": 38.7223,
-    "lng": -9.1393,
+    "motivo": "Concentración pacífica y vigilia en memoria de Jacky Liang, con dos minutos de silencio, para reclamar seguridad comunitaria y rechazar la violencia y el odio antiasiático.",
+    "status": "convocada",
+    "lat": 53.4778,
+    "lng": -2.2453,
     "fuentes": [
-      "https://tugadaily.com/en/real-estate/housing-protests-18-cities-saturday-12-december/",
-      "https://www.theportugalnews.com/news/2026-12-12/housing-protests-across-portugal/936420"
+      "https://livinintheuk.com/archives/19210/jacky-liang-london-manchester-memorials/",
+      "https://chineselivesmatter.life/events/"
     ],
-    "createdAt": "2026-12-12T03:35:23.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
+    "createdAt": "2026-12-13T08:04:20.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
   },
   {
-    "id": "intl-2026-12-12-movilizacion-genz-alemania",
-    "seccion": "protestas_int",
-    "pais": "Alemania",
-    "bandera": "🇩🇪",
-    "hora": "",
-    "fecha": "2026-12-12",
-    "lugar": "61 ciudades de Alemania (convocatoria nacional coordinada; incluye Berlín, Múnich, Hamburgo, Frankfurt y otras)",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Gen Z regelt",
-      "Grupos locales de la iniciativa Gen Z"
-    ],
-    "motivo": "Protestas coordinadas en toda Alemania convocadas por Gen Z regelt contra recortes en educación y servicios sociales, aumento del costo de vida, rearmamiento/conscripción, vigilancia y falta de acción climática, con reclamo de inversión social y voz para la juventud.",
-    "status": "en_curso",
-    "lat": 52.52,
-    "lng": 13.405,
-    "fuentes": [
-      "https://genz-regelt.de/en/",
-      "https://www.sueddeutsche.de/politik/2-500-menshen-erwartet-gen-z-und-anti-afd-protest-demonstrationen-am-samstag-dpa.urn-newsml-dpa-com-20090101-261211-930-133626",
-      "https://demopin.app/today"
-    ],
-    "createdAt": "2026-12-12T03:35:23.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "intl-2026-12-12-manifestacion-cnews-paris",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "14:00",
-    "fecha": "2026-12-12",
-    "lugar": "Place Vauban / Les Invalides, París, Francia",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Inter-organisation CMort (Désarmer Bolloré y organizaciones aliadas)"
-    ],
-    "motivo": "Manifestación nacional en París para pedir a la Arcom el retiro de la frecuencia TNT de CNews y denunciar la concentración mediática del grupo Bolloré, en el marco de movilizaciones convocadas en varias ciudades.",
-    "status": "en_curso",
-    "lat": 48.8566,
-    "lng": 2.3126,
-    "fuentes": [
-      "https://mavigilance.fr/jour/2026-12-12",
-      "https://radarmanif.fr/journee/12-decembre-2026",
-      "https://www.manifsendirect.fr/"
-    ],
-    "createdAt": "2026-12-12T03:35:23.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "intl-2026-12-12-huelga-t2c-clermont-ferrand",
+    "id": "intl-2026-12-13-huelga-transilien-lineas-l-j-paris",
     "seccion": "protestas_int",
     "pais": "Francia",
     "bandera": "🇫🇷",
     "hora": "",
-    "fecha": "2026-12-12",
-    "lugar": "Red de transporte T2C, Clermont-Ferrand y metrópoli, Francia",
+    "fecha": "2026-12-13",
+    "lugar": "Líneas L y J del Transilien, Île-de-France, con asamblea de huelguistas en la estación Saint-Lazare, París, Francia",
     "tipoAccion": "huelga",
     "organizaciones": [
-      "CGT T2C"
+      "SUD-Rail",
+      "CGT Cheminots",
+      "UNSA Ferroviaire",
+      "CFDT Cheminots",
+      "FO Cheminots"
     ],
-    "motivo": "Huelga de trabajadores del transporte T2C que afecta buses y tranvía en Clermont-Ferrand durante la jornada de aniversario del tranvía, en reclamo por condiciones laborales, negociaciones salariales y el modelo de gestión del servicio.",
+    "motivo": "Huelga por tiempo indeterminado contra el traspaso de la línea L a la filial de derecho privado SVCO y la apertura a la competencia, en defensa de garantías salariales, condiciones laborales, plantillas y servicio a los usuarios.",
     "status": "en_curso",
-    "lat": 45.7772,
-    "lng": 3.087,
+    "lat": 48.8763,
+    "lng": 2.3253,
     "fuentes": [
-      "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/clermont-ferrand/transports-en-commun-greve-sur-le-reseau-t2c-a-clermont-ferrand-et-dans-la-metropole-ce-samedi-12-decembre-6582321",
-      "https://www.manifsendirect.fr/",
-      "https://mavigilance.fr/jour/2026-12-12"
+      "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/greve-sncf-trafic-fortement-perturbe-sur-les-lignes-l-et-j-ce-dimanche-a-quoi-faut-il-s-attendre-3465254.html",
+      "https://www.lefigaro.fr/conjoncture/ile-de-france-une-greve-prevue-sur-la-ligne-l-du-transilien-va-fortement-perturber-le-trafic-dimanche-et-lundi-20261211",
+      "https://malignej.transilien.com/2026/12/11/preavis-dun-mouvement-social-susceptible-de-perturber-le-trafic/"
     ],
-    "createdAt": "2026-12-12T03:35:23.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
+    "createdAt": "2026-12-13T08:04:20.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
   },
   {
-    "id": "intl-2026-12-12-mitin-ankara-disk-kesk",
+    "id": "intl-2026-12-13-stop-asian-hate-berlin",
     "seccion": "protestas_int",
-    "pais": "Turquía",
-    "bandera": "🇹🇷",
+    "pais": "Alemania",
+    "bandera": "🇩🇪",
     "hora": "12:00",
-    "fecha": "2026-12-12",
-    "lugar": "Tandoğan Meydanı, Ankara, Turquía",
+    "fecha": "2026-12-13",
+    "lugar": "Embajada de Estados Unidos, Pariser Platz 2, Mitte, Berlín, Alemania",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "DISK",
-      "KESK",
-      "TMMOB",
-      "TTB"
+      "Demo Ticker Berlin Kollektiv",
+      "pilipata.berlin"
     ],
-    "motivo": "Mitin masivo en Ankara por justicia económica, derechos democráticos y un presupuesto público orientado a trabajadores y servicios, con reclamos por salarios, condiciones laborales y fiscalidad justa.",
-    "status": "en_curso",
-    "lat": 39.9334,
-    "lng": 32.8597,
+    "motivo": "Concentración Stop Asian Hate en solidaridad con Jacky Liang y otras víctimas de racismo antiasiático y violencia de género, contra la discriminación, la explotación migrante y en favor de redes comunitarias de apoyo.",
+    "status": "convocada",
+    "lat": 52.5163,
+    "lng": 13.378,
     "fuentes": [
-      "https://etuc.org/en/event/democratic-turkey-justice-income-and-taxation-and-budget-people",
-      "https://www.findaprotest.info/event/ankara/evt-blk-2690f53b2303a056"
+      "https://www.findaprotest.info/event/berlin/evt-blk-f83c6f23ba7e5ad8",
+      "https://noky.io/en/berlin/weekend/demos/"
     ],
-    "createdAt": "2026-12-12T03:35:23.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
+    "createdAt": "2026-12-13T08:04:20.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
   },
   {
-    "id": "ar-2026-12-12-marcha-orgullo-pilar",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "16:00",
-    "fecha": "2026-12-12",
-    "lugar": "Tanque de agua, Ruta 8 y Pedro Lagrave hacia la Plaza 12 de Octubre, Pilar, Buenos Aires",
+    "id": "intl-2026-12-13-marcha-rigaer94-berlin",
+    "seccion": "protestas_int",
+    "pais": "Alemania",
+    "bandera": "🇩🇪",
+    "hora": "13:00",
+    "fecha": "2026-12-13",
+    "lugar": "Boxhagener Platz hacia Rigaer Straße, Friedrichshain, Berlín, Alemania",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Asamblea Permanente LGBT+ de Pilar"
+      "Iniciativa Rigaer 94",
+      "Vecinos de Friedrichshain"
     ],
-    "motivo": "8ª Marcha del Orgullo de Pilar bajo la consigna \"Ante el odio, el orgullo y la bronca crecen\", con reclamos por igualdad, justicia y contra la violencia institucional; incluye una parada frente a la Fiscalía y un festival cultural en la plaza 12 de Octubre.",
-    "status": "en_curso",
-    "lat": -34.4585,
-    "lng": -58.9142,
-    "fuentes": [
-      "https://www.pilaradiario.com/informacion-general/con-un-festival-cultural-se-realizara-pilar-la-8va-marcha-del-orgullo-n5474040",
-      "https://pilardetodos.com.ar/secciones/noticias/sociedad/pilar-ya-le-puso-fecha-a-la-proxima-marcha-del-orgullo",
-      "https://argay.ar/marchas2026/",
-      "https://www.fmplazapilar.com.ar/931-con-un-festival-cultural-se-realizara-en-pilar-la-8va-marcha-del-orgullo"
-    ],
-    "createdAt": "2026-12-12T03:39:20.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "ar-2026-12-12-marcha-orgullo-bariloche",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "14:00",
-    "fecha": "2026-12-12",
-    "lugar": "Plaza de los Pañuelos, Centro Cívico, hacia calle Independencia, San Carlos de Bariloche, Río Negro",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Asamblea de Trolxs Antifascistas Furilofche (T.A.F.)"
-    ],
-    "motivo": "14ª Marcha del Orgullo Antifascista bajo la consigna \"Furia antifascista. Territorios y cuerpos en lucha\", con feria, festival artístico y movilización por el centro; reclamos por derechos LGBT+, reparación histórica para personas trans mayores de 50 años y rechazo a los discursos de odio.",
+    "motivo": "Marcha vecinal contra el desalojo previsto de Rigaer Straße 94 y contra la expulsión y el encarecimiento de viviendas en el barrio, en defensa de la vivienda asequible y los proyectos de vivienda comunitaria.",
     "status": "convocada",
-    "lat": -41.1335,
-    "lng": -71.3103,
+    "lat": 52.5107,
+    "lng": 13.459,
     "fuentes": [
-      "https://infobariloche.com.ar/sociedad/bariloche/14a-marcha-del-orgullo-movilizacion-y-actividades-en-bariloche.html",
-      "https://www.bariloche2000.com/sociedad/14-marcha-del-orgullo-bariloche-se-prepara-para-una-jornada-de-cultura-protesta-y-comunidad-20261211-0013.html",
-      "https://www.elcordillerano.com.ar/noticias/2026/12/10/277917-bariloche-se-prepara-para-una-nueva-marcha-del-orgullo-con-una-jornada-de-lucha-musica-y-organizacion-colectiva",
-      "https://barilochenotecalles.com.ar/cortes-de-transito-bariloche-sabado-12-diciembre-marcha-del-orgullo-centro/",
-      "https://www.noticiasdebariloche.com.ar/marcha-del-orgullo-habra-cortes-de-transito-durante-gran-parte-del-sabado-en-el-centro/"
+      "https://demopin.app/event/21193",
+      "https://demo-ticker-berlin.org/?tribe_events=keine-raeumung-in-unserem-kiez"
     ],
-    "createdAt": "2026-12-12T03:39:20.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
+    "createdAt": "2026-12-13T08:04:20.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
   },
   {
-    "id": "ar-2026-12-12-marcha-orgullo-moron",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "",
-    "fecha": "2026-12-12",
-    "lugar": "Morón, Buenos Aires",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Comisión organizadora de la Marcha del Orgullo de Morón"
-    ],
-    "motivo": "5ª Marcha del Orgullo de Morón con ejes de defensa de derechos, rechazo al racismo y al fascismo y construcción de una alternativa democrática, orgullosa, antifascista y antirracista.",
-    "status": "convocada",
-    "lat": -34.6534,
-    "lng": -58.6198,
-    "fuentes": [
-      "https://larealidadoeste.com/nota/moron-confirma-su-marcha-del-orgullo-para-el-12-de-diciembre",
-      "https://laciudadweb.com.ar/hay-fecha-la-marcha-del-orgullo-de-moron-definio-cuando-sera-su-nueva-edicion-2/",
-      "https://argay.ar/marchas2026/"
-    ],
-    "createdAt": "2026-12-12T03:39:20.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "ar-2026-12-12-abrazo-predio-ex-osn-beccar",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "12:00",
-    "fecha": "2026-12-12",
-    "lugar": "Avenida Centenario y Tomkinson, ex predio de Obras Sanitarias de la Nación, Beccar, San Isidro, Buenos Aires",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Asamblea Barrial de Beccar"
-    ],
-    "motivo": "Abrazo simbólico al ex predio de Obras Sanitarias de la Nación para reclamar que las casi 20 hectáreas sean recuperadas por el Estado y convertidas en un parque público, frente al riesgo de un acuerdo que habilite un desarrollo inmobiliario.",
-    "status": "convocada",
-    "lat": -34.4664,
-    "lng": -58.5089,
-    "fuentes": [
-      "https://www.infoban.com.ar/10/12/2026/vecinos-de-beccar-convocan-a-un-abrazo-al-predio-de-la-ex-osn/",
-      "https://www.diariolonuestro.com.ar/single-post/abrazo-al-predio-de-la-ex-osn-de-b%C3%A9ccar",
-      "https://eldiarionorte.com.ar/nota/21889/abrazo-al-ex-predio-de-obras-sanitarias-vecinos-de-beccar-piden-que-sea-un-parque-publico/",
-      "https://www.redaccionnorte.com.ar/san-isidro-vecinos-reclaman-un-parque-publico-en-el-ex-predio-de-obras-sanitarias-y-esperan-definiciones-de-ramon-lanus/"
-    ],
-    "createdAt": "2026-12-12T03:39:20.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "ar-2026-12-12-festival-estacion-hipolito-yrigoyen-barracas",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "14:00",
-    "fecha": "2026-12-12",
-    "lugar": "Pasaje Juan Darquier entre Osvaldo Cruz y Villarino, Barracas, Ciudad Autónoma de Buenos Aires",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Vecinos Unidos por la Recuperación de Nuestra Estación Hipólito Yrigoyen"
-    ],
-    "motivo": "Festival comunitario al cumplirse tres años del cierre de la estación Hipólito Yrigoyen de la línea Roca, para exigir su reapertura y visibilizar reclamos por transporte, educación, espacios públicos e identidad barrial.",
-    "status": "en_curso",
-    "lat": -34.6356,
-    "lng": -58.376,
-    "fuentes": [
-      "https://www.notaalpie.com.ar/2026/12/11/estacion-hipolito-yrigoyen/",
-      "https://adnpopulares.com/2026/11/07/barracas-reclama-la-reapertura-de-la-estacion-hipolito-yrigoyen/",
-      "https://www.alertastransito.com/p/pronostico-de-piquetes.html"
-    ],
-    "createdAt": "2026-12-12T03:39:20.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "intl-2026-12-12-protestas-pruef-afd-alemania",
+    "id": "intl-2026-12-13-solidaridad-aleksey-makarov-berlin",
     "seccion": "protestas_int",
     "pais": "Alemania",
     "bandera": "🇩🇪",
     "hora": "14:00",
-    "fecha": "2026-12-12",
-    "lugar": "Capitales y ciudades de Alemania (incl. Berlín: Puerta de Brandeburgo; Hamburgo; Múnich; Düsseldorf)",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "PRÜF",
-      "Campact",
-      "Organizaciones prodemocracia y antirracistas"
-    ],
-    "motivo": "Jornada nacional de protestas en decenas de ciudades alemanas contra la llegada de la AfD al gobierno regional de Sajonia-Anhalt y para exigir la defensa de la democracia y medidas contra la extrema derecha.",
-    "status": "en_curso",
-    "lat": 52.5163,
-    "lng": 13.3777,
-    "fuentes": [
-      "https://www.tdh.de/en/overview-of-demonstrations-against-right-wing-extremism-in-german-cities",
-      "https://www.elhorizonte.mx/internacional/protestan-miles-contra-gobierno-de-af-d-en-alemania/8855749571",
-      "https://safeabroad.com/advisories/protests-against-far-right-extremism-will-take-place-across-germany-on-december-12-expect-heightened-security-and-transportation-disruptions"
-    ],
-    "createdAt": "2026-12-12T19:15:56.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "intl-2026-12-12-protesta-obrenovac-holcim-serbia",
-    "seccion": "protestas_int",
-    "pais": "Serbia",
-    "bandera": "🇷🇸",
-    "hora": "",
-    "fecha": "2026-12-12",
-    "lugar": "Ratari, Obrenovac, Serbia",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Ratari se pitaju",
-      "Zbor Obrenovca",
-      "Inicijativa Pravo na vodu",
-      "Polekol"
-    ],
-    "motivo": "Protesta vecinal contra la construcción de una planta de cemento de Holcim en una zona poblada entre dos centrales térmicas, por falta de consulta comunitaria y riesgos ambientales y de salud.",
-    "status": "convocada",
-    "lat": 44.6549,
-    "lng": 20.2002,
-    "fuentes": [
-      "https://protesttracker.online/p/obrenovac-anti-cement-plant-protest-dec-2026"
-    ],
-    "createdAt": "2026-12-12T19:15:56.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "intl-2026-12-12-marcha-graz-recortes-austria",
-    "seccion": "protestas_int",
-    "pais": "Austria",
-    "bandera": "🇦🇹",
-    "hora": "12:00",
-    "fecha": "2026-12-12",
-    "lugar": "Europaplatz hacia Griesplatz, Graz, Austria",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "#steiermarkretten",
-      "Rosalila PantherInnen",
-      "Grazer Frauenrat"
-    ],
-    "motivo": "Marcha en Graz contra los recortes presupuestales del gobierno provincial de Estiria que afectan servicios sociales, salud, cultura, educación e inclusión.",
-    "status": "en_curso",
-    "lat": 47.0707,
-    "lng": 15.4395,
-    "fuentes": [
-      "https://protesttracker.online/p/graz-anti-budget-cuts-protest-dec-2026"
-    ],
-    "createdAt": "2026-12-12T19:15:56.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "intl-2026-12-12-protesta-mqm-karachi-pakistan",
-    "seccion": "protestas_int",
-    "pais": "Pakistán",
-    "bandera": "🇵🇰",
-    "hora": "",
-    "fecha": "2026-12-12",
-    "lugar": "Karachi, Pakistán",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "MQM-P"
-    ],
-    "motivo": "Protestas convocadas por MQM-P por incidentes con consignas anti-Pakistán y la remoción de la bandera nacional en actos políticos locales.",
-    "status": "convocada",
-    "lat": 24.8607,
-    "lng": 67.0011,
-    "fuentes": [
-      "https://protesttracker.online/p/karachi-mqm-p-protest-dec-2026"
-    ],
-    "createdAt": "2026-12-12T19:15:56.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
-  },
-  {
-    "id": "intl-2026-12-12-rally-aisgef-delhi-india",
-    "seccion": "protestas_int",
-    "pais": "India",
-    "bandera": "🇮🇳",
-    "hora": "",
-    "fecha": "2026-12-12",
-    "lugar": "Ramlila Maidan, Nueva Delhi, India",
+    "fecha": "2026-12-13",
+    "lugar": "Rauchstraße 1, Tiergarten, Berlín, Alemania",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "All India State Government Employees Federation (AISGEF)"
+      "Colectivos de solidaridad internacionalista"
     ],
-    "motivo": "Concentración nacional de empleados estatales para exigir restauración del antiguo esquema de pensiones, regularización laboral, pago de DA pendiente, implementación de la 8ª Comisión Salarial y freno a la privatización.",
+    "motivo": "Concentración de solidaridad con Aleksey Makarov, refugiado ruso en Suecia al que se le negó la nacionalidad y se le retiró el documento de viaje, para exigir libertad de circulación y la aprobación de su solicitud de ciudadanía.",
     "status": "convocada",
-    "lat": 28.6419,
-    "lng": 77.2306,
+    "lat": 52.509,
+    "lng": 13.366,
     "fuentes": [
-      "https://www.thehindubusinessline.com/news/state-government-employees-to-hold-delhi-protest-rally-on-dec-12-over-ops-pay-commission-and-da-dues/article71791481.ece",
-      "https://www.leftviews.in/news/movements-84561/workers-struggles--27389/aisgef-december-12-delhi-rally-government-employees-teachers-pension-demands-67717"
+      "https://demopin.app/event/18103"
     ],
-    "createdAt": "2026-12-12T19:15:56.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
+    "createdAt": "2026-12-13T08:04:20.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
   },
   {
-    "id": "ar-2026-12-12-marcha-puerto-ushuaia",
+    "id": "ar-2026-12-13-movilizacion-autovia-ya-azul",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "15:00",
-    "fecha": "2026-12-12",
-    "lugar": "Intersección de San Martín y Onas hacia el Puerto de Ushuaia, Ushuaia, Tierra del Fuego",
+    "hora": "18:00",
+    "fecha": "2026-12-13",
+    "lugar": "Cruce de Avenida Piazza y Ruta Nacional 3, Azul, Buenos Aires",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "CGT Regional Ushuaia",
-      "ATE",
-      "UTHGRA",
-      "Camioneros",
-      "Movimiento Evita",
-      "UTEP"
+      "Vecinos Autoconvocados de Azul (Autovía Ya)",
+      "Fundación CEDA",
+      "Estrellas Amarillas"
     ],
-    "motivo": "Marcha y olla popular bajo la consigna \"El puerto va a volver a manos fueguinas\" para exigir el cese de la intervención del Gobierno nacional sobre el Puerto de Ushuaia (Resolución 4/2026 de la ANPYN), la restitución de su administración a la provincia y la defensa de los puestos de trabajo portuarios.",
-    "status": "en_curso",
-    "lat": -54.8019,
-    "lng": -68.303,
+    "motivo": "Última movilización del año bajo la consigna \"Autovía Ya\" para exigir la construcción de la doble vía en la Ruta Nacional 3, denunciar el deterioro y la peligrosidad del corredor y rechazar las nuevas cabinas de peaje sin una solución integral para todo el trayecto.",
+    "status": "convocada",
+    "lat": -36.782,
+    "lng": -59.865,
     "fuentes": [
-      "https://informante.com.ar/la-cgt-se-movilizo-en-ushuaia-para-reclamar-la-restitucion-del-puerto-a-la-provincia/",
-      "https://www.noticias-ushuaia.com/locales/la-cgt-ushuaia-marcho-una-vez-mas-por-el-puerto-y-convoco-a-una-nueva-movilizacion-para-el-12-de-dic",
-      "https://www.surenio.com.ar/protesta-contra-la-intervencion-del-puerto-de-ushuaia/"
+      "https://fmalpha.com.ar/vecinos-autoconvocados-de-azul-convocan-a-la-ultima-movilizacion-del-ano-por-la-autovia-en-la-ruta-3/",
+      "https://cdnoticias.com/index.php/2026/12/12/manifestacion-en-reclamo-por-la-autovia-de-ruta-3-en-azul/"
     ],
-    "createdAt": "2026-12-12T19:19:15.000Z",
-    "updatedAt": "2026-12-12T19:22:37Z"
+    "createdAt": "2026-12-13T08:07:42.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
+  },
+  {
+    "id": "ar-2026-12-13-justicia-por-escalada-remedios",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "18:30",
+    "fecha": "2026-12-13",
+    "lugar": "Beltrán e Iberlucea, Remedios de Escalada, Lanús, Buenos Aires",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Asamblea de Vecinos de Remedios de Escalada",
+      "Familiares y amigos de las víctimas"
+    ],
+    "motivo": "Acto homenaje y reclamo de justicia al cumplirse un mes de la explosión de gas de Metrogas, bajo la consigna \"Justicia por Escalada\", para recordar a los operarios fallecidos y a los damnificados y exigir que se determinen las responsabilidades de Metrogas y del Estado.",
+    "status": "convocada",
+    "lat": -34.724,
+    "lng": -58.397,
+    "fuentes": [
+      "https://noticiasargentinas.com/sociedad/a-un-mes-de-la-explosion-en-remedios-de-escalada--realizaran-un-homenaje-en-memoria-de-las-victimas_a6b1c168807e95c9cb8164a54",
+      "https://elsolnoticias.com.ar/convocan-a-un-homenaje-por-la-explosion-en-escalada/",
+      "https://dataconurbano.net/sociedad/remedios-de-escalada-nuevo-susto-frente-al-punto-cero-de-la-explosion-y-convocatoria-a-un-acto-homenaje-a-un-mes-de-la-tragedia/",
+      "https://www.infoquilmes.com.ar/noticias/57360-familiares-del-quilmeno-que-murio-tras-la-explosion-de-gas-en-lanus-marcharan-para-pedir-justicia/"
+    ],
+    "createdAt": "2026-12-13T08:07:42.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
+  },
+  {
+    "id": "ar-2026-12-13-marbrazo-comodoro-rivadavia",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "10:00",
+    "fecha": "2026-12-13",
+    "lugar": "Costanera de Comodoro Rivadavia, Chubut",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Surfistas locales de Comodoro Rivadavia",
+      "Vecinos y vecinas autoconvocados"
+    ],
+    "motivo": "Marbrazo, un abrazo al mar para visibilizar el daño ambiental tras el incendio en PECOM y el derrame de líquidos que llegó a la costa, y para reclamar información clara, mediciones públicas y cuidado de la salud y del ambiente.",
+    "status": "convocada",
+    "lat": -45.8637,
+    "lng": -67.4797,
+    "fuentes": [
+      "https://www.diariocronica.com.ar/noticias/2026/12/12/183007-marbrazo-un-abrazo-al-mar-este-domingo-en-la-costanera"
+    ],
+    "createdAt": "2026-12-13T08:07:42.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
+  },
+  {
+    "id": "ar-2026-12-13-mesa-socioambiental-comodoro",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "14:00",
+    "fecha": "2026-12-13",
+    "lugar": "Parque de la Ciudad, Kilómetro 3, Comodoro Rivadavia, Chubut",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Mesa Socioambiental de Comodoro Rivadavia"
+    ],
+    "motivo": "Jornada comunitaria para visibilizar los pasivos ambientales, reunir firmas y testimonios de vecinos afectados y presentar un estudio sobre la situación ambiental local, para que el problema deje de tratarse solo ante emergencias y tenga respuestas sostenidas.",
+    "status": "convocada",
+    "lat": -45.839,
+    "lng": -67.472,
+    "fuentes": [
+      "https://lapostacomodorense.com.ar/2026/12/11/pasivos-ambientales-en-comodoro-convocan-a-una-jornada-para-reunir-firmas-y-testimonios-de-los-vecinos/"
+    ],
+    "createdAt": "2026-12-13T08:07:42.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
+  },
+  {
+    "id": "ar-2026-12-13-reclamo-viviendas-monte-grande",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-13",
+    "lugar": "Club Obrero de Monte Grande, Esteban Echeverría, Buenos Aires",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Asamblea por la Recuperación de Tierras de Guernica",
+      "Comisión de Mujeres Guernica",
+      "Elenco Anfibio"
+    ],
+    "motivo": "Jornada cultural y de organización bajo la consigna \"La propiedad es la maldición de la hermandad: frente al ajuste, organización y lucha colectiva\", para reclamar la entrega efectiva de viviendas a las familias que firmaron actas de preadjudicación en 2021 y siguen esperando.",
+    "status": "convocada",
+    "lat": -34.816,
+    "lng": -58.467,
+    "fuentes": [
+      "https://dataconurbano.net/politica/monte-grande-jornada-cultural-y-reclamo-por-viviendas-con-una-obra-de-norman-briski-en-el-club-obrero/"
+    ],
+    "createdAt": "2026-12-13T08:07:42.000Z",
+    "updatedAt": "2026-12-13T08:11:23Z"
   }
 ]
