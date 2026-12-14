@@ -21,10 +21,11 @@
       "https://www.pagina12.com.ar/2026/12/12/las-62-organizaciones-presentaran-un-programa-politico-y-se-lo-entregaran-a-cristina-kirchner/",
       "https://revistappv.com.ar/las-62-organizaciones-movilizan-a-san-jose-1111/",
       "https://noticiasargentinas.com/politica/las-62-organizaciones-movilizaran-a-san-jose-1111-y-le-entregaran-un-programa-politico-a-cristina_a6b1c7e2a07e95c9cb81f18a8",
-      "https://sonar.ar/las-62-organizaciones-marcharan-al-domicilio-de-cristina-kirchner-para-entregarle-un-programa-politico/"
+      "https://sonar.ar/las-62-organizaciones-marcharan-al-domicilio-de-cristina-kirchner-para-entregarle-un-programa-politico/",
+      "https://r24n.com/contenido/305190/las-62-organizaciones-peronistas-se-movilizaran-por-cristina-kirchner-y-presenta"
     ],
     "createdAt": "2026-12-14T00:01:59.000Z",
-    "updatedAt": "2026-12-14T00:05:02Z"
+    "updatedAt": "2026-12-14T14:07:07Z"
   },
   {
     "id": "ar-2026-12-14-marcha-puestos-trabajo-rio-tercero",
@@ -57,7 +58,7 @@
       "https://monitorgremial.com.ar/rio-tercero-petroquimica-confirma-125-despidos-y-la-preocupacion-se-extiende-a-la-fabrica-militar/"
     ],
     "createdAt": "2026-12-14T00:01:59.000Z",
-    "updatedAt": "2026-12-14T00:05:02Z"
+    "updatedAt": "2026-12-14T14:07:07Z"
   },
   {
     "id": "ar-2026-12-14-vecinos-inseguridad-tandil",
@@ -79,38 +80,490 @@
       "https://www.lu22.com.ar/2026/12/12/se-movilizaran-hasta-la-municipalidad-para-pedirle-al-gobierno-mas-seguridad"
     ],
     "createdAt": "2026-12-14T00:01:59.000Z",
-    "updatedAt": "2026-12-14T00:05:02Z"
+    "updatedAt": "2026-12-14T14:07:07Z"
   },
   {
-    "id": "ar-2026-12-14-paro-nacional-docente-ctera",
+    "id": "ar-2026-12-14-camioneros-comuna-1-recoleccion-barrido",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "hora": "",
     "fecha": "2026-12-14",
-    "lugar": "Plaza del Congreso de la Nación, Ciudad Autónoma de Buenos Aires (movilizaciones en todo el país)",
+    "lugar": "Sede de la Comuna 1 (Humberto 1° 250), Ciudad Autónoma de Buenos Aires",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Sindicato de Camioneros"
+    ],
+    "motivo": "Movilización y entrega de escrito contra cambios en el pliego de licitación de Recolección y Barrido que, según el gremio, eliminan el reconocimiento de indemnizaciones y afectan derechos laborales.",
+    "status": "en_curso",
+    "lat": -34.6207,
+    "lng": -58.3716,
+    "fuentes": [
+      "https://www.degremiales.com/Camioneros-movilizo-a-la-Comuna-1-contra-el-cambio-en-las-indemnizaciones-de-recoleccion-y-barrido-5393"
+    ],
+    "createdAt": "2026-12-14T13:53:16.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "uk-2026-12-14-protesta-no-es-crimen-londres",
+    "seccion": "internacionales",
+    "pais": "Reino Unido",
+    "bandera": "🇬🇧",
+    "hora": "09:00",
+    "fecha": "2026-12-14",
+    "lugar": "Tribunal Penal de Southwark, 1 English Grounds, Tooley Street, Londres SE1 2HU",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Regional Events For Palestine",
+      "Chris Nineham y Ben Jamal (defensores del derecho a protestar)"
+    ],
+    "motivo": "Demostración de solidaridad bajo el lema \"Protest Is Not a Crime\" en apoyo a Chris Nineham y Ben Jamal, que afrontan una apelación, contra la criminalización de la protesta pacífica y en defensa de la libertad de expresión. La manifestación se desarrolla entre las 09:00 y las 17:00 según el aviso de tráfico de Transport for London.",
+    "status": "en_curso",
+    "lat": 51.505,
+    "lng": -0.078,
+    "fuentes": [
+      "https://propalestine.uk/event/20261214/",
+      "https://thelondonbuzz.co.uk/2026/12/14/tooley-street-southwark-crown-court-demonstration-14-december-2026/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "us-2026-12-14-justicia-centro-detencion-ice-burlington",
+    "seccion": "internacionales",
+    "pais": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "hora": "10:00",
+    "fecha": "2026-12-14",
+    "lugar": "Centro de Detención de ICE, 1000 District Ave, Burlington, Massachusetts, con marcha posterior hacia Burlington Mall Road",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Burlington Indivisible MA"
+    ],
+    "motivo": "Concentración \"Standout for Justice\" y recogida de alimentos para las personas detenidas, en denuncia de las condiciones del centro (sin colchones, duchas ni alimentación suficiente) y en apoyo a los inmigrantes que salen liberados. Tras la concentración, los participantes se trasladan en grupo a Burlington Mall Road para visibilizar el centro de detención.",
+    "status": "programado",
+    "lat": 42.5565,
+    "lng": -71.158,
+    "fuentes": [
+      "https://protestusa.com/events/238773"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "us-2026-12-14-conferencia-protesta-tibet-st-paul",
+    "seccion": "internacionales",
+    "pais": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "hora": "12:30",
+    "fecha": "2026-12-14",
+    "lugar": "Capitolio del Estado de Minnesota, St. Paul, Minnesota (conferencia de prensa en la sala B971 y protesta en el exterior)",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "RTYC Minnesota",
+      "Comunidad tibetana de Minnesota y simpatizantes"
+    ],
+    "motivo": "Conferencia de prensa y protesta para denunciar las políticas de China en el Tíbet y pedir a los líderes del G20 que planteen la cuestión tibetana durante la visita de Xi Jinping a Miami los días 14 y 15 de diciembre. La protesta exterior comienza a las 12:30 y se extiende hasta las 13:30, tras la conferencia de las 10:30 a las 12:00.",
+    "status": "programado",
+    "lat": 44.9553,
+    "lng": -93.1022,
+    "fuentes": [
+      "https://tibetanevents.com/event/press-conference-protest/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "mx-2026-12-14-petroleros-secretaria-hacienda-cdmx",
+    "seccion": "internacionales",
+    "pais": "México",
+    "bandera": "🇲🇽",
+    "hora": "08:00",
+    "fecha": "2026-12-14",
+    "lugar": "Secretaría de Hacienda y Crédito Público, Av. Insurgentes Centro 795, colonia Nápoles, alcaldía Benito Juárez, Ciudad de México",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Unión Nacional de Técnicos y Profesionistas Petroleros"
+    ],
+    "motivo": "Concentración y movilización de trabajadores petroleros frente a la Secretaría de Hacienda para exigir la asignación de recursos destinados al incremento de salarios y pensiones del sector.",
+    "status": "programado",
+    "lat": 19.3945,
+    "lng": -99.1622,
+    "fuentes": [
+      "https://24-horas.mx/cdmx/marcha-de-petroleros-y-otras-manifestaciones-hoy-14-de-diciembre-rutas-y-calles-cerradas/",
+      "https://www.infobae.com/mexico/2026/12/14/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-lunes-14-de-diciembre/",
+      "https://www.posta.com.mx/cdmx/movilizaciones-cdmx-hoy-14-de-diciembre-marchas-concentraciones-y-plantones/vl2290629"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "mx-2026-12-14-madres-buscadoras-chabacano-cdmx",
+    "seccion": "internacionales",
+    "pais": "México",
+    "bandera": "🇲🇽",
+    "hora": "06:30",
+    "fecha": "2026-12-14",
+    "lugar": "Estación Chabacano del Metro, avenida San Antonio Abad, colonia Vista Alegre, alcaldía Cuauhtémoc, Ciudad de México, con búsqueda en la zona del Ajusco",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Colectivos de madres buscadoras"
+    ],
+    "motivo": "Jornada de búsqueda de personas desaparecidas en la zona del Ajusco, con punto de reunión en las inmediaciones del Metro Chabacano, en demanda de justicia y presentación con vida de los desaparecidos.",
+    "status": "en_curso",
+    "lat": 19.3669,
+    "lng": -99.1349,
+    "fuentes": [
+      "https://www.posta.com.mx/cdmx/movilizaciones-cdmx-hoy-14-de-diciembre-marchas-concentraciones-y-plantones/vl2290629",
+      "https://www.infobae.com/mexico/2026/12/14/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-lunes-14-de-diciembre/",
+      "https://tribuna.com.mx/mexico/2026/12/14/marchas-y-bloqueos-hoy-lunes-14-de-diciembre-en-cdmx-estas-son-las-calles-afectadas_736528/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "mx-2026-12-14-planton-ezln-gobernacion-cdmx",
+    "seccion": "internacionales",
+    "pais": "México",
+    "bandera": "🇲🇽",
+    "hora": "",
+    "fecha": "2026-12-14",
+    "lugar": "Avenida México-Coyoacán 343, alcaldía Benito Juárez, Ciudad de México",
+    "tipoAccion": "planton",
+    "organizaciones": [
+      "EZLN",
+      "Comunidades zapatistas y simpatizantes"
+    ],
+    "motivo": "Plantón permanente del EZLN en demanda de justicia por la desaparición de personas y en denuncia de las agresiones contra comunidades zapatistas.",
+    "status": "en_curso",
+    "lat": 19.3715,
+    "lng": -99.162,
+    "fuentes": [
+      "https://www.posta.com.mx/cdmx/movilizaciones-cdmx-hoy-14-de-diciembre-marchas-concentraciones-y-plantones/vl2290629",
+      "https://monitor.watr.mx/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "es-2026-12-14-marcha-bicicleta-docentes-madrid",
+    "seccion": "internacionales",
+    "pais": "España",
+    "bandera": "🇪🇸",
+    "hora": "10:00",
+    "fecha": "2026-12-14",
+    "lugar": "Plaza de Cibeles, Madrid (salida desde las estaciones de Metro de Cuatro Caminos, Buenos Aires, Plaza Elíptica y Ciudad Lineal)",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Comité de huelga de la educación pública madrileña",
+      "Profesores de educación pública"
+    ],
+    "motivo": "Marcha lenta en bicicleta por el centro de Madrid con motivo del segundo mes de huelga indefinida del magisterio madrileño. Los docentes salieron a las 08:30 de cuatro puntos de la ciudad y confluyeron a las 10:00 en Cibeles antes de recorrer varias calles centrales con consignas como \"Educación pública y de calidad\". Reclaman menos horas lectivas, bajar las ratios, reforzar la atención a la diversidad, una subida salarial de 600 euros y la retirada del amianto, entre otras demandas.",
+    "status": "en_curso",
+    "lat": 40.419,
+    "lng": -3.6922,
+    "fuentes": [
+      "https://www.europapress.es/madrid/noticia-docentes-madrilenos-recorren-bicicleta-centro-capital-cumplirse-dos-meses-huelga-indefinida-20261214105812.html",
+      "https://manifestnow.es/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "es-2026-12-14-manifestacion-osakidetza-bilbao",
+    "seccion": "internacionales",
+    "pais": "España",
+    "bandera": "🇪🇸",
+    "hora": "12:00",
+    "fecha": "2026-12-14",
+    "lugar": "Gran Vía de Bilbao, Bizkaia",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "SATSE",
+      "ELA",
+      "LAB",
+      "CCOO",
+      "UGT"
+    ],
+    "motivo": "Jornada de huelga y manifestación central por la Gran Vía bilbaína para cerrar la primera fase de movilizaciones del personal de Osakidetza, en demanda de mejoras de las condiciones laborales de toda la plantilla del servicio público de salud vasco.",
+    "status": "en_curso",
+    "lat": 43.264,
+    "lng": -2.935,
+    "fuentes": [
+      "https://www.abc.es/espana/manifestacion-mejora-condiciones-laborales-osakidetza-20261214135420-nt.html",
+      "https://manifestnow.es/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "es-2026-12-14-huelga-educadoras-infantiles-pamplona",
+    "seccion": "internacionales",
+    "pais": "España",
+    "bandera": "🇪🇸",
+    "hora": "17:30",
+    "fecha": "2026-12-14",
+    "lugar": "Frente al Palacio de Navarra, Pamplona",
     "tipoAccion": "huelga",
     "organizaciones": [
-      "CTERA",
-      "CONADU",
-      "CONADU Histórica",
-      "CGT",
-      "Frente Sindical Universitario",
-      "SUTEBA",
-      "AMET",
-      "UDA",
-      "Sadop",
-      "CEA"
+      "Langile Abertzaleen Batzordeak (LAB)",
+      "Euskal Langileen Alkartasuna (ELA)",
+      "Comisiones Obreras (CCOO)",
+      "Unión General de Trabajadores (UGT)"
     ],
-    "motivo": "Paro nacional docente de 24 horas con movilización contra el ajuste y el desfinanciamiento educativo; reclaman la paritaria nacional docente y universitaria, la restitución del FONID, el cumplimiento de la Ley de Financiamiento Universitario y el rechazo a la Ley de Libertad Educativa.",
-    "status": "convocada",
-    "lat": -34.6097,
-    "lng": -58.3925,
+    "motivo": "Huelga completa de las educadoras infantiles del Gobierno de Navarra y concentración de trabajadoras y familias ante el Palacio de Navarra bajo el lema \"Sin negociación no hay solución\". Exigen reducir las ratios, reconocimiento docente, menos horas de atención directa para el personal de 55 años o más, calendarios revisados y sustituciones puntuales.",
+    "status": "programado",
+    "lat": 42.8137,
+    "lng": -1.645,
     "fuentes": [
-      "https://canal3necochea.com/nota/1256/la-comunidad-educativa-vuelve-a-movilizarse-contra-el-ajuste-impulsado-por-el-gobierno/",
-      "https://monitorgremial.com.ar/paro-nacional-docente-y-marcha-federal-educativa/"
+      "https://datasurfr.ai/news/early-childhood-educators-strike-and-rally-scheduled-in-navarre-on-14-december/",
+      "https://manifestnow.es/"
     ],
-    "createdAt": "2026-12-14T00:01:59.000Z",
-    "updatedAt": "2026-12-14T00:05:02Z"
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "fr-2026-12-14-rassemblement-cheminots-saint-lazare-paris",
+    "seccion": "internacionales",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
+    "hora": "10:00",
+    "fecha": "2026-12-14",
+    "lugar": "Gare Saint-Lazare, París, con movilización en las líneas L, J y RER A del oeste de Île-de-France",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Sud-Rail",
+      "CGT",
+      "UNSA",
+      "CFDT",
+      "FO"
+    ],
+    "motivo": "Huelga reconductible de los ferroviarios contra la apertura a la competencia de la red ferroviaria de Île-de-France y en defensa de los derechos sociales tras el traspaso de más de 800 trabajadores de la línea L a una nueva filial de la SNCF. La concentración estaba prevista a las 10:00 ante la estación de Saint-Lazare; el tráfico se reduce a un tren por hora en la línea L, uno de cada tres en la J y tres de cada cuatro en parte del RER A.",
+    "status": "en_curso",
+    "lat": 48.8757,
+    "lng": 2.3252,
+    "fuentes": [
+      "https://www.humanite.fr/social-et-economie/concurrence/transiliens-et-rer-en-ile-de-france-les-cheminots-en-greve-contre-louverture-a-la-concurrence-du-reseau-ferroviaire",
+      "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "fr-2026-12-14-marche-flambeaux-etudiants-lyon",
+    "seccion": "internacionales",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
+    "hora": "17:30",
+    "fecha": "2026-12-14",
+    "lugar": "Sciences Po Lyon, rue du Professeur-Charles-Appleton, 7º distrito, hasta la plaza Délestraint, Lyon",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Asamblea general de personal de la Universidad Lyon 2",
+      "SUD Éducation",
+      "Estudiantes y lycéens de Lyon"
+    ],
+    "motivo": "Marcha nocturna con antorchas de estudiantes y personal universitario en la última semana antes de las vacaciones de Navidad, para mantener la presión tras las movilizaciones de más de dos meses y considerar insuficientes las medidas anunciadas por el Gobierno el 7 de diciembre. El recorrido pasa por las avenidas Jean-Jaurès y Maréchal-de-Saxe y llega a la plaza Délestraint alrededor de las 20:00.",
+    "status": "programado",
+    "lat": 45.748,
+    "lng": 4.8325,
+    "fuentes": [
+      "https://www.lyoncapitale.fr/actualite/mobilisation-a-l-universite-a-lyon-les-etudiants-organisent-une-marche-aux-flambeaux-avant-les-vacances-de-noel",
+      "https://www.lyonmag.com/article/155448/lyon-une-manifestation-aux-flambeaux-organisee-ce-lundi-au-depart-de-sciences-po"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "it-2026-12-14-sciopero-adr-security-fiumicino",
+    "seccion": "internacionales",
+    "pais": "Italia",
+    "bandera": "🇮🇹",
+    "hora": "10:00",
+    "fecha": "2026-12-14",
+    "lugar": "Aeropuertos de Roma Fiumicino y Ciampino",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "FAST-CONFSAL",
+      "Personal de ADR Security"
+    ],
+    "motivo": "Huelga de ocho horas, de las 10:00 a las 18:00, del personal de seguridad de ADR en los aeropuertos romanos, en el marco de una jornada de paros en los servicios de asistencia en tierra (24 horas en Aviation Services) y otros sectores. La acción afecta a los controles de seguridad de Fiumicino y Ciampino.",
+    "status": "en_curso",
+    "lat": 41.8003,
+    "lng": 12.2389,
+    "fuentes": [
+      "https://scioperooggi.it/sciopero-14-dicembre-2026",
+      "https://www.sindacato.it/scioperi/2026-12-14",
+      "https://www.crisismonitor.gr/en/2026/12/14/social-risk-monitor-rome-airport-strikes-attica-taxi-strike/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "lr-2026-12-14-huelga-transportistas-nctul-liberia",
+    "seccion": "internacionales",
+    "pais": "Liberia",
+    "bandera": "🇱🇷",
+    "hora": "",
+    "fecha": "2026-12-14",
+    "lugar": "Todo el país, con concentración de vehículos en Monrovia",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "National Collaborating Transport Union of Liberia (NCTUL)"
+    ],
+    "motivo": "Paro nacional de transportistas: motociclistas, keh-kehs, taxis, autobuses y camiones dejan de circular en protesta por las multas policiales, los controles nocturnos y las tasas de remolque. El sindicato pide menos puestos de control, el fin de las multas repetidas, tarifas de grúa más bajas y la destitución de un alto responsable de tráfico; la policía reconoce el derecho a la protesta pacífica pero advierte contra la violencia o los bloqueos.",
+    "status": "en_curso",
+    "lat": 6.3,
+    "lng": -10.8,
+    "fuentes": [
+      "https://www.riotimesonline.com/liberia-transport-strike-police-ticketing-2026/",
+      "https://frontpageafricaonline.com/liberia-faces-nationwide-transport-shutdown-as-union-protests-police-checkpoints-ticketing-practices/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "cl-2026-12-14-movilizacion-ministerio-mujer-santiago",
+    "seccion": "internacionales",
+    "pais": "Chile",
+    "bandera": "🇨🇱",
+    "hora": "11:00",
+    "fecha": "2026-12-14",
+    "lugar": "Frente al Ministerio de la Mujer en Santiago y frente a las Seremis de la Mujer de las 16 regiones del país",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Asociación Nacional de Funcionarias y Funcionarios del Ministerio de la Mujer (ANFUMMEG)",
+      "Partido Comunista de Chile",
+      "Partido Socialista de Chile",
+      "Movimiento Las Radicalas",
+      "Frente Amplio",
+      "Partido Demócrata Cristiano",
+      "Partido por la Democracia",
+      "Partido Liberal"
+    ],
+    "motivo": "Movilización nacional en defensa del Ministerio de la Mujer tras el informe de que la mayoría de la Comisión para la Nueva Arquitectura del Estado recomendó su cierre. Las funcionarias denuncian la reducción del PMG de Género, 27 desvinculaciones, el cierre de Prodemu y los recortes del SernamEG en el presupuesto 2027, y exigen al Gobierno confirmar por escrito que no cerrará el ministerio y transparentar las actas de la comisión.",
+    "status": "programado",
+    "lat": -33.449,
+    "lng": -70.669,
+    "fuentes": [
+      "https://g5noticias.cl/2026/12/14/mujeres-de-siete-partidos-de-oposicion-se-suman-a-la-movilizacion-nacional-en-defensa-del-ministerio-de-la-mujer/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "co-2026-12-14-planton-cut-plaza-bolivar-bogota",
+    "seccion": "internacionales",
+    "pais": "Colombia",
+    "bandera": "🇨🇴",
+    "hora": "11:00",
+    "fecha": "2026-12-14",
+    "lugar": "Plaza de Bolívar, frente al Congreso de la República, Bogotá",
+    "tipoAccion": "planton",
+    "organizaciones": [
+      "Central Unitaria de Trabajadores (CUT)"
+    ],
+    "motivo": "Plantón de la CUT contra la reforma tributaria del Gobierno, conocida como Ley de Rescate Económico, en defensa de los derechos laborales, los ingresos de las familias colombianas y la justicia social. La concentración coincide con el avance del proyecto en el Congreso, que incluye cambios en el IVA a productos y servicios como computadores, celulares, compras internacionales, alojamientos en plataformas y entradas a conciertos.",
+    "status": "programado",
+    "lat": 4.5981,
+    "lng": -74.0758,
+    "fuentes": [
+      "https://periodismopublico.com/colapsara-la-movilidad-en-bogota-convocan-nuevas-manifestaciones-en-plena-navidad"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "pe-2026-12-14-marcha-eps-grau-piura",
+    "seccion": "internacionales",
+    "pais": "Perú",
+    "bandera": "🇵🇪",
+    "hora": "10:00",
+    "fecha": "2026-12-14",
+    "lugar": "Sede principal de EPS Grau, urbanización Santa Ana, Piura, con participación de vecinos de Piura, Castilla y Veintiséis de Octubre",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Vecinos de Piura, Castilla y Veintiséis de Octubre"
+    ],
+    "motivo": "Marcha pacífica hacia la sede de EPS Grau para exigir soluciones ante los cortes prolongados de agua potable, los constantes colapsos del desagüe y los cobros excesivos en las facturas. La protesta se suma a bloqueos de avenidas realizados por residentes de condominios y asentamientos sin servicio en la ciudad.",
+    "status": "programado",
+    "lat": -5.193,
+    "lng": -80.63,
+    "fuentes": [
+      "https://pulso-peru.com/noticias/piura-vecinos-protestan-por-falta-de-agua-y-anuncian-marcha-contra-eps-grau-d33f65bb"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "lk-2026-12-14-protestas-sindicales-presupuesto-colombo",
+    "seccion": "internacionales",
+    "pais": "Sri Lanka",
+    "bandera": "🇱🇰",
+    "hora": "",
+    "fecha": "2026-12-14",
+    "lugar": "Distritos de todo el país y universidades estatales, con concentraciones frente a cada universidad",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Centre for Labour Struggles",
+      "Central de sindicatos del sector público",
+      "Joint Committee of University Trade Unions",
+      "Joint Development Officers’ Centre"
+    ],
+    "motivo": "Semana de protestas distritales convocada por todas las centrales sindicales contra las propuestas del presupuesto 2027, en reclamo de un subsidio provisional de 25.000 rupias para empleados públicos y la reposición de aumentos salariales, horas extras y asignaciones recortadas en el presupuesto 2025. El personal no académico de las universidades estatales asiste de negro y protesta frente a cada universidad.",
+    "status": "en_curso",
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "fuentes": [
+      "https://mawratanews.lk/news/final-budget-vote-today-all-trade-unions-unite-in-protest-week-long-district-level-protests-begin-today-universities-turn-black-today/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "in-2026-12-14-paro-transporte-escolar-nagpur",
+    "seccion": "internacionales",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "08:00",
+    "fecha": "2026-12-14",
+    "lugar": "Oficinas RTO de Nagpur City (MH-31), Nagpur East (MH-49) y Nagpur Rural (MH-40), Nagpur, Maharashtra",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "School Bus Drivers’ Organisation",
+      "Vahatuk Aghadi Welfare Association",
+      "Shaley Vidyarthi Bus Vahatuk Bahuuddeshiya Sanstha"
+    ],
+    "motivo": "Paro de cerca de 1.700 autobuses y furgonetas escolares desde las 08:00, con los vehículos estacionados frente a tres oficinas de registro de transporte. Los operadores reclaman la retirada de la circular del 16 de julio de 2026, que exige equipamiento adicional para certificar vehículos antiguos, y la resolución de los certificados pendientes; la protesta continuará hasta que se atiendan sus demandas.",
+    "status": "en_curso",
+    "lat": 21.1458,
+    "lng": 79.0882,
+    "fuentes": [
+      "https://thelivenagpur.com/2026/12/14/no-school-bus-or-van-services-today/"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
+  },
+  {
+    "id": "au-2026-12-14-protesta-diaria-town-hall-sydney",
+    "seccion": "internacionales",
+    "pais": "Australia",
+    "bandera": "🇦🇺",
+    "hora": "17:00",
+    "fecha": "2026-12-14",
+    "lugar": "Ayuntamiento de Sídney, 483 George St, Sydney NSW 2000",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Convocatoria permanente \"Genocide Protest Every Single Day\""
+    ],
+    "motivo": "Protesta diaria frente al Ayuntamiento de Sídney, de 17:00 a 23:00 hora local, para exigir el fin de las exportaciones de armas a Israel, la suspensión de la cooperación militar, una investigación sobre la influencia externa en la política australiana y el fin de la guerra en Gaza.",
+    "status": "finalizado",
+    "lat": -33.87,
+    "lng": 151.207,
+    "fuentes": [
+      "https://events.humanitix.com/genocide-protest-every-single-day"
+    ],
+    "createdAt": "2026-12-14T13:48:24.000Z",
+    "updatedAt": "2026-12-14T14:07:07Z"
   }
 ]
