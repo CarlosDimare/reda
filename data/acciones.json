@@ -1,301 +1,116 @@
 [
   {
-    "id": "intl-2026-12-13-macromanifestacion-madrid-servicios-publicos",
-    "seccion": "protestas_int",
-    "pais": "España",
-    "bandera": "🇪🇸",
-    "hora": "12:00",
-    "fecha": "2026-12-13",
-    "lugar": "Estación de Atocha hacia Plaza de España, Madrid, España (el bloque de sanidad parte a las 11:30 desde la puerta del Jardín Botánico)",
+    "id": "ar-2026-12-14-trabajadores-con-cristina-62-organizaciones",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "16:30",
+    "fecha": "2026-12-14",
+    "lugar": "Sede del Partido Justicialista Nacional hacia San José 1111, Constitución, Ciudad Autónoma de Buenos Aires",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Comité de extensión de la huelga educativa",
-      "CCOO",
-      "CGT",
-      "CNT",
-      "UGT",
-      "STEM",
-      "Solidaridad Obrera",
-      "Asamblea Marea Verde",
-      "MATS"
+      "Las 62 Organizaciones Gremiales Peronistas",
+      "Partido Justicialista Nacional",
+      "Vanesa Siley (coordinadora)"
     ],
-    "motivo": "Macromanifestación bajo la consigna \"Por los servicios públicos y el derecho a la huelga\" contra los recortes y las privatizaciones en educación, sanidad, residencias, transporte y vivienda, en continuidad con la huelga educativa indefinida en la Comunidad de Madrid.",
+    "motivo": "Jornada \"Trabajadores con Cristina\" para presentar un programa político y económico contra el ajuste y la reforma laboral, y luego movilizar a San José 1111 para entregar el documento a Cristina Fernández de Kirchner, reclamar su libertad y denunciar la persecución política y la proscripción.",
     "status": "convocada",
-    "lat": 40.4066,
-    "lng": -3.6906,
+    "lat": -34.6265,
+    "lng": -58.3845,
     "fuentes": [
-      "https://www.publico.es/sociedad/nueva-manifestacion-servicios-publicos-madrid-horario-recorrido-reivindicaciones.html",
-      "https://www.elplural.com/autonomias/madrid/mas-80-organizaciones-sindicatos-lanzan-domingo-tomar-calles-madrid-macromanifestacion_806903102",
-      "https://mats-sanidad.com/2026/12/11/manifestacion-13-diciembre-por-los-servicios-publicos-y-el-derecho-a-la-huelga-3/",
-      "https://www.cnt.es/noticias/el-13-de-diciembre-todas-a-la-calle/"
+      "https://www.pagina12.com.ar/2026/12/12/las-62-organizaciones-presentaran-un-programa-politico-y-se-lo-entregaran-a-cristina-kirchner/",
+      "https://revistappv.com.ar/las-62-organizaciones-movilizan-a-san-jose-1111/",
+      "https://noticiasargentinas.com/politica/las-62-organizaciones-movilizaran-a-san-jose-1111-y-le-entregaran-un-programa-politico-a-cristina_a6b1c7e2a07e95c9cb81f18a8",
+      "https://sonar.ar/las-62-organizaciones-marcharan-al-domicilio-de-cristina-kirchner-para-entregarle-un-programa-politico/"
     ],
-    "createdAt": "2026-12-13T08:04:20.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
+    "createdAt": "2026-12-14T00:01:59.000Z",
+    "updatedAt": "2026-12-14T00:05:02Z"
   },
   {
-    "id": "intl-2026-12-13-marcha-justice-jacky-londres",
-    "seccion": "protestas_int",
-    "pais": "Reino Unido",
-    "bandera": "🇬🇧",
-    "hora": "13:30",
-    "fecha": "2026-12-13",
-    "lugar": "Embajada de Estados Unidos, 33 Nine Elms Lane, hacia Richmond Terrace, Whitehall, Londres, Reino Unido",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Justice for Jacky London",
-      "London for Jacky"
-    ],
-    "motivo": "Marcha y vigilia en memoria de Jacky Liang, inmigrante chino asesinado en el metro de Nueva York, contra el odio y la violencia antiasiática y para pedir seguridad, dignidad e igualdad para las comunidades asiáticas.",
-    "status": "convocada",
-    "lat": 51.4832,
-    "lng": -0.129,
-    "fuentes": [
-      "https://uk.usembassy.gov/demonstration-alert-planned-demonstrations-in-london-december-13-2026/",
-      "https://www.eventbrite.co.uk/e/justice-for-jacky-london-memorial-march-stop-asian-hate-tickets-2006254041846",
-      "https://www.dotspaceart.co.uk/jfj"
-    ],
-    "createdAt": "2026-12-13T08:04:20.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
-  },
-  {
-    "id": "intl-2026-12-13-vigilia-justice-jacky-manchester",
-    "seccion": "protestas_int",
-    "pais": "Reino Unido",
-    "bandera": "🇬🇧",
-    "hora": "13:00",
-    "fecha": "2026-12-13",
-    "lugar": "St Peter's Square, frente a la Biblioteca Central, Manchester, Reino Unido",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Organizadores locales de Manchester"
-    ],
-    "motivo": "Concentración pacífica y vigilia en memoria de Jacky Liang, con dos minutos de silencio, para reclamar seguridad comunitaria y rechazar la violencia y el odio antiasiático.",
-    "status": "convocada",
-    "lat": 53.4778,
-    "lng": -2.2453,
-    "fuentes": [
-      "https://livinintheuk.com/archives/19210/jacky-liang-london-manchester-memorials/",
-      "https://chineselivesmatter.life/events/"
-    ],
-    "createdAt": "2026-12-13T08:04:20.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
-  },
-  {
-    "id": "intl-2026-12-13-huelga-transilien-lineas-l-j-paris",
-    "seccion": "protestas_int",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "",
-    "fecha": "2026-12-13",
-    "lugar": "Líneas L y J del Transilien, Île-de-France, con asamblea de huelguistas en la estación Saint-Lazare, París, Francia",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "SUD-Rail",
-      "CGT Cheminots",
-      "UNSA Ferroviaire",
-      "CFDT Cheminots",
-      "FO Cheminots"
-    ],
-    "motivo": "Huelga por tiempo indeterminado contra el traspaso de la línea L a la filial de derecho privado SVCO y la apertura a la competencia, en defensa de garantías salariales, condiciones laborales, plantillas y servicio a los usuarios.",
-    "status": "en_curso",
-    "lat": 48.8763,
-    "lng": 2.3253,
-    "fuentes": [
-      "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/greve-sncf-trafic-fortement-perturbe-sur-les-lignes-l-et-j-ce-dimanche-a-quoi-faut-il-s-attendre-3465254.html",
-      "https://www.lefigaro.fr/conjoncture/ile-de-france-une-greve-prevue-sur-la-ligne-l-du-transilien-va-fortement-perturber-le-trafic-dimanche-et-lundi-20261211",
-      "https://malignej.transilien.com/2026/12/11/preavis-dun-mouvement-social-susceptible-de-perturber-le-trafic/"
-    ],
-    "createdAt": "2026-12-13T08:04:20.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
-  },
-  {
-    "id": "intl-2026-12-13-stop-asian-hate-berlin",
-    "seccion": "protestas_int",
-    "pais": "Alemania",
-    "bandera": "🇩🇪",
-    "hora": "12:00",
-    "fecha": "2026-12-13",
-    "lugar": "Embajada de Estados Unidos, Pariser Platz 2, Mitte, Berlín, Alemania",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Demo Ticker Berlin Kollektiv",
-      "pilipata.berlin"
-    ],
-    "motivo": "Concentración Stop Asian Hate en solidaridad con Jacky Liang y otras víctimas de racismo antiasiático y violencia de género, contra la discriminación, la explotación migrante y en favor de redes comunitarias de apoyo.",
-    "status": "convocada",
-    "lat": 52.5163,
-    "lng": 13.378,
-    "fuentes": [
-      "https://www.findaprotest.info/event/berlin/evt-blk-f83c6f23ba7e5ad8",
-      "https://noky.io/en/berlin/weekend/demos/"
-    ],
-    "createdAt": "2026-12-13T08:04:20.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
-  },
-  {
-    "id": "intl-2026-12-13-marcha-rigaer94-berlin",
-    "seccion": "protestas_int",
-    "pais": "Alemania",
-    "bandera": "🇩🇪",
-    "hora": "13:00",
-    "fecha": "2026-12-13",
-    "lugar": "Boxhagener Platz hacia Rigaer Straße, Friedrichshain, Berlín, Alemania",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Iniciativa Rigaer 94",
-      "Vecinos de Friedrichshain"
-    ],
-    "motivo": "Marcha vecinal contra el desalojo previsto de Rigaer Straße 94 y contra la expulsión y el encarecimiento de viviendas en el barrio, en defensa de la vivienda asequible y los proyectos de vivienda comunitaria.",
-    "status": "convocada",
-    "lat": 52.5107,
-    "lng": 13.459,
-    "fuentes": [
-      "https://demopin.app/event/21193",
-      "https://demo-ticker-berlin.org/?tribe_events=keine-raeumung-in-unserem-kiez"
-    ],
-    "createdAt": "2026-12-13T08:04:20.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
-  },
-  {
-    "id": "intl-2026-12-13-solidaridad-aleksey-makarov-berlin",
-    "seccion": "protestas_int",
-    "pais": "Alemania",
-    "bandera": "🇩🇪",
-    "hora": "14:00",
-    "fecha": "2026-12-13",
-    "lugar": "Rauchstraße 1, Tiergarten, Berlín, Alemania",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Colectivos de solidaridad internacionalista"
-    ],
-    "motivo": "Concentración de solidaridad con Aleksey Makarov, refugiado ruso en Suecia al que se le negó la nacionalidad y se le retiró el documento de viaje, para exigir libertad de circulación y la aprobación de su solicitud de ciudadanía.",
-    "status": "convocada",
-    "lat": 52.509,
-    "lng": 13.366,
-    "fuentes": [
-      "https://demopin.app/event/18103"
-    ],
-    "createdAt": "2026-12-13T08:04:20.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
-  },
-  {
-    "id": "ar-2026-12-13-movilizacion-autovia-ya-azul",
+    "id": "ar-2026-12-14-marcha-puestos-trabajo-rio-tercero",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "hora": "18:00",
-    "fecha": "2026-12-13",
-    "lugar": "Cruce de Avenida Piazza y Ruta Nacional 3, Azul, Buenos Aires",
+    "fecha": "2026-12-14",
+    "lugar": "Sede del Sindicato Químico, Peñaloza 78, barrio Belgrano, hacia calles céntricas de Río Tercero, Córdoba",
     "tipoAccion": "movilizacion",
     "organizaciones": [
-      "Vecinos Autoconvocados de Azul (Autovía Ya)",
-      "Fundación CEDA",
-      "Estrellas Amarillas"
+      "Sindicato Químico",
+      "ATE",
+      "UOM",
+      "Camioneros",
+      "Luz y Fuerza",
+      "Gastronómicos",
+      "UOCRA",
+      "Aceiteros",
+      "Salud",
+      "UPCN",
+      "APDH Regional Río Tercero"
     ],
-    "motivo": "Última movilización del año bajo la consigna \"Autovía Ya\" para exigir la construcción de la doble vía en la Ruta Nacional 3, denunciar el deterioro y la peligrosidad del corredor y rechazar las nuevas cabinas de peaje sin una solución integral para todo el trayecto.",
+    "motivo": "Marcha bajo la consigna \"El futuro nos convoca\" en defensa de los puestos de trabajo, las pymes, las industrias y el comercio local, frente a los despidos y el cierre de plantas como la de Petroquímica Río Tercero.",
     "status": "convocada",
-    "lat": -36.782,
-    "lng": -59.865,
+    "lat": -32.1739,
+    "lng": -64.1143,
     "fuentes": [
-      "https://fmalpha.com.ar/vecinos-autoconvocados-de-azul-convocan-a-la-ultima-movilizacion-del-ano-por-la-autovia-en-la-ruta-3/",
-      "https://cdnoticias.com/index.php/2026/12/12/manifestacion-en-reclamo-por-la-autovia-de-ruta-3-en-azul/"
+      "https://diarioriotercero.com.ar/convocan-a-marchar-por-las-fuentes-de-trabajo-y-por-las-pymes-el-lunes-14-de-diciembre-a-las-18/",
+      "https://monitorgremial.com.ar/rio-tercero-petroquimica-confirma-125-despidos-y-la-preocupacion-se-extiende-a-la-fabrica-militar/"
     ],
-    "createdAt": "2026-12-13T08:07:42.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
+    "createdAt": "2026-12-14T00:01:59.000Z",
+    "updatedAt": "2026-12-14T00:05:02Z"
   },
   {
-    "id": "ar-2026-12-13-justicia-por-escalada-remedios",
+    "id": "ar-2026-12-14-vecinos-inseguridad-tandil",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
-    "hora": "18:30",
-    "fecha": "2026-12-13",
-    "lugar": "Beltrán e Iberlucea, Remedios de Escalada, Lanús, Buenos Aires",
+    "hora": "20:00",
+    "fecha": "2026-12-14",
+    "lugar": "Explanada del Palacio Municipal, Tandil, Buenos Aires",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Asamblea de Vecinos de Remedios de Escalada",
-      "Familiares y amigos de las víctimas"
+      "Vecinos autoconvocados por la inseguridad en Tandil"
     ],
-    "motivo": "Acto homenaje y reclamo de justicia al cumplirse un mes de la explosión de gas de Metrogas, bajo la consigna \"Justicia por Escalada\", para recordar a los operarios fallecidos y a los damnificados y exigir que se determinen las responsabilidades de Metrogas y del Estado.",
+    "motivo": "Movilización para juntar firmas y entregar una carta abierta al intendente Miguel Ángel Lunghi por el aumento de los hechos de inseguridad, y para reclamar mayor patrullaje y coordinación con las fuerzas provinciales.",
     "status": "convocada",
-    "lat": -34.724,
-    "lng": -58.397,
+    "lat": -37.3286,
+    "lng": -59.1359,
     "fuentes": [
-      "https://noticiasargentinas.com/sociedad/a-un-mes-de-la-explosion-en-remedios-de-escalada--realizaran-un-homenaje-en-memoria-de-las-victimas_a6b1c168807e95c9cb8164a54",
-      "https://elsolnoticias.com.ar/convocan-a-un-homenaje-por-la-explosion-en-escalada/",
-      "https://dataconurbano.net/sociedad/remedios-de-escalada-nuevo-susto-frente-al-punto-cero-de-la-explosion-y-convocatoria-a-un-acto-homenaje-a-un-mes-de-la-tragedia/",
-      "https://www.infoquilmes.com.ar/noticias/57360-familiares-del-quilmeno-que-murio-tras-la-explosion-de-gas-en-lanus-marcharan-para-pedir-justicia/"
+      "https://www.lu22.com.ar/2026/12/12/se-movilizaran-hasta-la-municipalidad-para-pedirle-al-gobierno-mas-seguridad"
     ],
-    "createdAt": "2026-12-13T08:07:42.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
+    "createdAt": "2026-12-14T00:01:59.000Z",
+    "updatedAt": "2026-12-14T00:05:02Z"
   },
   {
-    "id": "ar-2026-12-13-marbrazo-comodoro-rivadavia",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "10:00",
-    "fecha": "2026-12-13",
-    "lugar": "Costanera de Comodoro Rivadavia, Chubut",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Surfistas locales de Comodoro Rivadavia",
-      "Vecinos y vecinas autoconvocados"
-    ],
-    "motivo": "Marbrazo, un abrazo al mar para visibilizar el daño ambiental tras el incendio en PECOM y el derrame de líquidos que llegó a la costa, y para reclamar información clara, mediciones públicas y cuidado de la salud y del ambiente.",
-    "status": "convocada",
-    "lat": -45.8637,
-    "lng": -67.4797,
-    "fuentes": [
-      "https://www.diariocronica.com.ar/noticias/2026/12/12/183007-marbrazo-un-abrazo-al-mar-este-domingo-en-la-costanera"
-    ],
-    "createdAt": "2026-12-13T08:07:42.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
-  },
-  {
-    "id": "ar-2026-12-13-mesa-socioambiental-comodoro",
-    "seccion": "protestas_ar",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "hora": "14:00",
-    "fecha": "2026-12-13",
-    "lugar": "Parque de la Ciudad, Kilómetro 3, Comodoro Rivadavia, Chubut",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Mesa Socioambiental de Comodoro Rivadavia"
-    ],
-    "motivo": "Jornada comunitaria para visibilizar los pasivos ambientales, reunir firmas y testimonios de vecinos afectados y presentar un estudio sobre la situación ambiental local, para que el problema deje de tratarse solo ante emergencias y tenga respuestas sostenidas.",
-    "status": "convocada",
-    "lat": -45.839,
-    "lng": -67.472,
-    "fuentes": [
-      "https://lapostacomodorense.com.ar/2026/12/11/pasivos-ambientales-en-comodoro-convocan-a-una-jornada-para-reunir-firmas-y-testimonios-de-los-vecinos/"
-    ],
-    "createdAt": "2026-12-13T08:07:42.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
-  },
-  {
-    "id": "ar-2026-12-13-reclamo-viviendas-monte-grande",
+    "id": "ar-2026-12-14-paro-nacional-docente-ctera",
     "seccion": "protestas_ar",
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "hora": "",
-    "fecha": "2026-12-13",
-    "lugar": "Club Obrero de Monte Grande, Esteban Echeverría, Buenos Aires",
-    "tipoAccion": "concentracion",
+    "fecha": "2026-12-14",
+    "lugar": "Plaza del Congreso de la Nación, Ciudad Autónoma de Buenos Aires (movilizaciones en todo el país)",
+    "tipoAccion": "huelga",
     "organizaciones": [
-      "Asamblea por la Recuperación de Tierras de Guernica",
-      "Comisión de Mujeres Guernica",
-      "Elenco Anfibio"
+      "CTERA",
+      "CONADU",
+      "CONADU Histórica",
+      "CGT",
+      "Frente Sindical Universitario",
+      "SUTEBA",
+      "AMET",
+      "UDA",
+      "Sadop",
+      "CEA"
     ],
-    "motivo": "Jornada cultural y de organización bajo la consigna \"La propiedad es la maldición de la hermandad: frente al ajuste, organización y lucha colectiva\", para reclamar la entrega efectiva de viviendas a las familias que firmaron actas de preadjudicación en 2021 y siguen esperando.",
+    "motivo": "Paro nacional docente de 24 horas con movilización contra el ajuste y el desfinanciamiento educativo; reclaman la paritaria nacional docente y universitaria, la restitución del FONID, el cumplimiento de la Ley de Financiamiento Universitario y el rechazo a la Ley de Libertad Educativa.",
     "status": "convocada",
-    "lat": -34.816,
-    "lng": -58.467,
+    "lat": -34.6097,
+    "lng": -58.3925,
     "fuentes": [
-      "https://dataconurbano.net/politica/monte-grande-jornada-cultural-y-reclamo-por-viviendas-con-una-obra-de-norman-briski-en-el-club-obrero/"
+      "https://canal3necochea.com/nota/1256/la-comunidad-educativa-vuelve-a-movilizarse-contra-el-ajuste-impulsado-por-el-gobierno/",
+      "https://monitorgremial.com.ar/paro-nacional-docente-y-marcha-federal-educativa/"
     ],
-    "createdAt": "2026-12-13T08:07:42.000Z",
-    "updatedAt": "2026-12-13T08:11:23Z"
+    "createdAt": "2026-12-14T00:01:59.000Z",
+    "updatedAt": "2026-12-14T00:05:02Z"
   }
 ]
