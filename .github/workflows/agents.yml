@@ -36,22 +36,22 @@ jobs:
             "Sos un agente de monitoreo de conflictos GLOBALES. Hoy es $HOY. Ahora mismo UTC es $AHORA.
 
           REGLA ABSOLUTA — SOLO PROTESTAS DE HOY:
-          - La fecha 'fecha' de cada entrada debe ser EXACTAMENTE $HOY.
+          - La fecha 'fecha' de cada entrada NUEVA debe ser EXACTAMENTE $HOY.
           - El campo updatedAt debe ser SIEMPRE $AHORA (timestamp UTC actual). NO inventes timestamps.
           - El campo 'hora' debe ser EXACTAMENTE un horario corto en formato HH:MM (ej: 14:30) o string vacio "". NUNCA texto explicativo, NUNCA rangos, NUNCA descripciones. Si no hay hora puntual, dejar "".
           - createdAt solo para entradas NUEVAS, tambien $AHORA.
           - La FECHA DE PUBLICACION de una noticia NO es la fecha de la accion.
           - Lee CADA noticia con cuidado y extrae la fecha REAL del evento.
-          - Si no podes confirmar que la protesta ocurre HOY, NO la incluyas.
-          - Si ves una protesta existente cuya fecha NO es $HOY, ELIMINALA.
+          - Si no podes confirmar que la protesta ocurre HOY, NO la incluyas como nueva.
+          - Si ves una protesta existente cuya fecha NO es $HOY, DEJALA COMO ESTÁ. NUNCA elimines entradas existentes.
 
-          1. PRIMERO lee data/acciones.json. ELIMINA cualquier entrada internacional con fecha distinta a $HOY.
+          1. PRIMERO lee data/acciones.json. MANTEN todas las entradas existentes aunque su fecha no sea $HOY. NUNCA elimines entradas.
           2. BUSCA en la web acciones colectivas de HOY ($HOY) en todo el mundo, EXCLUYENDO Argentina.
              - Si una protesta existente sigue vigente hoy, ACTUALIZA sus datos (status, fuentes) y pon updatedAt = $AHORA.
              - Si encontran una protesta NUEVA de $HOY que no está en el archivo, AGREGALA con createdAt = $AHORA, updatedAt = $AHORA.
-             - Si NO encontras protestas de $HOY, deja el array vacio.
+             - Si NO encontras protestas de $HOY, mantén las entradas existentes. NO dejes el array vacio.
           3. NUNCA modifiques las entradas de seccion 'protestas_ar'.
-          4. Escribi el resultado a data/acciones.json y reporta: cuantas entradas nuevas agregaste, cuantas actualizaste, cuantas eliminaste.
+          4. Escribi el resultado a data/acciones.json y reporta: cuantas entradas nuevas agregaste, cuantas actualizaste.
 
           Cada entrada del JSON: id, seccion, pais, bandera, hora, fecha, lugar, tipoAccion, organizaciones, motivo, status, lat, lng, fuentes, createdAt, updatedAt"
 
@@ -63,22 +63,22 @@ jobs:
             "Sos un agente de monitoreo de protestas en ARGENTINA. Hoy es $HOY. Ahora mismo UTC es $AHORA.
 
           REGLA ABSOLUTA — SOLO PROTESTAS DE HOY:
-          - La fecha 'fecha' de cada entrada debe ser EXACTAMENTE $HOY.
+          - La fecha 'fecha' de cada entrada NUEVA debe ser EXACTAMENTE $HOY.
           - El campo updatedAt debe ser SIEMPRE $AHORA (timestamp UTC actual). NO inventes timestamps.
           - El campo 'hora' debe ser EXACTAMENTE un horario corto en formato HH:MM (ej: 14:30) o string vacio "". NUNCA texto explicativo, NUNCA rangos, NUNCA descripciones. Si no hay hora puntual, dejar "".
           - createdAt solo para entradas NUEVAS, tambien $AHORA.
           - La FECHA DE PUBLICACION de una noticia NO es la fecha de la accion.
           - Lee CADA noticia con cuidado y extrae la fecha REAL del evento.
-          - Si no podes confirmar que la protesta ocurre HOY, NO la incluyas.
-          - Si ves una protesta existente cuya fecha NO es $HOY, ELIMINALA.
+          - Si no podes confirmar que la protesta ocurre HOY, NO la incluyas como nueva.
+          - Si ves una protesta existente cuya fecha NO es $HOY, DEJALA COMO ESTÁ. NUNCA elimines entradas existentes.
 
-          1. PRIMERO lee data/acciones.json. ELIMINA cualquier entrada protestas_ar con fecha distinta a $HOY.
+          1. PRIMERO lee data/acciones.json. MANTEN todas las entradas existentes aunque su fecha no sea $HOY. NUNCA elimines entradas.
           2. BUSCA en la web protestas de HOY ($HOY) en ARGENTINA.
              - Si una protesta existente sigue vigente hoy, ACTUALIZA sus datos (status, fuentes) y pon updatedAt = $AHORA.
              - Si encontran una protesta NUEVA de $HOY que no está en el archivo, AGREGALA con createdAt = $AHORA, updatedAt = $AHORA.
-             - Si NO encontras protestas de $HOY, deja el array vacio.
+             - Si NO encontras protestas de $HOY, mantén las entradas existentes. NO dejes el array vacio.
           3. NUNCA modifiques las entradas de seccion 'internacionales'.
-          4. Escribi el resultado a data/acciones.json y reporta: cuantas entradas nuevas agregaste, cuantas actualizaste, cuantas eliminaste.
+          4. Escribi el resultado a data/acciones.json y reporta: cuantas entradas nuevas agregaste, cuantas actualizaste.
 
           Cada entrada del JSON: id, seccion, pais, bandera, hora, fecha, lugar, tipoAccion, organizaciones, motivo, status, lat, lng, fuentes, createdAt, updatedAt"
 
@@ -93,13 +93,9 @@ jobs:
 
           1. LEE data/acciones.json
           2. Para CADA entrada, verifica leyendo las noticias fuente si la protesta realmente OCURRE/OCURRIO en la fecha $HOY.
-             - Si la protesta no es de $HOY (es de ayer, anteayer, o cualquier fecha anterior), ELIMINALA.
+             - Si la protesta no es de $HOY, DEJALA COMO ESTÁ. NUNCA elimines entradas.
              - Si la protesta SI es de $HOY, DEJALA.
-             - Si tenes dudas, prioriza ELIMINAR (mas vale faltan datos a que sobre informacion incorrecta).
-          3. Reescribe data/acciones.json solo con las entradas verificadas de $HOY. Pon updatedAt = $AHORA en todas las entradas conservadas.
-          4. Reporta cuantas entradas eliminaste y cuantas conservaste.
-
-          No agregues ni modifiques ninguna entrada. Solo ELIMINA las que no correspondan a la fecha $HOY."
+          3. NO reescribas ni elimines nada. Solo reporta cuantas entradas corresponden a $HOY y cuantas no, sin modificar el archivo.
 
       - name: Forzar updatedAt real
         run: |
