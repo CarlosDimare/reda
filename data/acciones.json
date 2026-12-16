@@ -1,340 +1,238 @@
 [
   {
-    "id": "au-2026-12-15-protesta-diaria-town-hall-sydney",
-    "seccion": "internacionales",
-    "pais": "Australia",
-    "bandera": "🇦🇺",
-    "hora": "17:00",
-    "fecha": "2026-12-15",
-    "lugar": "Sydney Town Hall, 483 George St, Sydney, NSW",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Genocide Protest Every Single Day (convocatoria ciudadana)"
-    ],
-    "motivo": "Protesta diaria para exigir rendición de cuentas a políticos australianos por vínculos con Israel y pedir el fin del genocidio en Gaza.",
-    "status": "convocada",
-    "lat": -33.8732,
-    "lng": 151.2066,
-    "fuentes": [
-      "https://events.humanitix.com/genocide-protest-every-single-day"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "de-2026-12-15-demostracion-tagx-rigaer94-berlin",
+    "id": "de-2026-12-16-huelga-manifestacion-charite-berlin",
     "seccion": "internacionales",
     "pais": "Alemania",
     "bandera": "🇩🇪",
-    "hora": "19:00",
-    "fecha": "2026-12-15",
-    "lugar": "Wismarplatz, Friedrichshain, Berlín",
-    "tipoAccion": "movilizacion",
+    "hora": "11:00",
+    "fecha": "2026-12-16",
+    "lugar": "Luisenstr. 64 (Charité Campus Mitte), Berlín",
+    "tipoAccion": "huelga",
     "organizaciones": [
-      "Colectivos solidarios con Rigaer 94 / redes antirrepresivas de Berlín"
+      "Trabajadores de Charité (convocatoria sindical de huelga)"
     ],
-    "motivo": "Manifestación 'Tag X' contra el desalojo judicial anunciado de viviendas en Rigaer Straße 94 y en defensa de espacios de autoorganización.",
+    "motivo": "Manifestación en el marco de la huelga de trabajadores de Charité en Berlín.",
     "status": "convocada",
-    "lat": 52.5114,
-    "lng": 13.4631,
+    "lat": 52.5265,
+    "lng": 13.3769,
     "fuentes": [
-      "https://demo-ticker-berlin.org/?tribe_events=jede-raeumung-hat-ihren-preis-tagx-demonstration",
-      "https://demonstrations.org/en/events",
-      "https://www.planteenolijfboom.nl/demonstraties"
+      "https://demosheute.de/demo/demonstration-im-streik-der-charit-beschaeftigten-berlin-2026-12-16/",
+      "https://demonstrations.org/en/events"
     ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
   },
   {
-    "id": "lk-2026-12-15-protesta-pta-psta-colombo",
+    "id": "co-2026-12-16-marcha-motociclistas-bogota-soat-acpm",
     "seccion": "internacionales",
-    "pais": "Sri Lanka",
-    "bandera": "🇱🇰",
+    "pais": "Colombia",
+    "bandera": "🇨🇴",
     "hora": "",
-    "fecha": "2026-12-15",
-    "lugar": "Frente a la Oficina Presidencial, Colombo",
+    "fecha": "2026-12-16",
+    "lugar": "Biblioteca Pública Virgilio Barco, Av. Cra. 60 con Calle 57, Bogotá (y concentraciones en otras ciudades)",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Asociación de Motociclistas de Colombia (Asomocol)",
+      "Gremios de conductores"
+    ],
+    "motivo": "Movilización nacional contra la eventual eliminación del descuento del 50% al SOAT para motos/motocarros y el posible alza del ACPM en la Ley de Rescate Económico.",
+    "status": "convocada",
+    "lat": 4.6561,
+    "lng": -74.088,
+    "fuentes": [
+      "https://www.infobae.com/colombia/2026/12/15/motociclistas-convocan-marchas-en-bogota-y-otras-regiones-contra-cambios-al-soat-y-posible-alza-del-acpm-para-el-miercoles-16-de-diciembre/"
+    ],
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
+  },
+  {
+    "id": "ec-2026-12-16-planton-asamblea-nacional-quito-seguridad-social",
+    "seccion": "internacionales",
+    "pais": "Ecuador",
+    "bandera": "🇪🇨",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Asamblea Nacional, Quito",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Ilankai Tamil Arasu Katchi (ITAK)",
-      "Partidos políticos aliados"
+      "Unión Nacional de Educadores (UNE)",
+      "Frente Unitario de Trabajadores (FUT)"
     ],
-    "motivo": "Protesta para exigir la derogación total de la Prevention of Terrorism Act (PTA) y rechazar la propuesta Protection of the State from Terrorism Act (PSTA).",
-    "status": "en_curso",
-    "lat": 6.9319,
-    "lng": 79.8428,
-    "fuentes": [
-      "https://lankanewsweb.net/archives/317432/protest-outside-presidents-office-calls-for-repeal-of-pta-and-rejection-of-proposed-replacement-law/"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "gr-2026-12-15-huelga-taxis-atenas",
-    "seccion": "internacionales",
-    "pais": "Grecia",
-    "bandera": "🇬🇷",
-    "hora": "",
-    "fecha": "2026-12-15",
-    "lugar": "Atenas (huelga de 24 horas en el sector taxi)",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Sindicatos y asociaciones de taxistas de Atenas (SATA y otros gremios del sector)"
-    ],
-    "motivo": "Huelga de 24 horas contra la transición obligatoria a vehículos eléctricos sin infraestructura ni apoyo económico suficiente.",
-    "status": "en_curso",
-    "lat": 37.9838,
-    "lng": 23.7275,
-    "fuentes": [
-      "https://protesttracker.online/today",
-      "https://demopin.app/this-week"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "gr-2026-12-15-protestas-presupuesto-2027-atenas-salonica",
-    "seccion": "internacionales",
-    "pais": "Grecia",
-    "bandera": "🇬🇷",
-    "hora": "",
-    "fecha": "2026-12-15",
-    "lugar": "Atenas y Tesalónica",
-    "tipoAccion": "movilizacion",
-    "organizaciones": [
-      "Sindicatos y autoridades municipales convocantes"
-    ],
-    "motivo": "Movilizaciones contra el presupuesto estatal 2027 por el aumento del costo de vida, impuestos altos y recortes en gasto social.",
+    "motivo": "Plantón contra el proyecto de ley urgente que incluye reformas a aportes del IESS y descuentos sobre décimos salarios.",
     "status": "convocada",
-    "lat": 37.9838,
-    "lng": 23.7275,
+    "lat": -0.1807,
+    "lng": -78.4678,
     "fuentes": [
-      "https://protesttracker.online/today",
-      "https://demopin.app/today"
+      "https://www.prensa-latina.cu/2026/12/16/trabajadores-protestaran-contra-reforma-a-la-seguridad-social/"
     ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
   },
   {
-    "id": "it-2026-12-15-huelga-taxis-nacional-italia",
+    "id": "es-2026-12-16-paros-docentes-madrid-csif",
     "seccion": "internacionales",
-    "pais": "Italia",
-    "bandera": "🇮🇹",
-    "hora": "08:00",
-    "fecha": "2026-12-15",
-    "lugar": "Italia (alcance nacional)",
+    "pais": "España",
+    "bandera": "🇪🇸",
+    "hora": "09:00",
+    "fecha": "2026-12-16",
+    "lugar": "Comunidad de Madrid (centros públicos no universitarios)",
     "tipoAccion": "huelga",
     "organizaciones": [
-      "Sindicatos y organizaciones de taxistas"
+      "CSIF Educación Madrid"
     ],
-    "motivo": "Huelga nacional de taxistas convocada para el 15 de diciembre.",
+    "motivo": "Paros parciales docentes (09:00-11:00 y 17:00-19:00) en la enseñanza pública de la Comunidad de Madrid.",
     "status": "convocada",
-    "lat": 41.9028,
-    "lng": 12.4964,
+    "lat": 40.4168,
+    "lng": -3.7038,
     "fuentes": [
-      "https://demopin.app/today"
+      "https://www.catalunyainfo.com/en/guides/strikes-spain/"
     ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
   },
   {
-    "id": "it-2026-12-15-huelga-personal-enav-bolonia",
-    "seccion": "internacionales",
-    "pais": "Italia",
-    "bandera": "🇮🇹",
-    "hora": "00:00",
-    "fecha": "2026-12-15",
-    "lugar": "Aeropuerto de Bolonia (ENAV), Bolonia",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Personal de ENAV (control/servicios de navegación aérea)"
-    ],
-    "motivo": "Huelga del personal de ENAV en el aeropuerto de Bolonia con impacto en operaciones aéreas.",
-    "status": "en_curso",
-    "lat": 44.5354,
-    "lng": 11.2887,
-    "fuentes": [
-      "https://demopin.app/today"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "fr-2026-12-15-movilizaciones-seguridad-social-paris",
-    "seccion": "internacionales",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "",
-    "fecha": "2026-12-15",
-    "lugar": "Frente al Ministerio de Trabajo y Solidaridades, París (y movilizaciones en otras regiones)",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Intersindical de organismos de Seguridad Social (incluye CGT)"
-    ],
-    "motivo": "Jornada de huelga y concentraciones para reclamar aumento salarial (valor del punto) en los organismos de Seguridad Social.",
-    "status": "convocada",
-    "lat": 48.8566,
-    "lng": 2.3522,
-    "fuentes": [
-      "https://mavigilance.fr/jour/2026-12-15"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "fr-2026-12-15-huelga-trabajadores-ferroviarios-linea-l-paris",
-    "seccion": "internacionales",
-    "pais": "Francia",
-    "bandera": "🇫🇷",
-    "hora": "",
-    "fecha": "2026-12-15",
-    "lugar": "Red Transilien Línea L / Île-de-France, París",
-    "tipoAccion": "huelga",
-    "organizaciones": [
-      "Trabajadores ferroviarios de la Línea L (movilización sindical)"
-    ],
-    "motivo": "Huelga por el traspaso de personal a una nueva filial en el marco de la apertura a la competencia ferroviaria.",
-    "status": "en_curso",
-    "lat": 48.876,
-    "lng": 2.325,
-    "fuentes": [
-      "https://mavigilance.fr/jour/2026-12-15",
-      "https://protesttracker.online/today"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "ca-2026-12-15-vigilia-paju-metro-mcgill-montreal",
-    "seccion": "internacionales",
-    "pais": "Canadá",
-    "bandera": "🇨🇦",
-    "hora": "16:00",
-    "fecha": "2026-12-15",
-    "lugar": "Estación de metro McGill (interior, junto a los torniquetes), Montreal, Quebec",
-    "tipoAccion": "vigilia",
-    "organizaciones": [
-      "Palestinian and Jewish Unity (PAJU)"
-    ],
-    "motivo": "Vigilia y distribución de materiales en solidaridad con el pueblo palestino.",
-    "status": "convocada",
-    "lat": 45.5048,
-    "lng": -73.5772,
-    "fuentes": [
-      "https://paju.org/event/vigile-et-diffusion-paju-palestine-mardi-15-decembre-a-16h-au-metro-mcgill/"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "us-2026-12-15-standout-consulado-israel-boston",
+    "id": "us-2026-12-16-rally-seiu-brookside-kingston-ny",
     "seccion": "internacionales",
     "pais": "Estados Unidos",
     "bandera": "🇺🇸",
-    "hora": "12:00",
-    "fecha": "2026-12-15",
-    "lugar": "1 Washington St, frente al consulado israelí, Boston, MA",
+    "hora": "15:00",
+    "fecha": "2026-12-16",
+    "lugar": "ARC of Mid-Hudson, 471 Albany Ave, Kingston, NY",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Boston Coalition for Palestine",
-      "Jewish Voice for Peace Boston"
+      "SEIU 200",
+      "New York State AFL-CIO"
     ],
-    "motivo": "Concentración semanal para exigir el fin del genocidio, la limpieza étnica y el hambre en Gaza.",
+    "motivo": "Rally en apoyo al personal de Brookside School por mejoras salariales y contrato tras meses de negociación.",
     "status": "convocada",
-    "lat": 42.3587,
-    "lng": -71.0575,
+    "lat": 41.9365,
+    "lng": -73.9982,
     "fuentes": [
-      "https://www.findaprotest.info/event/boston/dbb96493-a101-4a3c-a0f9-f9ea735e5005"
+      "https://www.semperincolumem.com/protests/2026-12-16"
     ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
   },
   {
-    "id": "gb-2026-12-15-protesta-ovo-hydro-glasgow",
+    "id": "in-2026-12-16-huelga-buses-punjab-punbus-prtc",
     "seccion": "internacionales",
-    "pais": "Reino Unido",
-    "bandera": "🇬🇧",
-    "hora": "17:30",
-    "fecha": "2026-12-15",
-    "lugar": "OVO Hydro, Glasgow",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Punjab (estatal, paros en depósitos y paradas; servicios PUNBUS/PRTC)",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Trabajadores contractuales de Punjab Roadways, PUNBUS y PRTC"
+    ],
+    "motivo": "Huelga total estatal por regularización laboral, promociones y retiro de causas contra sindicalistas; suspensión de servicios de buses gubernamentales.",
+    "status": "en_curso",
+    "lat": 31.1471,
+    "lng": 75.3412,
+    "fuentes": [
+      "https://awaazpunjab.com/news/punjab-punbus-prtc-bus-strike-dec16-night-services-stopped-dec15"
+    ],
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
+  },
+  {
+    "id": "it-2026-12-16-huelga-ferroviaria-italo-nacional",
+    "seccion": "internacionales",
+    "pais": "Italia",
+    "bandera": "🇮🇹",
+    "hora": "03:00",
+    "fecha": "2026-12-16",
+    "lugar": "Italia (alcance nacional, servicio ferroviario Italo NTV)",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "UILT-UIL",
+      "FILT-CGIL",
+      "FIT-CISL",
+      "UGL Ferrovieri",
+      "FAST-Confsal"
+    ],
+    "motivo": "Huelga del personal operativo y de equipos de Italo NTV por mejores condiciones laborales, salarios, aportes previsionales y licencias parentales.",
+    "status": "en_curso",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "fuentes": [
+      "https://scioperiitalia.it/en/italy-strike-today",
+      "https://demopin.app/today",
+      "https://protesttracker.online/today"
+    ],
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
+  },
+  {
+    "id": "it-2026-12-16-huelga-transporte-publico-napoles-anm",
+    "seccion": "internacionales",
+    "pais": "Italia",
+    "bandera": "🇮🇹",
+    "hora": "11:00",
+    "fecha": "2026-12-16",
+    "lugar": "Nápoles, Campania (servicio ANM)",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "FILT-CGIL",
+      "FIT-CISL",
+      "UILT-UIL",
+      "UGL-FNA",
+      "FAISA-CISAL"
+    ],
+    "motivo": "Paro del transporte público local de ANM en Nápoles (11:00-15:00).",
+    "status": "convocada",
+    "lat": 40.8518,
+    "lng": 14.2681,
+    "fuentes": [
+      "https://scioperiitalia.it/en/strike/2026-12-16-public-transport-personale-soc-anm-di-napoli-8586",
+      "https://demopin.app/today"
+    ],
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
+  },
+  {
+    "id": "pt-2026-12-16-concentracion-cgtp-lisboa-injusticas-desigualdades",
+    "seccion": "internacionales",
+    "pais": "Portugal",
+    "bandera": "🇵🇹",
+    "hora": "17:00",
+    "fecha": "2026-12-16",
+    "lugar": "Arco da Rua Augusta, Lisboa",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Palestine Solidarity Movement"
+      "União dos Sindicatos de Lisboa (CGTP-IN)"
     ],
-    "motivo": "Protesta contra la actuación de Boy George en el OVO Hydro y pedido de no dar plataforma a artistas acusados de apoyar el genocidio.",
+    "motivo": "Acción pública de protesta y denuncia contra injusticias y desigualdades sociales.",
     "status": "convocada",
-    "lat": 55.8609,
-    "lng": -4.2852,
+    "lat": 38.7087,
+    "lng": -9.1368,
     "fuentes": [
-      "https://www.findaprotest.info/event/glasgow/evt-blk-0e7d7df090872b82"
+      "https://cgtp.pt/en/accao-e-luta"
     ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
   },
   {
-    "id": "no-2026-12-15-vigilia-sanciones-israel-oslo",
-    "seccion": "internacionales",
-    "pais": "Noruega",
-    "bandera": "🇳🇴",
-    "hora": "10:00",
-    "fecha": "2026-12-15",
-    "lugar": "Regjeringskvartalet (barrio gubernamental), Oslo",
-    "tipoAccion": "vigilia",
-    "organizaciones": [
-      "Aksjonsgruppa for Palestina (Grupo de Acción por Palestina)"
-    ],
-    "motivo": "Vigilia para exigir sanciones a Israel.",
-    "status": "convocada",
-    "lat": 59.9156,
-    "lng": 10.7461,
-    "fuentes": [
-      "https://qudsnet.com/agenda/event/1001/%D9%88%D9%82%D9%81%D8%A9-%D8%A3%D9%88%D8%B3%D9%84%D9%88-%D9%84%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%B5%D8%A8%D8%A7%D8%AD-15-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "se-2026-12-15-accion-boicot-israel-vallingby-estocolmo",
-    "seccion": "internacionales",
-    "pais": "Suecia",
-    "bandera": "🇸🇪",
-    "hora": "15:30",
-    "fecha": "2026-12-15",
-    "lugar": "Vällingby torg, Estocolmo",
+    "id": "ar-2026-12-16-concentracion-alpat-san-antonio-oeste",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Frente al municipio de San Antonio Oeste, Río Negro (protesta también en Ruta 251)",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "Aktionsgruppen Bojkotta Israel för ett fritt Palestina",
-      "Jakobsbergsgruppen"
+      "Trabajadores de Álcalis de la Patagonia (ALPAT)",
+      "Gremio de petroquímicos"
     ],
-    "motivo": "Acción callejera para promover el boicot a Israel y denunciar la continuidad del genocidio y crímenes contra el pueblo palestino.",
-    "status": "convocada",
-    "lat": 59.363,
-    "lng": 17.8721,
+    "motivo": "Reclamo por crisis en ALPAT, salarios impagos y deuda salarial; pedido de asistencia y respuestas ante la situación de la planta.",
+    "status": "en_curso",
+    "lat": -40.7316,
+    "lng": -64.9475,
     "fuentes": [
-      "https://www.palestinagruppenstockholm.se/kalendarium"
+      "https://www.rionegro.com.ar/politica/alpat-la-protesta-continua-y-la-crisis-llega-a-la-legislatura-con-propuesta-de-una-asistencia-temporaria-para-sus-trabajadores/"
     ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
-  },
-  {
-    "id": "nl-2026-12-15-sit-in-estacion-hilversum",
-    "seccion": "internacionales",
-    "pais": "Países Bajos",
-    "bandera": "🇳🇱",
-    "hora": "17:30",
-    "fecha": "2026-12-15",
-    "lugar": "Estación de Hilversum, Hilversum",
-    "tipoAccion": "concentracion",
-    "organizaciones": [
-      "Convocatoria local solidaria con Palestina (sit-in semanal)"
-    ],
-    "motivo": "Sentada semanal en solidaridad con Palestina.",
-    "status": "convocada",
-    "lat": 52.2266,
-    "lng": 5.181,
-    "fuentes": [
-      "https://www.planteenolijfboom.nl/demonstraties"
-    ],
-    "createdAt": "2026-12-15T11:09:29.000Z",
-    "updatedAt": "2026-12-15T11:14:53Z"
+    "createdAt": "2026-12-16T05:11:42.000Z",
+    "updatedAt": "2026-12-16T05:13:54Z"
   }
 ]
