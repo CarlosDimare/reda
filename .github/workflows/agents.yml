@@ -2,7 +2,7 @@ name: Reda Agents — Actualizar Portal
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 * * * *"  # cada hora
   workflow_dispatch:
 
 permissions:
@@ -35,7 +35,7 @@ jobs:
           npx --yes -p opencode-ai opencode run --dangerously-skip-permissions \
             "Sos un agente de monitoreo de conflictos GLOBALES. Hoy es $HOY. Ahora mismo UTC es $AHORA.
 
-          REGLA ABSOLUTA — SOLO PROTESTAS DE HOY:
+          REGLA ABSOLUTA — BUSCAR NUEVAS Y ACTUALIZAR EXISTENTES:
           - La fecha 'fecha' de cada entrada NUEVA debe ser EXACTAMENTE $HOY.
           - El campo updatedAt debe ser SIEMPRE $AHORA (timestamp UTC actual). NO inventes timestamps.
           - El campo 'hora' debe ser EXACTAMENTE un horario corto en formato HH:MM (ej: 14:30) o string vacio "". NUNCA texto explicativo, NUNCA rangos, NUNCA descripciones. Si no hay hora puntual, dejar "".
@@ -44,6 +44,7 @@ jobs:
           - Lee CADA noticia con cuidado y extrae la fecha REAL del evento.
           - Si no podes confirmar que la protesta ocurre HOY, NO la incluyas como nueva.
           - Si ves una protesta existente cuya fecha NO es $HOY, DEJALA COMO ESTÁ. NUNCA elimines entradas existentes.
+          - Si una protesta existente sigue vigente (en curso o programada), ACTUALIZA sus datos (status, fuentes, lugar, motivo) y pon updatedAt = $AHORA.
 
           1. PRIMERO lee data/acciones.json. MANTEN todas las entradas existentes aunque su fecha no sea $HOY. NUNCA elimines entradas.
           2. BUSCA en la web acciones colectivas de HOY ($HOY) en todo el mundo, EXCLUYENDO Argentina.
@@ -62,7 +63,7 @@ jobs:
           npx --yes -p opencode-ai opencode run --dangerously-skip-permissions \
             "Sos un agente de monitoreo de protestas en ARGENTINA. Hoy es $HOY. Ahora mismo UTC es $AHORA.
 
-          REGLA ABSOLUTA — SOLO PROTESTAS DE HOY:
+          REGLA ABSOLUTA — BUSCAR NUEVAS Y ACTUALIZAR EXISTENTES:
           - La fecha 'fecha' de cada entrada NUEVA debe ser EXACTAMENTE $HOY.
           - El campo updatedAt debe ser SIEMPRE $AHORA (timestamp UTC actual). NO inventes timestamps.
           - El campo 'hora' debe ser EXACTAMENTE un horario corto en formato HH:MM (ej: 14:30) o string vacio "". NUNCA texto explicativo, NUNCA rangos, NUNCA descripciones. Si no hay hora puntual, dejar "".
@@ -71,6 +72,7 @@ jobs:
           - Lee CADA noticia con cuidado y extrae la fecha REAL del evento.
           - Si no podes confirmar que la protesta ocurre HOY, NO la incluyas como nueva.
           - Si ves una protesta existente cuya fecha NO es $HOY, DEJALA COMO ESTÁ. NUNCA elimines entradas existentes.
+          - Si una protesta existente sigue vigente (en curso o programada), ACTUALIZA sus datos (status, fuentes, lugar, motivo) y pon updatedAt = $AHORA.
 
           1. PRIMERO lee data/acciones.json. MANTEN todas las entradas existentes aunque su fecha no sea $HOY. NUNCA elimines entradas.
           2. BUSCA en la web protestas de HOY ($HOY) en ARGENTINA.
