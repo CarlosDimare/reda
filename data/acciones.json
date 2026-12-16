@@ -12,7 +12,7 @@
       "Trabajadores de Charité (convocatoria sindical de huelga)"
     ],
     "motivo": "Manifestación en el marco de la huelga de trabajadores de Charité en Berlín.",
-    "status": "convocada",
+    "status": "en_curso",
     "lat": 52.5265,
     "lng": 13.3769,
     "fuentes": [
@@ -20,53 +20,81 @@
       "https://demonstrations.org/en/events"
     ],
     "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
     "id": "co-2026-12-16-marcha-motociclistas-bogota-soat-acpm",
     "seccion": "internacionales",
     "pais": "Colombia",
     "bandera": "🇨🇴",
-    "hora": "",
+    "hora": "10:00",
     "fecha": "2026-12-16",
     "lugar": "Biblioteca Pública Virgilio Barco, Av. Cra. 60 con Calle 57, Bogotá (y concentraciones en otras ciudades)",
     "tipoAccion": "movilizacion",
     "organizaciones": [
       "Asociación de Motociclistas de Colombia (Asomocol)",
+      "S.O.S. Motocultura",
       "Gremios de conductores"
     ],
     "motivo": "Movilización nacional contra la eventual eliminación del descuento del 50% al SOAT para motos/motocarros y el posible alza del ACPM en la Ley de Rescate Económico.",
-    "status": "convocada",
+    "status": "en_curso",
     "lat": 4.6561,
     "lng": -74.088,
     "fuentes": [
-      "https://www.infobae.com/colombia/2026/12/15/motociclistas-convocan-marchas-en-bogota-y-otras-regiones-contra-cambios-al-soat-y-posible-alza-del-acpm-para-el-miercoles-16-de-diciembre/"
+      "https://www.infobae.com/colombia/2026/12/15/motociclistas-convocan-marchas-en-bogota-y-otras-regiones-contra-cambios-al-soat-y-posible-alza-del-acpm-para-el-miercoles-16-de-diciembre/",
+      "https://www.semana.com/vehiculos/articulo/gremio-de-motociclistas-amenaza-con-movilizaciones-para-este-16-de-diciembre-estas-son-sus-razones/202652/",
+      "https://publimotos.com/actualidad/protesta-de-motociclistas-16-de-diciembre-soat-hora-cero/"
     ],
     "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "co-2026-12-16-concentracion-sintraunicol-ministerio-educacion-bogota",
+    "seccion": "internacionales",
+    "pais": "Colombia",
+    "bandera": "🇨🇴",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Ministerio de Educación Nacional, Bogotá",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "SINTRAUNICOL (Sindicato Nacional de Trabajadores Universitarios y Empleados de Colombia)"
+    ],
+    "motivo": "Plantón sindical de trabajadores universitarios frente al Ministerio de Educación en reclamo de respuestas del Gobierno; organizaciones de derechos humanos denunciaron la llegada del ESMAD al lugar.",
+    "status": "en_curso",
+    "lat": 4.6335,
+    "lng": -74.0645,
+    "fuentes": [
+      "https://pbicanada.org/2026/12/16/nomadesc-calls-for-support-as-esmad-riot-police-arrive-at-protest-outside-the-ministry-of-national-education-in-bogota/"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
     "id": "ec-2026-12-16-planton-asamblea-nacional-quito-seguridad-social",
     "seccion": "internacionales",
     "pais": "Ecuador",
     "bandera": "🇪🇨",
-    "hora": "",
+    "hora": "10:00",
     "fecha": "2026-12-16",
     "lugar": "Asamblea Nacional, Quito",
     "tipoAccion": "concentracion",
     "organizaciones": [
       "Unión Nacional de Educadores (UNE)",
-      "Frente Unitario de Trabajadores (FUT)"
+      "Frente Unitario de Trabajadores (FUT)",
+      "Confederación Ecuatoriana de Organizaciones Sindicales Libres (CEOSL)"
     ],
     "motivo": "Plantón contra el proyecto de ley urgente que incluye reformas a aportes del IESS y descuentos sobre décimos salarios.",
-    "status": "convocada",
+    "status": "en_curso",
     "lat": -0.1807,
     "lng": -78.4678,
     "fuentes": [
-      "https://www.prensa-latina.cu/2026/12/16/trabajadores-protestaran-contra-reforma-a-la-seguridad-social/"
+      "https://www.prensa-latina.cu/2026/12/16/trabajadores-protestaran-contra-reforma-a-la-seguridad-social/",
+      "https://www.primicias.ec/politica/asamblea-policia-protesta-ley-economica-urgente-sindicatos-primer-debate-139577/",
+      "https://www.teleamazonas.com/actualidad/noticias/economia/sindicalistas-asamblea-descuentos-decimos-135941/"
     ],
     "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
     "id": "es-2026-12-16-paros-docentes-madrid-csif",
@@ -81,14 +109,16 @@
       "CSIF Educación Madrid"
     ],
     "motivo": "Paros parciales docentes (09:00-11:00 y 17:00-19:00) en la enseñanza pública de la Comunidad de Madrid.",
-    "status": "convocada",
+    "status": "en_curso",
     "lat": 40.4168,
     "lng": -3.7038,
     "fuentes": [
-      "https://www.catalunyainfo.com/en/guides/strikes-spain/"
+      "https://www.csif.es/es/articulo/comunidaddemadrid/educacion/97621",
+      "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/10/09/BOCM-20261009-25.PDF",
+      "https://www.elconfidencial.com/espana/2026-12-16/huelga-profesores-madrid-piden-2-meses-hasta-cuando-estan-previstos-paros_4485352/"
     ],
     "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
     "id": "us-2026-12-16-rally-seiu-brookside-kingston-ny",
@@ -100,7 +130,7 @@
     "lugar": "ARC of Mid-Hudson, 471 Albany Ave, Kingston, NY",
     "tipoAccion": "concentracion",
     "organizaciones": [
-      "SEIU 200",
+      "SEIU 200 United",
       "New York State AFL-CIO"
     ],
     "motivo": "Rally en apoyo al personal de Brookside School por mejoras salariales y contrato tras meses de negociación.",
@@ -108,32 +138,149 @@
     "lat": 41.9365,
     "lng": -73.9982,
     "fuentes": [
-      "https://www.semperincolumem.com/protests/2026-12-16"
+      "https://protestusa.com/events/245794",
+      "https://www.findaprotest.info/event/kingston/697ad9ef-9918-41cf-a99c-7acf5f3d875f"
     ],
     "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
-    "id": "in-2026-12-16-huelga-buses-punjab-punbus-prtc",
+    "id": "us-2026-12-16-huelga-universidad-rochester-ny",
+    "seccion": "internacionales",
+    "pais": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "University of Rochester (Strong Memorial Hospital y River Campus), Rochester, NY",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Uniones representantes de 2.000 trabajadores de la Universidad de Rochester"
+    ],
+    "motivo": "Huelga de 24 horas por salarios, costos de seguro de salud y cambios en protecciones contra la discriminación; los sindicatos acusan a la universidad de negociar de mala fe.",
+    "status": "en_curso",
+    "lat": 43.1648,
+    "lng": -77.624,
+    "fuentes": [
+      "https://www.wxxinews.org/local-news/2026-12-16/unions-at-university-of-rochester-begin-24-hour-unfair-labor-practice-strike"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "fr-2026-12-16-huelga-ovhcloud-gravelines-roubaix-estrasburgo",
+    "seccion": "internacionales",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Centros de datos de OVHcloud en Gravelines, Roubaix y Estrasburgo",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "CGT OVHcloud",
+      "Solidaires Informatique"
+    ],
+    "motivo": "Huelga de técnicos por aumentos salariales, contratación, primas por astreintes y canicula, y salas de descanso; el movimiento se extendió a tres centros y continúa hoy.",
+    "status": "en_curso",
+    "lat": 51.0158,
+    "lng": 2.1355,
+    "fuentes": [
+      "https://www.bfmtv.com/economie/emploi/en-pic-la-temperature-peut-atteindre-les-50-c-l-ete-des-salaries-de-trois-datacenters-d-ov-hcloud-sont-en-greve-pour-de-meilleures-conditions-de-travail-et-remunerations_AV-202612160427.html",
+      "https://www.zdnet.fr/actualites/greve-chez-ovhcloud-derriere-la-prime-canicule-un-bras-de-fer-autour-de-la-chaleur-dans-les-datacenters-510206.htm",
+      "https://www.manifsendirect.fr/"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "fr-2026-12-16-huelga-tcl-lyon-metros-funiculares",
+    "seccion": "internacionales",
+    "pais": "Francia",
+    "bandera": "🇫🇷",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Red TCL, Lyon (líneas de metro A, B y D y funicular F1)",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "CGT RATP Dev Lyon"
+    ],
+    "motivo": "Huelga parcial en metros y funiculares en reclamo de un aumento salarial de 200 euros brutos mensuales; avec perturbaciones programadas durante el 16 de diciembre.",
+    "status": "en_curso",
+    "lat": 45.764,
+    "lng": 4.8357,
+    "fuentes": [
+      "https://tribunedelyon.fr/transports/tcl-les-metros-et-funiculaires-continuent-leur-greve-les-16-et-17-decembre/",
+      "https://www.tcl.fr/se-deplacer/infos-trafic-accessibilite/trafic/line%3ASYTNEX%3AA",
+      "https://www.lyonmag.com/article/155476/greve-tcl-a-lyon-de-nouvelles-perturbations-dans-le-metro-mercredi-et-jeudi"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "gb-2026-12-16-huelga-mitin-unite-elft-londres-alie-street",
+    "seccion": "internacionales",
+    "pais": "Reino Unido",
+    "bandera": "🇬🇧",
+    "hora": "08:00",
+    "fecha": "2026-12-16",
+    "lugar": "Alie Street, London E1 8DE",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Unite (East London Foundation Trust)"
+    ],
+    "motivo": "Huelga y mitin de trabajadores del East London NHS Foundation Trust.",
+    "status": "finalizada",
+    "lat": 51.5155,
+    "lng": -0.0746,
+    "fuentes": [
+      "https://www.counterfire.org/event/east-london-unite-elft-strike-and-rally/"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "in-2026-12-16-bandh-gorkhaland-darjeeling",
     "seccion": "internacionales",
     "pais": "India",
     "bandera": "🇮🇳",
-    "hora": "",
+    "hora": "06:00",
     "fecha": "2026-12-16",
-    "lugar": "Punjab (estatal, paros en depósitos y paradas; servicios PUNBUS/PRTC)",
+    "lugar": "Colinas de Darjeeling, Kalimpong y Kurseong, Bengala Occidental",
     "tipoAccion": "huelga",
     "organizaciones": [
-      "Trabajadores contractuales de Punjab Roadways, PUNBUS y PRTC"
+      "Gorkhaland Naulo Sangharsha Samiti (GNSS)"
     ],
-    "motivo": "Huelga total estatal por regularización laboral, promociones y retiro de causas contra sindicalistas; suspensión de servicios de buses gubernamentales.",
+    "motivo": "Cierre indefinido desde las 06:00 en reclamo de un estado separado de Gorkhaland y de una respuesta de los representantes electos.",
     "status": "en_curso",
-    "lat": 31.1471,
-    "lng": 75.3412,
+    "lat": 27.041,
+    "lng": 88.2663,
     "fuentes": [
-      "https://awaazpunjab.com/news/punjab-punbus-prtc-bus-strike-dec16-night-services-stopped-dec15"
+      "https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece",
+      "https://www.etvbharat.com/en/state/strike-demanding-gorkhaland-brings-normal-life-business-in-darjeeling-to-a-standstill-enn26121605349"
     ],
-    "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "in-2026-12-16-bandh-shi-yomi-arunachal",
+    "seccion": "internacionales",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "05:00",
+    "fecha": "2026-12-16",
+    "lugar": "Distrito de Shi Yomi, Arunachal Pradesh (Tato, Manigong, Rapum, Pidi y Mechukha)",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Shi Yomi Joint Steering Committee"
+    ],
+    "motivo": "Cierre de 36 horas desde las 05:00, con cierre de comercios y paralización de transporte y servicios públicos.",
+    "status": "en_curso",
+    "lat": 28.6,
+    "lng": 94.0,
+    "fuentes": [
+      "https://hindustanpioneer.com/news/arunachal-pradesh-36-hour-bandh-disrupts-normal-life-in-shi-yomi-district-mechukha-sees-partial-response/"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
     "id": "it-2026-12-16-huelga-ferroviaria-italo-nacional",
@@ -157,11 +304,11 @@
     "lng": 12.4964,
     "fuentes": [
       "https://scioperiitalia.it/en/italy-strike-today",
-      "https://demopin.app/today",
-      "https://protesttracker.online/today"
+      "https://www.notizie.it/en/Strike-today--December-16th--high-speed-trains-risk-revoked%3B-Campania-air-stoppage-revoked./",
+      "https://crisismonitor.gr/en/2026/12/16/social-risk-monitor-italo-strike-paris-airports-next/"
     ],
     "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
     "id": "it-2026-12-16-huelga-transporte-publico-napoles-anm",
@@ -180,7 +327,7 @@
       "FAISA-CISAL"
     ],
     "motivo": "Paro del transporte público local de ANM en Nápoles (11:00-15:00).",
-    "status": "convocada",
+    "status": "finalizada",
     "lat": 40.8518,
     "lng": 14.2681,
     "fuentes": [
@@ -188,7 +335,99 @@
       "https://demopin.app/today"
     ],
     "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "it-2026-12-16-huelga-autolinee-toscane-florencia",
+    "seccion": "internacionales",
+    "pais": "Italia",
+    "bandera": "🇮🇹",
+    "hora": "16:00",
+    "fecha": "2026-12-16",
+    "lugar": "Florencia, Toscana (servicio extraurbano de Autolinee Toscane)",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "COBAS Lavoro Privato"
+    ],
+    "motivo": "Paro de cuatro horas (16:00-20:00) del personal de conducción por turnos extensos, seguridad a bordo y mejoras en las condiciones laborales.",
+    "status": "en_curso",
+    "lat": 43.7696,
+    "lng": 11.2558,
+    "fuentes": [
+      "https://scioperiitalia.it/en/italy-strike-today",
+      "https://calendarioscioperi.it/sciopero-trasporto-pubblico-locale-2026-12-16-8677/",
+      "https://www.firenzepost.it/2026/12/11/sciopero-bus-a-firenze-stop-di-quattro-ore-mercoledi-16-disagi-sulle-linee-extraurbane/"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "mx-2026-12-16-concentracion-jubilados-ipn-palacio-nacional-cdmx",
+    "seccion": "internacionales",
+    "pais": "México",
+    "bandera": "🇲🇽",
+    "hora": "04:45",
+    "fecha": "2026-12-16",
+    "lugar": "Palacio Nacional, Ciudad de México",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Jubilados y pensionados del Instituto Politécnico Nacional (IPN)"
+    ],
+    "motivo": "Exigen transparencia y recursos para cubrir los adeudos de gratificación por jubilación de 2024, 2025 y 2026 antes de fin de año.",
+    "status": "en_curso",
+    "lat": 19.4333,
+    "lng": -99.1332,
+    "fuentes": [
+      "https://www.eluniversal.com.mx/metropoli/ssc-preve-seis-movilizaciones-en-cdmx-este-miercoles-habra-demandas-laborales-y-sociales/",
+      "https://www.milenio.com/comunidad/bloqueos-manifestaciones-cdmx-edomex-en-vivo-hoy-16-diciembre-2026"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "mx-2026-12-16-concentracion-sindicatos-educacion-sep-cdmx",
+    "seccion": "internacionales",
+    "pais": "México",
+    "bandera": "🇲🇽",
+    "hora": "07:00",
+    "fecha": "2026-12-16",
+    "lugar": "Secretaría de Educación Pública, Av. Universidad 1200, Xoco, Ciudad de México",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Frente Nacional de Sindicatos de la Educación"
+    ],
+    "motivo": "Exigen homologación y renivelación salarial, política salarial y pagos ordinarios de noviembre y diciembre para el personal de educación media superior.",
+    "status": "convocada",
+    "lat": 19.3503,
+    "lng": -99.1723,
+    "fuentes": [
+      "https://www.eluniversal.com.mx/metropoli/ssc-preve-seis-movilizaciones-en-cdmx-este-miercoles-habra-demandas-laborales-y-sociales/",
+      "https://www.jornada.com.mx/noticia/2026/12/16/capital/manifestaciones-y-bloqueos-hoy"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "pk-2026-12-16-campamento-protesta-riuj-green-tv-islamabad",
+    "seccion": "internacionales",
+    "pais": "Pakistán",
+    "bandera": "🇵🇰",
+    "hora": "14:00",
+    "fecha": "2026-12-16",
+    "lugar": "National Press Club, Islamabad",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Rawalpindi Islamabad Union of Journalists (RIUJ)"
+    ],
+    "motivo": "Campamento de protesta para exigir la reposición de las señales de Green TV y protección para trabajadores de medios tras la redada del 8 de diciembre.",
+    "status": "convocada",
+    "lat": 33.6938,
+    "lng": 73.0457,
+    "fuentes": [
+      "https://sangemeelnews.com/article/riuj-sets-green-tv-protest-camp-in-islamabad-on-16-december"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
     "id": "pt-2026-12-16-concentracion-cgtp-lisboa-injusticas-desigualdades",
@@ -203,14 +442,61 @@
       "União dos Sindicatos de Lisboa (CGTP-IN)"
     ],
     "motivo": "Acción pública de protesta y denuncia contra injusticias y desigualdades sociales.",
-    "status": "convocada",
+    "status": "en_curso",
     "lat": 38.7087,
     "lng": -9.1368,
     "fuentes": [
-      "https://cgtp.pt/en/accao-e-luta"
+      "https://www.cgtp.pt/accao-e-luta/22997-16-de-dezembro-17h-concentracao-junto-ao-arco-da-rua-augusta-lisboa",
+      "https://executivedigest.sapo.pt/os-10-mais-ricos-ganham-87-vezes-mais-do-que-os-mais-pobres-cgtp-sai-hoje-a-rua-contra-as-desigualdades/"
     ],
     "createdAt": "2026-12-16T05:08:31.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "lk-2026-12-16-huelga-parcial-universidades-estatales-sri-lanka",
+    "seccion": "internacionales",
+    "pais": "Sri Lanka",
+    "bandera": "🇱🇰",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Universidades estatales de Sri Lanka (alcance nacional)",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "University Trade Union Joint Committee"
+    ],
+    "motivo": "Huelga simbólica islandera de personal no académico contra recortes de asignaciones, pago de horas extras y revisiones salariales del presupuesto 2026.",
+    "status": "convocada",
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "fuentes": [
+      "https://ceylonwirenews.lk/state-university-non-academic-staff-to-launch-islandwide-token-strike-today/"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "au-2026-12-16-bloqueo-west-gate-freeway-melbourne",
+    "seccion": "internacionales",
+    "pais": "Australia",
+    "bandera": "🇦🇺",
+    "hora": "08:30",
+    "fecha": "2026-12-16",
+    "lugar": "Salida de Montague Street de la West Gate Freeway, Port Melbourne",
+    "tipoAccion": "bloqueo",
+    "organizaciones": [
+      "Palestine Liberation Activists"
+    ],
+    "motivo": "Bloqueo con camión y pegado a un techo contra la industria de armas en Victoria y el apoyo del Gobierno australiano a Israel; hubo una detención y la vía se reabrió.",
+    "status": "finalizada",
+    "lat": -37.835,
+    "lng": 144.94,
+    "fuentes": [
+      "https://www.abc.net.au/news/2026-12-16/vic-protesters-block-west-gate-bridge/107504968",
+      "https://www.police.vic.gov.au/protester-arrested-following-westgate-freeway-incident",
+      "https://aapnews.aap.com.au/news/arrest-made-after-pro-palestinian-bridge-protest"
+    ],
+    "createdAt": "2026-12-16T16:13:03.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
   },
   {
     "id": "ar-2026-12-16-concentracion-alpat-san-antonio-oeste",
@@ -230,9 +516,234 @@
     "lat": -40.7316,
     "lng": -64.9475,
     "fuentes": [
+      "https://elmonterizo.com/alpat-la-protesta-no-se-detiene-y-ahora-la-crisis-desembarca-en-la-legislatura",
+      "https://rionegropost.com/alpat-continua-la-protesta-de-los-trabajadores-y-presentan-un-proyecto-de-asistencia-en-la-legislatura/",
       "https://www.rionegro.com.ar/politica/alpat-la-protesta-continua-y-la-crisis-llega-a-la-legislatura-con-propuesta-de-una-asistencia-temporaria-para-sus-trabajadores/"
     ],
     "createdAt": "2026-12-16T05:11:42.000Z",
-    "updatedAt": "2026-12-16T05:13:54Z"
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "ar-2026-12-16-paro-nacional-ate-fresu-congreso-buenos-aires",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "10:00",
+    "fecha": "2026-12-16",
+    "lugar": "Concentración en Salta y Avenida de Mayo, Ciudad de Buenos Aires, y movilización al Congreso de la Nación",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Asociación de Trabajadores del Estado (ATE)",
+      "Frente de Sindicatos Unidos (FreSU)",
+      "Federación de Trabajadores del Complejo Industrial Oleaginoso (Federación Aceitera)"
+    ],
+    "motivo": "Paro nacional de la administración pública desde la medianoche y movilización al Congreso en rechazo al proyecto de Reforma Laboral debatido en el Congreso; reclamos salariales y contra despidos.",
+    "status": "en_curso",
+    "lat": -34.6085,
+    "lng": -58.3712,
+    "fuentes": [
+      "https://www.degremiales.com/ATE-inicio-el-paro-nacional-y-advirtio-que-la-Reforma-Laboral-pondra-en-riesgo-la-paz-social-4464",
+      "https://www.degremiales.com/Aceiteros-paran-contra-la-Reforma-Laboral-y-desafian-a-la-CIARA-Podrian-generar-mas-empleo-si-reducen-la-jornada-4465",
+      "https://www.degremiales.com/Vialidad-Nacional-el-gremio-vial-marcho-al-Congreso-contra-la-Reforma-Laboral-y-por-la-reapertura-de-paritarias-4474"
+    ],
+    "createdAt": "2026-12-16T16:18:25.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "ar-2026-12-16-movilizacion-cta-jubilados-congreso-buenos-aires",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Plaza de los Dos Congresos, Ciudad de Buenos Aires",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Central de Trabajadores de la Argentina (CTA)",
+      "CTA Autónoma",
+      "Asociación de Trabajadores del Estado (ATE)",
+      "Unión de Trabajadores de la Economía Popular (UTEP)"
+    ],
+    "motivo": "Movilización en apoyo a los jubilados y en rechazo al DNU de nuevo endeudamiento con el FMI y a la represión; reclamos de moratoria, medicamentos y aumento previsional.",
+    "status": "en_curso",
+    "lat": -34.6086,
+    "lng": -58.3811,
+    "fuentes": [
+      "https://monitorgremial.com.ar/masiva-movilizacion-de-las-dos-cta-para-apoyar-a-los-jubilados-y-contra-el-nuevo-endeudamiento-de-milei-con-el-fmi/",
+      "https://monitorgremial.com.ar/pese-a-las-diferencias-ate-se-suma-a-la-marcha-de-la-cgt-con-los-jubilados/"
+    ],
+    "createdAt": "2026-12-16T16:18:25.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "ar-2026-12-16-marcha-cta-tribunales-buenos-aires",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Tribunales del centro porteño, Ciudad de Buenos Aires",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Central de Trabajadores de la Argentina (CTA)",
+      "CTA Autónoma",
+      "Centro de Ex Combatientes Islas Malvinas (CECIM) La Plata",
+      "organizaciones sociales, políticas, territoriales y de derechos humanos"
+    ],
+    "motivo": "Marcha contra el fallo de la Corte Suprema que dejó vigente la derogación de la Ley de Tierras Rurales y reclamo de nulidad del DNU 70/23.",
+    "status": "en_curso",
+    "lat": -34.6038,
+    "lng": -58.3811,
+    "fuentes": [
+      "https://www.degremiales.com/Las-CTA-marcharon-a-Tribunales-contra-el-fallo-de-la-Corte-y-reclamaron-la-derogacion-del-DNU-70-23-5398"
+    ],
+    "createdAt": "2026-12-16T16:18:25.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "ar-2026-12-16-paro-movilizacion-residentes-bonaerenses-casa-provincia",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "10:00",
+    "fecha": "2026-12-16",
+    "lugar": "Avenida Callao y Bartolomé Mitre, frente a la Casa de la Provincia de Buenos Aires, CABA",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Médicos residentes de la provincia de Buenos Aires"
+    ],
+    "motivo": "Paro y movilización por recomposición salarial, mayor presupuesto de salud, reintegro de descuentos por huelga y fin de la precarización laboral.",
+    "status": "en_curso",
+    "lat": -34.6033,
+    "lng": -58.3826,
+    "fuentes": [
+      "https://noticiasargentinas.com/politica/residentes-bonaerenses-realizaran-un-paro-con-movilizacion-a-la-casa-de-la-provincia-por-recomposicion-salarial_a6b21b4b5eee2e97bef19a475",
+      "https://www.0221.com.ar/provincia/residentes-la-provincia-van-al-paro-y-se-movilizan-la-perdida-poder-adquisitivo-los-salarios-n139074"
+    ],
+    "createdAt": "2026-12-16T16:18:25.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "ar-2026-12-16-olla-popular-plaza-belgrano-jujuy",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Plaza Belgrano, San Salvador de Jujuy",
+    "tipoAccion": "concentracion",
+    "organizaciones": [
+      "Centro de Docentes de Enseñanza Media y Superior (CEDEMS)",
+      "Sindicato de Empleados y Obreros Municipales (SEOM)",
+      "Asociación de Profesionales de la Administración Pública (APUAP)",
+      "Asociación de Trabajadores del Estado (ATE) Jujuy"
+    ],
+    "motivo": "Olla popular y permanencia en reclamo del bono de fin de año, reapertura de paritarias y aumento salarial; incluyó ruidazo y cartelazo en hospitales y reparticiones.",
+    "status": "en_curso",
+    "lat": -24.1947,
+    "lng": -65.3024,
+    "fuentes": [
+      "https://baseinformativa.com.ar/sociedad/miercoles-16-de-diciembre-docentes-de-jujuy-protestan-contra-bono-insuficiente/",
+      "https://www.todojujuy.com/bono-fin-ano-y-paritarias-gremios-estatales-jujuy-realizan-una-olla-popular-plaza-belgrano-n300232"
+    ],
+    "createdAt": "2026-12-16T16:18:25.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "ar-2026-12-16-movilizacion-uom-acindar-villa-constitucion",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Complejo siderúrgico Acindar, Playa de Río, Villa Constitución, Santa Fe",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Unión Obrera Metalúrgica (UOM) seccional Villa Constitución",
+      "trabajadores de empresas contratistas y tercerizadas de Acindar"
+    ],
+    "motivo": "Movilización de contratistas por atrasos salariales, suspensiones injustificadas, incumplimiento de acuerdos y condiciones de seguridad laboral; paros parciales por turno.",
+    "status": "en_curso",
+    "lat": -33.0248,
+    "lng": -60.4013,
+    "fuentes": [
+      "https://www.degremiales.com/Tension-en-Acindar-la-UOM-movilizo-junto-a-contratistas-por-salarios-suspensiones-y-seguridad-5330"
+    ],
+    "createdAt": "2026-12-16T16:18:25.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "ar-2026-12-16-marcha-antorchas-polo-tecnologico-migueletes",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Polo Tecnológico Migueletes, San Martín, Buenos Aires",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "Comisión Nacional de Energía Atómica (CNEA)",
+      "Instituto Nacional de Tecnología Industrial (INTI)",
+      "Universidad Nacional de San Martín (UNSAM)",
+      "SIDIUNSAM",
+      "ATE CONICET UNSAM"
+    ],
+    "motivo": "Marcha de antorchas en defensa de la ciencia y la tecnología contra bajos salarios, despidos, vaciamiento de organismos y privatización de áreas estratégicas.",
+    "status": "en_curso",
+    "lat": -34.5789,
+    "lng": -58.5411,
+    "fuentes": [
+      "https://www.degremiales.com/Ciencia-y-tecnologia-trabajadores-de-CNEA-INTI-y-UNSAM-marcharon-contra-los-bajos-salarios-y-el-ajuste-5291"
+    ],
+    "createdAt": "2026-12-16T16:18:25.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "ar-2026-12-16-marcha-rosario-bolsa-comercio",
+    "seccion": "protestas_ar",
+    "pais": "Argentina",
+    "bandera": "🇦🇷",
+    "hora": "17:30",
+    "fecha": "2026-12-16",
+    "lugar": "Plaza Sarmiento y Bolsa de Comercio de Rosario, Rosario, Santa Fe",
+    "tipoAccion": "movilizacion",
+    "organizaciones": [
+      "CATT",
+      "CTA Autónoma",
+      "Corriente Clasista y Combativa (CCC)",
+      "Marina Mercante",
+      "ATE Rosario"
+    ],
+    "motivo": "Movilización contra la visita de Javier Milei a la Bolsa de Comercio, en rechazo a las políticas económicas y al ajuste; declaración de persona no grata.",
+    "status": "finalizada",
+    "lat": -32.9475,
+    "lng": -60.6434,
+    "fuentes": [
+      "https://www.degremiales.com/Rosario-se-movilizo-contra-Milei-y-las-organizaciones-sindicales-lo-declararon-persona-no-grata-5212"
+    ],
+    "createdAt": "2026-12-16T16:18:25.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
+  },
+  {
+    "id": "in-2026-12-16-huelga-buses-punjab-punbus-prtc",
+    "seccion": "internacionales",
+    "pais": "India",
+    "bandera": "🇮🇳",
+    "hora": "",
+    "fecha": "2026-12-16",
+    "lugar": "Punjab (estatal, paros en depósitos y paradas; servicios PUNBUS/PRTC)",
+    "tipoAccion": "huelga",
+    "organizaciones": [
+      "Trabajadores contractuales de Punjab Roadways, PUNBUS y PRTC"
+    ],
+    "motivo": "Huelga total estatal por regularización laboral, promociones y retiro de causas contra sindicalistas; suspensión de servicios de buses gubernamentales.",
+    "status": "en_curso",
+    "lat": 31.1471,
+    "lng": 75.3412,
+    "fuentes": [
+      "https://awaazpunjab.com/news/punjab-punbus-prtc-bus-strike-dec16-night-services-stopped-dec15"
+    ],
+    "createdAt": "2026-12-16T05:08:31.000Z",
+    "updatedAt": "2026-12-16T16:24:38Z"
   }
 ]
