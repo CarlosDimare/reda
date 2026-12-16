@@ -167,6 +167,7 @@ export default function App() {
   }, [fetchAcciones]);
 
   const todayISO = new Date().toISOString().slice(0, 10);
+  const [selectedDate, setSelectedDate] = useState(todayISO);
 
   const filtered = useMemo(() => {
     if (showHistorial) {
@@ -174,13 +175,10 @@ export default function App() {
         .filter((a) => {
           const f = a.fecha || a.updatedAt || a.createdAt || "";
           const d = f.slice(0, 10);
-          return d < todayISO;
+          return d === selectedDate;
         })
         .map((a) => ({ ...a, hora: normalizeHora(a.hora) }));
       return list.sort((a, b) => {
-        const da = new Date(a.fecha || a.updatedAt || a.createdAt).getTime();
-        const db = new Date(b.fecha || b.updatedAt || b.createdAt).getTime();
-        if (db !== da) return db - da;
         if (a.hora === "—" && b.hora !== "—") return 1;
         if (b.hora === "—" && a.hora !== "—") return -1;
         return a.hora.localeCompare(b.hora);
@@ -341,35 +339,27 @@ export default function App() {
           background: "#fff",
         }}
       >
-        {/* Tabs */}
-        <div
-          style={{
-            display: "flex",
-            borderBottom: "1px solid #e5e5e5",
-            flexShrink: 0,
-          }}
-        >
-          {(
-            [
-              { id: "nacional", label: "🇦🇷 NACIONAL" },
-              { id: "internacionales", label: "🌍 INTERNACIONAL" },
-            ] as { id: PortalTab; label: string }[]
-          ).map((tab) => (
+        {/* Tabs o selector de fecha (historial) */}
+        {showHistorial ? (
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 10,
+              padding: "8px 14px",
+              borderBottom: "1px solid #e5e5e5",
+              flexShrink: 0,
+            }}
+          >
             <button
-              key={tab.id}
-              onClick={() => {
-                setPortalTab(tab.id);
-                setShowHistorial(false);
-              }}
+              onClick={toggleHistorial}
               style={{
-                flex: 1,
-                padding: "10px 8px",
-                border: "none",
+                padding: "6px 14px",
+                border: "1px solid #cc0000",
+                borderRadius: 4,
                 cursor: "pointer",
-                background:
-                  portalTab === tab.id && !showHistorial ? "#cc0000" : "transparent",
-                color:
-                  portalTab === tab.id && !showHistorial ? "#fff" : "#999",
+                background: "transparent",
+                color: "#cc0000",
                 fontSize: 11,
                 fontWeight: 700,
                 letterSpacing: ".12em",
@@ -377,40 +367,119 @@ export default function App() {
                 fontFamily: SERIF,
               }}
             >
-              {tab.label}
+              ◀ VOLVER
             </button>
-          ))}
-        </div>
-
-        {/* Botón independiente de Historial */}
-        <div
-          style={{
-            padding: "8px 14px",
-            borderBottom: "1px solid #e5e5e5",
-            flexShrink: 0,
-            display: "flex",
-            justifyContent: "flex-end",
-          }}
-        >
-          <button
-            onClick={toggleHistorial}
-            style={{
-              padding: "6px 16px",
-              border: "1px solid #cc0000",
-              borderRadius: 4,
-              cursor: "pointer",
-              background: showHistorial ? "#cc0000" : "transparent",
-              color: showHistorial ? "#fff" : "#cc0000",
-              fontSize: 11,
-              fontWeight: 700,
-              letterSpacing: ".12em",
-              textTransform: "uppercase",
-              fontFamily: SERIF,
-            }}
-          >
-            {showHistorial ? "◀ VOLVER" : "📁 HISTORIAL"}
-          </button>
-        </div>
+            <label
+              style={{
+                fontSize: 11,
+                fontWeight: 700,
+                letterSpacing: ".12em",
+                textTransform: "uppercase",
+                color: "#cc0000",
+                fontFamily: SERIF,
+                whiteSpace: "nowrap",
+              }}
+            >
+              Elegir día:
+            </label>
+            <input
+              type="date"
+              value={selectedDate}
+              onChange={(e) => setSelectedDate(e.target.value)}
+              style={{
+                fontSize: 12,
+                padding: "4px 8px",
+                border: "1px solid #cc0000",
+                borderRadius: 4,
+                background: "#fff",
+                color: "#111",
+                fontFamily: SERIF,
+                cursor: "pointer",
+              }}
+            />
+            <span
+              style={{
+                marginLeft: "auto",
+                fontSize: 11,
+                color: "#888",
+                fontFamily: SANS,
+                whiteSpace: "nowrap",
+              }}
+            >
+              Protestas del {selectedDate}
+            </span>
+          </div>
+        ) : (
+          <>
+            <div
+              style={{
+                display: "flex",
+                borderBottom: "1px solid #e5e5e5",
+                flexShrink: 0,
+              }}
+            >
+              {(
+                [
+                  { id: "nacional", label: "🇦🇷 NACIONAL" },
+                  { id: "internacionales", label: "🌍 INTERNACIONAL" },
+                ] as { id: PortalTab; label: string }[]
+              ).map((tab) => (
+                <button
+                  key={tab.id}
+                  onClick={() => {
+                    setPortalTab(tab.id);
+                    setShowHistorial(false);
+                  }}
+                  style={{
+                    flex: 1,
+                    padding: "10px 8px",
+                    border: "none",
+                    cursor: "pointer",
+                    background:
+                      portalTab === tab.id && !showHistorial ? "#cc0000" : "transparent",
+                    color:
+                      portalTab === tab.id && !showHistorial ? "#fff" : "#999",
+                    fontSize: 11,
+                    fontWeight: 700,
+                    letterSpacing: ".12em",
+                    textTransform: "uppercase",
+                    fontFamily: SERIF,
+                  }}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+            <div
+              style={{
+                padding: "8px 14px",
+                borderBottom: "1px solid #e5e5e5",
+                flexShrink: 0,
+                display: "flex",
+                justifyContent: "flex-end",
+              }}
+            >
+              <button
+                onClick={toggleHistorial}
+                style={{
+                  padding: "6px 16px",
+                  border: "1px solid #cc0000",
+                  borderRadius: 4,
+                  cursor: "pointer",
+                  background: showHistorial ? "#cc0000" : "transparent",
+                  color: showHistorial ? "#fff" : "#cc0000",
+                  fontSize: 11,
+                  fontWeight: 700,
+                  letterSpacing: ".12em",
+                  textTransform: "uppercase",
+                  fontFamily: SERIF,
+                }}
+              >
+                {showHistorial ? "◀ VOLVER" : "📁 HISTORIAL"}
+              </button>
+            </div>
+          </>
+        )}
 
         {/* Legend */}
         <div
